@@ -6,8 +6,5 @@ object Plugins {
 
     // Kotlin
     const val kotlin = "org.jetbrains.kotlin:kotlin-gradle-plugin:${Versions.kotlin}"
-
-    // KSP
-    const val ksp =
-        "com.google.devtools.ksp:com.google.devtools.ksp.gradle.plugin:${Versions.ksp}"
+    const val compose = "org.jetbrains.kotlin:compose-compiler-gradle-plugin:${Versions.kotlin}"
 }

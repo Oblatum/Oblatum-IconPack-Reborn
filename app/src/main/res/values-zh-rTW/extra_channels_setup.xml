@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="request_extra_section_title">資料與加急通道</string>
+    <string-array name="request_extra_titles">
+        <item>App Tracker</item>
+        <item>糯米紙 PY 小店</item>
+    </string-array>
+    <string-array name="request_extra_descriptions">
+        <item>協助完善應用套件名與啟動項資料庫</item>
+        <item>不定期開放 · 開放時段以 QQ 群公告為準</item>
+    </string-array>
+    <string-array name="request_extra_notices">
+        <item></item>
+        <item>PY 小店目前為不定期開放，用於客製與優先繪製需求；具體開放時段請關注 QQ 群公告。</item>
+    </string-array>
+    <string-array name="request_extra_notice_actions">
+        <item></item>
+        <item>前往小店連結</item>
+    </string-array>
+
+    <string name="about_tagline">紙藝質感手工圖示包</string>
+    <string name="about_project_section_title">專案與社群</string>
+    <string-array name="about_project_titles">
+        <item>官方網站</item>
+        <item>加入 QQ 群</item>
+        <item>糯米紙 PY 小店</item>
+        <item>App Tracker</item>
+    </string-array>
+    <string-array name="about_project_descriptions">
+        <item>oblatum.pzhown.cn</item>
+        <item>交流回饋與更新動態</item>
+        <item>不定期開放</item>
+        <item>協助完善應用套件名與啟動項資料庫</item>
+    </string-array>
+    <string-array name="about_project_notices">
+        <item></item>
+        <item></item>
+        <item>PY 小店目前為不定期開放，用於客製與優先繪製需求；具體開放時段請關注 QQ 群公告。</item>
+        <item></item>
+    </string-array>
+    <string-array name="about_project_notice_actions">
+        <item></item>
+        <item></item>
+        <item>前往小店連結</item>
+        <item></item>
+    </string-array>
+
+    <string name="help_extra_section_title">更多說明</string>
+    <string-array name="help_extra_titles">
+        <item>加入 QQ 群</item>
+    </string-array>
+    <string-array name="help_extra_descriptions">
+        <item>交流回饋與更新動態</item>
+    </string-array>
+</resources>

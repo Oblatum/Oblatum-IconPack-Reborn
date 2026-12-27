@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Request page extra channels (read by both Blueprint Material & HyperOS MIUIX) -->
+    <string name="request_extra_section_title">Contribute &amp; priority</string>
+    <string-array name="request_extra_titles">
+        <item>App Tracker</item>
+        <item>Oblatum PY Shop</item>
+    </string-array>
+    <string-array name="request_extra_descriptions">
+        <item>Help expand the app package database</item>
+        <item>Opens occasionally · Check QQ group notices</item>
+    </string-array>
+    <string-array name="request_extra_links" translatable="false">
+        <item>https://github.com/Oblatum/App-Tracker-for-Icon-Pack-Client-Side-Android-Version/releases</item>
+        <item>https://qr.alipay.com/00c06445cgqhoqhbs8joc0b</item>
+    </string-array>
+    <string-array name="request_extra_notices">
+        <item></item>
+        <item>The PY Shop opens occasionally for custom and priority icon requests. Please check the QQ group announcements for open windows.</item>
+    </string-array>
+    <string-array name="request_extra_notice_actions">
+        <item></item>
+        <item>Open shop link</item>
+    </string-array>
+
+    <!-- About page project & community links + legal footer -->
+    <string name="about_tagline">Cut-paper craft icon pack</string>
+    <string name="about_project_section_title">Project &amp; community</string>
+    <string-array name="about_project_titles">
+        <item>Official website</item>
+        <item>Join QQ Group</item>
+        <item>Oblatum PY Shop</item>
+        <item>App Tracker</item>
+    </string-array>
+    <string-array name="about_project_descriptions">
+        <item>oblatum.pzhown.cn</item>
+        <item>Oblatum community &amp; updates</item>
+        <item>Opens occasionally</item>
+        <item>Help expand the app package database</item>
+    </string-array>
+    <string-array name="about_project_links" translatable="false">
+        <item>https://oblatum.pzhown.cn</item>
+        <item>https://qm.qq.com/q/hEzYZz86wU</item>
+        <item>https://qr.alipay.com/00c06445cgqhoqhbs8joc0b</item>
+        <item>https://github.com/Oblatum/App-Tracker-for-Icon-Pack-Client-Side-Android-Version/releases</item>
+    </string-array>
+    <string-array name="about_project_notices">
+        <item></item>
+        <item></item>
+        <item>The PY Shop opens occasionally for custom and priority icon requests. Please check the QQ group announcements for open windows.</item>
+        <item></item>
+    </string-array>
+    <string-array name="about_project_notice_actions">
+        <item></item>
+        <item></item>
+        <item>Open shop link</item>
+        <item></item>
+    </string-array>
+    <string name="about_legal_label" translatable="false">蜀ICP备2024061249号-2A</string>
+    <string name="about_legal_url" translatable="false">https://beian.miit.gov.cn/</string>
+
+    <!-- Help page extra support links -->
+    <string name="help_extra_section_title">Need more help</string>
+    <string-array name="help_extra_titles">
+        <item>Join QQ Group</item>
+    </string-array>
+    <string-array name="help_extra_descriptions">
+        <item>Oblatum community &amp; updates</item>
+    </string-array>
+    <string-array name="help_extra_links" translatable="false">
+        <item>https://qm.qq.com/q/hEzYZz86wU</item>
+    </string-array>
+</resources>

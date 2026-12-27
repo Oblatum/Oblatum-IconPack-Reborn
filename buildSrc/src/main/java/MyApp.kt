@@ -2,6 +2,6 @@
 
 object MyApp {
     const val appId = "com.oblatum.iconpack"
-    const val version = 282
-    const val versionName = "3.0.25.8.2"
+    const val version = 316
+    const val versionName = "4.0.0-beta1"
 }

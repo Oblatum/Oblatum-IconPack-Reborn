@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- HyperOS Dark Theme Colors (aligned with native MIUIX darkColorScheme) -->
+    <color name="hyperos_background">#000000</color>
+    <color name="hyperos_surface">#242424</color>
+    <color name="hyperos_accent">#277AF7</color>
+    <color name="hyperos_container">#1C3459</color>
+
+    <!-- Oblatum Modern Paper UI Dark Theme Colors (V4 Combo 4 Obsidian + mineral sky-cyan) -->
+    <color name="oblatum_paper_background">#12151B</color>
+    <color name="oblatum_paper_surface">#222630</color>
+    <color name="oblatum_paper_accent">#4AB4DA</color>
+</resources>

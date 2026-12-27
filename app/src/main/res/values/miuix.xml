@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <item name="oblatum_systems" type="id" />
+    <item name="oblatum_hyperos_main" type="id" />
+    <item name="oblatum_hyperos_settings" type="id" />
+    <item name="oblatum_hyperos_about" type="id" />
+    <item name="oblatum_hyperos_help" type="id" />
+    <string name="privacy_title">Privacy policy</string>
+    <string name="privacy_accept">Agree</string>
+    <string name="privacy_exit">Exit</string>
+    <string name="home_shuffle_preview">Shuffle preview icons</string>
+    <string name="app_style_title">Interface style</string>
+    <string name="app_style_oblatum">Oblatum Paper</string>
+    <string name="app_style_hyperos">HyperOS</string>
+    <string name="app_style_material">Material</string>
+    <string name="app_style_summary_oblatum">Die-cut cotton cardstock &amp; floating Xuan rice-paper UI on MIUIX</string>
+    <string name="app_style_summary_hyperos">Native MIUIX HyperOS liquid glass interface and navigation</string>
+    <string name="app_style_summary_material">Classic Blueprint Material 3 interface</string>
+    <string name="oblatum_vellum_preset_title">Floating rice-paper texture</string>
+    <string name="oblatum_vellum_xuan_coarse">Coarse Xuan pulp</string>
+    <string name="oblatum_vellum_cotton_whisper">Fine cotton whisper (Default)</string>
+    <string name="oblatum_vellum_mist_soft">Soft mist veil</string>
+    <string name="oblatum_oled_title">Pure black OLED canvas</string>
+    <string name="oblatum_oled_summary">Use pure black backdrop in dark mode while keeping obsidian cardstock</string>
+    <string name="hyperos_back">Back</string>
+    <string name="hyperos_more_options">More options</string>
+    <string name="hyperos_clear_cache_confirm">Clear cached wallpapers and temporary app data?</string>
+    <string name="hyperos_cache_cleared">Cache cleared</string>
+    <string name="hyperos_language_system">Follow system</string>
+    <string name="hyperos_no_icons_found">No matching icons</string>
+    <string name="hyperos_no_apps_to_request">All installed apps are already themed</string>
+    <string name="hyperos_deselect_all">Clear selection</string>
+    <string name="hyperos_loading">Loading…</string>
+    <string name="home_section_recent">New &amp; updated</string>
+    <string name="home_apply_title">Apply to launcher</string>
+    <string name="home_apply_summary_default">Current launcher: %1$s</string>
+    <string name="home_apply_summary_installed">Installed: %1$s</string>
+    <string name="home_apply_summary_browse">Browse supported launchers</string>
+    <string name="home_shuffle_short">Shuffle</string>
+    <string name="home_apply_action">Apply</string>
+    <string name="hyperos_all_short">All</string>
+    <string name="hyperos_request_pending_count">%1$d unadapted</string>
+    <string name="hyperos_request_selected_of_total">%1$d of %2$d selected</string>
+    <string name="oblatum_credits_section">Credits</string>
+    <string name="oblatum_icp_title">ICP Filing</string>
+    <string name="oblatum_icp_number" translatable="false">蜀ICP备2024061249号-2A</string>
+    <string name="oblatum_help_search_hint">Search help topics</string>
+    <string name="oblatum_help_no_results">No matching questions</string>
+    <string name="oblatum_help_support_section">Need more help</string>
+    <string name="oblatum_help_email_title">Send email</string>
+    <string name="oblatum_open_source_title">Open source libraries</string>
+    <string name="oblatum_open_source_summary">Built with Blueprint, Frames, and MIUIX</string>
+    <string name="oblatum_changelog_empty">No changelog entries yet</string>
+    <string name="icons_search_hint_count">Search %1$s icons</string>
+    <string name="icons_matched_count">%1$s matching icons</string>
+    <string name="preview_wallpaper_title">Preview wallpaper</string>
+    <string name="preview_wallpaper_summary_direct">Following current desktop wallpaper</string>
+    <string name="preview_wallpaper_summary_palette">Using default preview wallpaper (Android 13+ blocks direct wallpaper reads; tap to pick an image)</string>
+    <string name="preview_wallpaper_summary_custom">Using custom photo (tap to change or reset)</string>
+    <string name="preview_wallpaper_pick_action">Choose image</string>
+    <string name="preview_wallpaper_reset_action">Follow desktop</string>
+    <string name="preview_wallpaper_dialog_message">Android 13+ prevents third-party apps from reading the home screen wallpaper image directly. Oblatum falls back to its built-in default wallpaper, or you can pick your own wallpaper image manually.</string>
+    <string name="preview_wallpaper_updated">Preview wallpaper updated</string>
+    <string name="preview_wallpaper_reset_done">Restored desktop wallpaper following</string>
+    <string name="preview_wallpaper_error">Could not read the selected image</string>
+</resources>

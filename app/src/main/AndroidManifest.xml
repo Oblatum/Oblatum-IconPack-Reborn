@@ -1,14 +1,22 @@
 <manifest xmlns:android="http://schemas.android.com/apk/res/android"
     xmlns:tools="http://schemas.android.com/tools">
 
+    <!-- miuix-blur is strictly guarded behind Build.VERSION.SDK_INT >= 33 at runtime. -->
+    <uses-sdk tools:overrideLibrary="top.yukonga.miuix.kmp.blur" />
+
     <!-- Permission required for donations. Remove it if you don't use it -->
     <uses-permission android:name="com.android.vending.BILLING" />
+
+    <!-- Only used for user-selected, bundled resource splits of this app. -->
+    <uses-permission android:name="android.permission.REQUEST_INSTALL_PACKAGES" />
+    <uses-permission android:name="android.permission.UPDATE_PACKAGES_WITHOUT_USER_ACTION" />
 
     <application
         android:name=".MyApplication"
         android:allowBackup="true"
         android:enableOnBackInvokedCallback="true"
-        android:fullBackupContent="true"
+        android:fullBackupContent="@xml/backup_rules"
+        android:dataExtractionRules="@xml/data_extraction_rules"
         android:icon="@mipmap/ic_launcher"
         android:label="@string/app_name"
         android:localeConfig="@xml/locales_config"
@@ -16,7 +24,52 @@
         android:roundIcon="@mipmap/ic_launcher_round"
         android:supportsRtl="true"
         android:theme="@style/MyApp.SplashScreen"
+        tools:replace="android:fullBackupContent"
         tools:ignore="UnusedAttribute">
+
+        <activity
+            android:name=".variants.IconStylesActivity"
+            android:exported="false"
+            android:label="@string/icon_styles"
+            android:theme="@style/MyApp.Default" />
+
+        <activity
+            android:name=".ui.miuix.OblatumSettingsActivity"
+            android:exported="true"
+            android:label="@string/settings"
+            android:theme="@style/MyApp.Default">
+            <intent-filter android:priority="1000">
+                <action android:name="android.intent.action.APPLICATION_PREFERENCES" />
+                <category android:name="android.intent.category.DEFAULT" />
+            </intent-filter>
+        </activity>
+
+        <activity
+            android:name=".ui.miuix.OblatumAboutActivity"
+            android:exported="false"
+            android:label="@string/about"
+            android:theme="@style/MyApp.Default" />
+
+        <activity
+            android:name=".ui.miuix.OblatumHelpActivity"
+            android:exported="false"
+            android:label="@string/help"
+            android:theme="@style/MyApp.Default" />
+
+        <activity
+            android:name="dev.jahir.blueprint.ui.activities.BlueprintSettingsActivity"
+            tools:node="remove" />
+
+        <receiver android:name=".variants.IconInstallReceiver" android:exported="false">
+            <intent-filter>
+                <action android:name="android.intent.action.MY_PACKAGE_REPLACED" />
+            </intent-filter>
+        </receiver>
+
+        <service
+            android:name=".variants.IconUpdateJob"
+            android:exported="true"
+            android:permission="android.permission.BIND_JOB_SERVICE" />
 
         <activity
             android:name=".MainActivity"

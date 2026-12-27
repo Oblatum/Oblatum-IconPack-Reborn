@@ -1,0 +1,664 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    Universal semantic-slot catalog for cross-brand system icon switching.
+    - Tier 1 slots define a shared `alias` and `standard` drawable across all OEM system apps.
+    - Tier 2 slots omit slot-level `standard`; each brand group keeps its native drawable in
+      Default mode and switches uniformly whenever a target style provides that category.
+    - Apps published to general app stores for all Android devices (e.g. Google apps, Smartisan
+      Notes store edition, Samsung Internet, Mi File Manager Global, third-party apps) are
+      intentionally excluded so switching system styles never overrides standalone apps.
+-->
+<variants>
+    <!-- ========================================================================= -->
+    <!-- Tier 1: Core Universal System Slots (21 categories with generic artwork)  -->
+    <!-- ========================================================================= -->
+
+    <slot id="music" alias="ob_slot_music" standard="music">
+        <component name="cn.nubia.music.preset/cn.nubia.music.MainActivity" />
+        <component name="com.android.bbkmusic/com.android.bbkmusic.WidgetToTrackActivity" />
+        <component name="com.android.mediacenter/com.android.mediacenter.PageActivity" />
+        <component name="com.cyanogenmod.eleven/com.cyanogenmod.eleven.ui.activities.HomeActivity" />
+        <component name="com.evenwell.music/com.fihtdc.music.ui.activities.MainActivity" />
+        <component name="com.heytap.music/com.allsaints.music.SplashDefaultActivity" source="oppo_music" />
+        <component name="com.lewa.player/com.lewa.player.activity.SplashActivity" />
+        <component name="com.lge.music/com.lge.music.MusicBrowserActivity" />
+        <component name="com.meizu.media.music/com.meizu.media.music.MusicActivity" />
+        <component name="com.miui.player/com.miui.player.ui.MusicBrowserActivity" />
+        <component name="com.oppo.music/com.oppo.music.MainListActivity" source="oppo_music" />
+        <component name="com.qiku.music/com.android.music.MusicPlayerTab" />
+        <component name="com.samsung.android.app.music.chn/com.sec.android.app.music.common.activity.MusicMainActivity" />
+        <component name="com.sec.android.app.music/com.samsung.musicplus.MusicMainActivity" />
+        <component name="com.sec.android.app.music/com.sec.android.app.music.common.activity.MusicMainActivity" />
+        <component name="com.smartisanos.music/com.smartisanos.music.activities.MusicMain" />
+        <component name="com.sonyericsson.music/com.sonyericsson.music.MusicActivity" />
+        <component name="net.oneplus.music/net.oneplus.music.activity.MainActivity" source="oneplus_music" />
+        <component name="org.lineageos.eleven/org.lineageos.eleven.ui.activities.HomeActivity" />
+        <component name="org.lineageos.twelve/org.lineageos.twelve.MainActivity" />
+    </slot>
+
+    <slot id="phone" alias="ob_slot_phone" standard="phone">
+        <component name="cn.nubia.contacts/cn.nubia.contacts.DialerActivity" />
+        <component name="com.android.contacts/com.android.contacts.DialtactsActivityAlias" />
+        <component name="com.android.contacts/com.android.contacts.activities.DialtactsActivity" />
+        <component name="com.android.contacts/com.android.contacts.activities.TwelveKeyDialer" />
+        <component name="com.android.contacts/com.android.contacts.activities.WtDialerActivity" />
+        <component name="com.android.contacts/com.android.dialer.DialtactsActivity" />
+        <component name="com.android.contacts/com.oneplus.contacts.activities.OPDialtactsActivity" />
+        <component name="com.android.dialer/com.android.dialer.DialtactsActivity" />
+        <component name="com.android.dialer/com.android.dialer.TwelveKeyDialer" />
+        <component name="com.android.dialer/com.android.dialer.app.DialtactsActivity" />
+        <component name="com.android.dialer/com.android.dialer.main.impl.MainActivity" />
+        <component name="com.android.dialer/com.oneplus.contacts.activities.OPDialtactsActivity" />
+        <component name="com.android.mms/com.yulong.android.contacts.dial.DialActivity" />
+        <component name="com.google.android.dialer/com.google.android.dialer.extensions.GoogleDialtactsActivity" />
+        <component name="com.lewa.PIM/com.android.contacts.activities.DialtactsActivity" />
+        <component name="com.samsung.android.contacts/com.android.dialer.DialtactsActivity" />
+        <component name="com.samsung.android.dialer/com.samsung.android.dialer.DialtactsActivity" />
+        <component name="com.sonyericsson.android.socialphonebook/com.sonyericsson.android.socialphonebook.DialerEntryActivity" />
+        <component name="com.sonymobile.android.dialer/com.android.dialer.DialtactsActivity" />
+        <component name="com.sonymobile.android.dialer/com.android.dialer.app.DialtactsActivity" />
+        <component name="com.zui.contacts/com.android.newcontact.vl.activity.DialpadShutcut" />
+    </slot>
+
+    <slot id="contacts" alias="ob_slot_contacts" standard="contacts">
+        <component name="com.android.contacts/com.android.contacts.DialtactsContactsEntryActivity" />
+        <component name="com.android.contacts/com.android.contacts.PeopleActivityAlias" />
+        <component name="com.android.contacts/com.android.contacts.activities.PeopleActivity" />
+        <component name="com.android.contacts/com.oneplus.contacts.activities.OPPeopleActivity" />
+        <component name="com.android.mms/com.yulong.android.contacts.ui.main.ContactMainActivity" />
+        <component name="com.blackberry.contacts/com.android.contacts.activities.PeopleDrawerActivity" />
+        <component name="com.google.android.contacts/com.android.contacts.activities.PeopleActivity" />
+        <component name="com.lenovo.ideafriend/com.lenovo.ideafriend.alias.PeopleActivity" />
+        <component name="com.oneplus.contacts/com.oneplus.contacts.activities.OPPeopleActivity" />
+        <component name="com.samsung.android.contacts/com.android.contacts.activities.PeopleActivity" />
+        <component name="com.sonyericsson.android.socialphonebook/com.sonyericsson.android.socialphonebook.LaunchActivity" />
+        <component name="com.sonymobile.android.contacts/com.android.contacts.activities.PeopleActivity" />
+        <component name="com.samsung.android.app.contacts/com.samsung.android.contacts.contactslist.PeopleActivity" />
+    </slot>
+
+    <slot id="message" alias="ob_slot_message" standard="message">
+        <component name="cn.nubia.mms/cn.nubia.mms.tab.MmsMainActivity" />
+        <component name="com.android.messaging/com.android.messaging.ui.conversationlist.ConversationListActivity" />
+        <component name="com.android.mms/com.android.mms.ui.BootActivity" />
+        <component name="com.android.mms/com.android.mms.ui.ConversationComposer" />
+        <component name="com.android.mms/com.android.mms.ui.ConversationList" />
+        <component name="com.android.mms/com.android.mms.ui.MmsTabActivity" />
+        <component name="com.android.mms/com.android.mms.ui.traditional.MessageLaunchActivity" />
+        <component name="com.android.mms/com.yulong.android.mms.ui.MmsConversationListActivity" />
+        <component name="com.lenovo.ideafriend/com.lenovo.ideafriend.alias.MmsActivity" />
+        <component name="com.oneplus.mms/com.android.mms.ui.ConversationList" />
+        <component name="com.samsung.android.messaging/com.android.mms.ui.ConversationComposer" />
+        <component name="com.sonyericsson.conversations/com.sonyericsson.conversations.ui.ConversationListActivity" />
+        <component name="com.zui.mms/com.fancymaker.mms.ui.XuiMmsMainActivity" />
+    </slot>
+
+    <slot id="browser" alias="ob_slot_browser" standard="browser">
+        <component name="cn.nubia.browser/com.android.browser.BrowserLauncher" />
+        <component name="com.android.browser/com.UCMobile.main.UCMobile" />
+        <component name="com.android.browser/com.android.browser.BrowserActivity" source="browser miui_browser" />
+        <component name="com.android.browser/com.android.browser.GNBrowserActivity" />
+        <component name="com.android.browser/com.android.browser.MainActivity" />
+        <component name="com.android.browser/com.android.browser.launch.SplashActivity" />
+        <component name="com.android.browser/com.google.android.apps.chrome.Main" />
+        <component name="com.heytap.browser/com.android.browser.BrowserActivity" />
+        <component name="com.huawei.browser/com.huawei.browser.Main2" />
+        <component name="com.lenovo.browser/com.lenovo.browser.BrowserActivity" />
+        <component name="com.mokee.yubrowser/com.google.android.apps.chrome.Main" />
+        <component name="com.nearme.browser/com.android.browser.BrowserActivity" />
+        <component name="com.zui.browser/com.zui.browser.BrowserActivity" />
+        <component name="org.cyanogenmod.gello.browser/com.android.browser.BrowserLauncher" />
+        <component name="org.lineageos.jelly/org.lineageos.jelly.MainActivity" />
+        <component name="com.sec.android.app.sbrowser/com.sec.android.app.sbrowser.SBrowserMainActivity" />
+    </slot>
+
+    <slot id="camera" alias="ob_slot_camera" standard="camera">
+        <component name="com.android.camera/com.android.camera.Camera" />
+        <component name="com.android.camera/com.android.camera.CameraActivity" />
+        <component name="com.android.camera/com.android.camera.CameraLauncher" />
+        <component name="com.android.camera2/com.android.camera.CameraLauncher" />
+        <component name="com.blackberry.camera/com.blackberry.camera.ui.coordination.MainActivity" />
+        <component name="com.bluros.camera/com.android.camera.CameraLauncher" />
+        <component name="com.evenwell.camera2/com.android.camera.CameraLauncher" />
+        <component name="com.google.android.GoogleCamera/com.android.camera.CameraLauncher" />
+        <component name="com.hmdglobal.camera2/com.android.camera.CameraLauncher" />
+        <component name="com.htc.camera2/com.htc.camera2.CameraEntry" />
+        <component name="com.huawei.camera/com.huawei.camera" />
+        <component name="com.lenovo.scg/com.lenovo.scg.camera.CameraLauncher" />
+        <component name="com.lge.camera/com.lge.camera.CameraAppLauncher" />
+        <component name="com.meizu.media.camera/com.meizu.media.camera.CameraLauncher" />
+        <component name="com.motorola.cameraone/com.motorola.camera.Camera" />
+        <component name="com.nothing.camera/com.nothing.camera.activity.CameraActivity" />
+        <component name="com.oneplus.camera/com.oneplus.camera.OPCameraActivity" source="oneplus_camera" />
+        <component name="com.oplus.camera/com.oplus.camera.Camera" />
+        <component name="com.oppo.camera/com.oppo.camera.Camera" />
+        <component name="com.sec.android.app.camera/com.sec.android.app.camera.Camera" />
+        <component name="com.sonyericsson.android.camera/com.sonyericsson.android.camera.CameraActivity" />
+        <component name="com.zte.camera/com.zte.camera.CameraActivity" />
+        <component name="com.zui.cameragallery/com.zui.cameragallery.camera.CameraActivity" />
+        <component name="org.codeaurora.snapcam/com.android.camera.CameraLauncher" />
+        <component name="org.cyanogenmod.snap/com.android.camera.CameraLauncher" />
+        <component name="org.lineageos.aperture/org.lineageos.aperture.CameraLauncher" />
+        <component name="org.lineageos.snap/com.android.camera.CameraLauncher" />
+        <component name="org.mokee.snap/com.android.camera.CameraLauncher" />
+    </slot>
+
+    <slot id="gallery" alias="ob_slot_gallery" standard="gallery">
+        <component name="cn.nubia.gallery3d/cn.nubia.gallery3d.app.Gallery" />
+        <component name="com.android.gallery3d/com.android.gallery3d.app.Gallery" />
+        <component name="com.android.gallery3d/com.android.gallery3d.app.GalleryActivity" />
+        <component name="com.android.gallery3d/com.huawei.gallery.app.GalleryMain" />
+        <component name="com.coloros.gallery3d/com.coloros.gallery3d.app.MainActivity" />
+        <component name="com.coloros.gallery3d/com.oppo.gallery3d.app.Gallery" />
+        <component name="com.evenwell.gallery/com.evenwell.gallery.app.Gallery" />
+        <component name="com.htc.albumgp/com.htc.album.AlbumMain.ActivityMainTabHost" />
+        <component name="com.lenovo.gallery/com.lenovo.gallery.app.GalleryActivity" />
+        <component name="com.lewa.gallerynew/com.android.gallery3d.app.GalleryActivity" />
+        <component name="com.meizu.media.gallery/com.meizu.media.gallery.GalleryActivity" />
+        <component name="com.miui.gallery/com.miui.gallery.MainActivity" />
+        <component name="com.miui.gallery/com.miui.gallery.activity.HomePageActivity" />
+        <component name="com.oneplus.gallery/com.oneplus.gallery.OPGalleryActivity" source="oneplus_gallery" />
+        <component name="com.sec.android.gallery3d/com.samsung.android.gallery.app.activity.GalleryActivity" />
+        <component name="com.sec.android.gallery3d/com.sec.android.gallery3d.app.GalleryOpaqueActivity" />
+        <component name="com.sonyericsson.album/com.sonyericsson.album.MainActivity" />
+        <component name="com.tct.gallery3d.bb/com.tct.gallery3d.app.PermissionActivity" />
+        <component name="com.vivo.gallery/com.android.gallery3d.vivo.GalleryTabActivity" />
+        <component name="com.zui.cameragallery/com.zui.cameragallery.gallery.app.GalleryActivity" />
+        <component name="com.zui.gallery/com.zui.gallery.app.GalleryActivity" />
+        <component name="jp.co.sharp.android.picturemanager/jp.co.sharp.android.picturemanager.media.PictureManager" />
+        <component name="org.codeaurora.gallery/com.android.gallery3d.app.GalleryActivity" />
+        <component name="org.lineageos.glimpse/org.lineageos.glimpse.MainActivity" />
+        <component name="org.mokee.venus/com.android.gallery3d.app.GalleryActivity" />
+    </slot>
+
+    <slot id="clock" alias="ob_slot_clock" standard="clock">
+        <component name="cn.nubia.deskclock.preset/cn.nubia.deskclock.DeskClock" />
+        <component name="com.android.BBKClock/com.android.BBKClock.Timer" />
+        <component name="com.android.alarmclock/com.meizu.flyme.alarmclock.DeskClock" />
+        <component name="com.android.deskclock.bb/com.android.deskclock.DeskClock" />
+        <component name="com.android.deskclock/com.android.deskclock.AlarmClock" />
+        <component name="com.android.deskclock/com.android.deskclock.AlarmsMainActivity" />
+        <component name="com.android.deskclock/com.android.deskclock.DeskClock" />
+        <component name="com.android.deskclock/com.android.deskclock.DeskClockTabActivity" source="clock miui_clock" />
+        <component name="com.coloros.alarmclock/com.coloros.alarmclock.AlarmClock" />
+        <component name="com.coloros.alarmclock/com.oplus.alarmclock.AlarmClock" />
+        <component name="com.google.android.deskclock/com.android.deskclock.DeskClock" />
+        <component name="com.htc.android.worldclock/com.htc.android.worldclock.WorldClockTabControl" />
+        <component name="com.lenovo.deskclock/com.lenovo.deskclock.DeskClock" />
+        <component name="com.lge.clock/com.lge.clock.AlarmClockActivity" />
+        <component name="com.oneplus.deskclock/com.oneplus.deskclock.DeskClock" />
+        <component name="com.qiku.android.xtime/qiku.xtime.ui.main.XTimeActivity" />
+        <component name="com.sec.android.app.clockpackage/com.sec.android.app.clockpackage.ClockPackage" />
+        <component name="com.sec.android.app.clockpackagechina/com.sec.android.app.clockpackage.ClockPackage" />
+        <component name="com.smartisanos.clock/com.smartisanos.clock.activity.ClockActivity" />
+        <component name="com.sonyericsson.organizer/com.sonyericsson.organizer.Organizer" />
+        <component name="com.yulong.android.xtime/yulong.xtime.ui.main.XTimeActivity" />
+        <component name="com.zui.deskclock/com.zui.deskclock.DeskClock" />
+        <component name="net.oneplus.deskclock/net.oneplus.deskclock.DeskClock" />
+        <component name="zte.com.cn.alarmclock/zte.com.cn.alarmclock.AlarmClock" />
+    </slot>
+
+    <slot id="calendar" alias="ob_slot_calendar" standard="calendar_dynamic"
+        calendar_prefix="ob_slot_calendar_d" calendar_standard_prefix="calendar_d">
+        <component name="cn.nubia.calendar.preset/cn.nubia.calendar.AllInOneActivity" calendar="true" />
+        <component name="com.android.calendar/com.android.calendar.AllInOneActivity" calendar="true" />
+        <component name="com.android.calendar/com.android.calendar.LaunchActivity" calendar="true" />
+        <component name="com.android.calendar/com.android.calendar.LaunchTasksActivity" calendar="true" />
+        <component name="com.android.calendar/com.android.calendar.homepage.AllInOneActivity" calendar="true" />
+        <component name="com.android.calendar/com.meizu.flyme.calendar.AllInOneActivity" calendar="true" />
+        <component name="com.bbk.calendar/com.bbk.calendar.MainActivity" calendar="true" />
+        <component name="com.blackberry.calendar/com.blackberry.calendar.AllInOneActivity" calendar="true" />
+        <component name="com.coloros.calendar/com.android.calendar.AllInOneActivity" calendar="true" />
+        <component name="com.lenovo.android.calendar/com.lenovo.android.calendar.SplashActivity" calendar="true" />
+        <component name="com.lenovo.calendar/com.lenovo.calendar.splashpic.SplashActivity" calendar="true" />
+        <component name="com.oneplus.calendar/com.android.calendar.AllInOneActivity" calendar="true" />
+        <component name="com.qiku.android.calendar/com.qiku.android.calendar.ui.MenuAnimationActivity" calendar="true" />
+        <component name="com.samsung.android.calendar/com.android.calendar.AllInOneActivity" calendar="true" />
+        <component name="com.samsung.android.calendar/com.samsung.android.app.calendar.activity.MainActivity" calendar="true" />
+        <component name="com.sonymobile.calendar/com.sonymobile.calendar.LaunchActivity" calendar="true" />
+        <component name="com.xiaomi.calendar/com.android.calendar.AllInOneActivity" calendar="true" />
+        <component name="com.xiaomi.calendar/com.android.calendar.homepage.AllInOneActivity" calendar="true" />
+        <component name="com.yulong.android.calendar/com.yulong.android.calendar.ui.MenuAnimationActivity" calendar="true" />
+        <component name="com.zui.calendar/com.zui.calendar.MainActivity" calendar="true" />
+        <component name="org.lineageos.etar/com.android.calendar.AllInOneActivity" calendar="true" />
+    </slot>
+
+    <slot id="calculator" alias="ob_slot_calculator" standard="calculator">
+        <component name="cn.nubia.calculator2.preset/cn.nubia.calculator2.Calculator" />
+        <component name="com.android.bbkcalculator/com.android.bbkcalculator.Calculator" />
+        <component name="com.android.calculator2/com.android.calculator2.Calculator" />
+        <component name="com.android.calculator2/com.android.calculator2.view.BaseActivity" />
+        <component name="com.coloros.calculator/com.android.calculator2.Calculator" />
+        <component name="com.google.android.apps.calculator/com.android.calculator2.Calculator" />
+        <component name="com.google.android.calculator/com.android.calculator2.Calculator" />
+        <component name="com.meizu.flyme.calculator/com.meizu.flyme.calculator.Calculator" />
+        <component name="com.miui.calculator/com.miui.calculator.cal.CalculatorActivity" />
+        <component name="com.oneplus.calculator/com.oneplus.calculator.Calculator" />
+        <component name="com.sec.android.app.popupcalculator/com.sec.android.app.popupcalculator.Calculator" />
+        <component name="com.smartisanos.calculator/com.smartisanos.calculator.Calculator" />
+        <component name="com.sonymobile.exactcalculator/com.sonymobile.exactcalculator.Calculator" />
+        <component name="com.tct.calculator.bb/com.tct.calculator.Calculator" />
+        <component name="com.zui.calculator/com.zui.calculator.Calculator" />
+        <component name="jp.co.sharp.android.calc/jp.co.sharp.android.calc.CalculatorActivity" />
+    </slot>
+
+    <slot id="weather" alias="ob_slot_weather" standard="weather">
+        <component name="cn.nubia.weather/cn.nubia.weather.ui.activity.MainActivity" />
+        <component name="com.coloros.weather/com.coloros.weather.OppoMainActivity" />
+        <component name="com.coloros.weather2/com.oplus.weather.main.view.WeatherMainActivity" />
+        <component name="com.evenwell.weather/com.fihtdc.weather.activity.WeatherDetailActivity" />
+        <component name="com.htc.Weather/com.htc.Weather.WeatherEntry" />
+        <component name="com.huawei.android.totemweather/com.huawei.android.totemweather.WeatherHome" />
+        <component name="com.lge.sizechangable.weather/com.lge.sizechangable.weather.activities.WeatherActivity_Default" />
+        <component name="com.meizu.flyme.weather/com.meizu.flyme.weather.WeatherMainActivity" />
+        <component name="com.miui.weather2/com.miui.weather2.ActivityWeatherMain" />
+        <component name="com.smartisanos.weather/com.smartisanos.weather.CityWeather" />
+        <component name="com.sonymobile.xperiaweather/com.sonymobile.xperiaweather.MainActivity" />
+        <component name="com.vivo.weather/com.vivo.weather.WeatherMain" />
+        <component name="net.oneplus.weather/net.oneplus.weather.app.MainActivity" />
+        <component name="com.sec.android.daemonapp/com.samsung.android.weather.app.AppLauncherActivity" />
+    </slot>
+
+    <slot id="files" alias="ob_slot_files" standard="files">
+        <component name="cn.nubia.myfile/cn.nubia.myfile.CategoryActivity" />
+        <component name="com.android.documentsui/com.android.documentsui.DocumentsActivity" />
+        <component name="com.android.fileexplorer/com.android.fileexplorer.FileExplorerTabActivity" />
+        <component name="com.android.filemanager/com.android.filemanager.FileManagerActivity" />
+        <component name="com.coloros.filemanager/com.coloros.filemanager.Main" source="oppo_files" />
+        <component name="com.coloros.filemanager/com.oplus.filemanager.main.ui.MainActivity" source="oppo_files" />
+        <component name="com.cyanogenmod.filemanager/com.cyanogenmod.filemanager.activities.NavigationActivity" />
+        <component name="com.fihtdc.filemanager/com.fihtdc.filemanager.FileManager" />
+        <component name="com.google.android.documentsui/com.android.documentsui.LauncherActivity" />
+        <component name="com.htc.filemanager/com.htc.filemanager.FileManagerActivity" />
+        <component name="com.huawei.hidisk/com.huawei.hidisk.filemanager.FileManager" />
+        <component name="com.intel.filemanager/com.intel.filemanager.FileMainActivity" />
+        <component name="com.jide.filemanager/com.jide.filemanager.FileManagerActivity" />
+        <component name="com.jrdcom.filemanager.bb/com.jrdcom.filemanager.activity.FileBrowserActivity" />
+        <component name="com.lenovo.FileBrowser/com.lenovo.FileBrowser.activities.FileBrowserMain" />
+        <component name="com.letv.android.filemanager/com.letv.android.filemanager.activities.FileManagerActivity" />
+        <component name="com.lge.filemanager/com.lge.filemanager.view.LaunchActivity" />
+        <component name="com.mediatek.filemanager/com.mediatek.filemanager.FileManagerOperationActivity" />
+        <component name="com.meizu.filemanager/com.meizu.flyme.filemanager.activity.HomeActivity" />
+        <component name="com.oneplus.filemanager/com.oneplus.filemanager.HomePageActivity" source="oneplus_filemanager" />
+        <component name="com.sec.android.app.myfiles/com.sec.android.app.myfiles.MainActivity" />
+        <component name="com.sec.android.app.myfiles/com.sec.android.app.myfiles.common.MainActivity" />
+        <component name="com.smartisanos.filemanager/com.smartisan.filemanager.MainActivity" source="files file_manager" />
+        <component name="com.yulong.android.filebrowser/com.yulong.android.filebrowser.activity.LeadingActivity" />
+        <component name="com.zui.filemanager/com.zui.filemanager.MainActivity" />
+        <component name="org.mokee.filemanager/com.amaze.filemanager.activities.MainActivity" />
+        <component name="zte.com.cn.filer/zte.com.cn.filer.FilerActivity" />
+        <component name="com.sec.android.app.myfiles/com.sec.android.app.myfiles.ui.ForMyFilesAppIconInHomeScreenActivity" />
+    </slot>
+
+    <slot id="settings" alias="ob_slot_settings" standard="settings">
+        <component name="com.android.settings/com.android.settings.GnSettingsTabActivity" />
+        <component name="com.android.settings/com.android.settings.GridSettings" />
+        <component name="com.android.settings/com.android.settings.HWSettings" />
+        <component name="com.android.settings/com.android.settings.MainSettings" />
+        <component name="com.android.settings/com.android.settings.Settings" />
+        <component name="com.android.settings/com.oppo.settings.SettingsActivity" />
+    </slot>
+
+    <slot id="sound_recorder" alias="ob_slot_recorder" standard="sound_recorder">
+        <component name="cn.nubia.soundrecorder.preset/cn.nubia.soundrecorder.SoundRecorderBrowserActivity" />
+        <component name="com.android.bbksoundrecorder/com.android.bbksoundrecorder.SoundRecorder" />
+        <component name="com.android.soundrecorder/com.android.soundrecorder.MzRecorderActivity" />
+        <component name="com.android.soundrecorder/com.android.soundrecorder.SoundRecorder" />
+        <component name="com.android.soundrecorder/com.android.soundrecorder.StartActivity" />
+        <component name="com.coloros.soundrecorder/com.soundrecorder.browsefile.BrowseFile" />
+        <component name="com.evenwell.voicenote/com.evenwell.voicenote.MainActivity" />
+        <component name="com.htc.soundrecorder/com.htc.soundrecorder.SoundRecorderBG" />
+        <component name="com.letv.android.recorder/com.letv.android.recorder.mvp.recorder.view.RecorderActivity" />
+        <component name="com.oneplus.soundrecorder/com.oneplus.soundrecorder.SoundRecorder" source="oneplus_soundrecorder" />
+        <component name="com.sec.android.app.voicenote/com.sec.android.app.voicenote.main.VNMainActivity" />
+        <component name="com.smartisanos.recorder/com.smartisanos.recorder.activity.EmptyActivity" />
+        <component name="com.yulong.android.soundrecorder/com.yulong.android.soundrecorder.CP_SoundRecorder" />
+        <component name="com.zui.recorder/com.zui.recorder.SoundRecorder" />
+        <component name="org.lineageos.recorder/org.lineageos.recorder.RecorderActivity" />
+        <component name="org.mokee.recorder/org.lineageos.recorder.RecorderActivity" />
+    </slot>
+
+    <slot id="themes" alias="ob_slot_themes" standard="themes">
+        <component name="cn.nubia.thememanager/cn.nubia.thememanager.ui.activity.MainActivity" />
+        <component name="com.android.thememanager/com.android.thememanager.ThemeResourceTabActivity" />
+        <component name="com.gionee.change/com.gionee.change.activity.ChangeGridActivity" />
+        <component name="com.heytap.themestore/com.nearme.themespace.activities.ThemeActivity" />
+        <component name="com.huawei.android.thememanager/com.huawei.android.thememanager.HwThemeManagerActivity" />
+        <component name="com.lenovo.themecenter/com.lenovo.themecenter.LoadingActivity" />
+        <component name="com.letv.android.themestore/com.letv.android.themestore.activity.HomeActivity" />
+        <component name="com.letv.android.themestore/com.letv.android.themestore.base.activity.HomeActivity" />
+        <component name="com.miui.themestore/com.miui.thememanagerstore.ThemeResourceTabActivity" />
+        <component name="com.nearme.themespace/com.nearme.themespace.activities.ThemeActivity" />
+        <component name="com.samsung.android.themestore/com.samsung.android.themestore.activity.Launcher" />
+        <component name="com.samsung.android.themestore/com.samsung.android.themestore.activity.WTLauncher" />
+        <component name="com.yulong.android.coolshow/com.yulong.android.coolshow.app.CoolShowActivity" />
+        <component name="com.yunos.theme.thememanager/com.yunos.theme.thememanager.ThemeLogoActivity" />
+        <component name="org.cyanogenmod.theme.chooser/org.cyanogenmod.theme.chooser.ChooserActivity" />
+    </slot>
+
+    <slot id="email" alias="ob_slot_email" standard="email">
+        <component name="com.android.email/com.android.email.activity.EmailActivity" />
+        <component name="com.android.email/com.android.email.activity.Welcome" />
+        <component name="com.android.email/com.android.email.login.activity.WelcomeActivity" />
+        <component name="com.htc.android.mail/com.htc.android.mail.MultipleActivitiesMain" />
+        <component name="com.lenovo.email/com.kingsoft.email.activity.Welcome" />
+        <component name="com.lge.email/com.lge.email.ui.setupwizard.Welcome" />
+        <component name="com.motorola.email/com.android.email.activity.Welcome" />
+        <component name="com.netease.mobimail.oneplus/com.netease.mobimail.activity.LaunchActivity" />
+        <component name="com.samsung.android.email.provider/com.samsung.android.email.ui.activity.MessageListXL" />
+        <component name="com.samsung.android.email.ui/com.samsung.android.email.ui.activity.MessageListXL" />
+        <component name="com.smartisan.email/com.android.email.activity.Welcome" source="dian__zi__you__jian" />
+        <component name="com.sonymobile.email/com.sonymobile.email.activity.Welcome" />
+        <component name="com.vivo.email/com.vivo.email.activity.Welcome" />
+        <component name="com.zui.email/com.kingsoft.email.activity.Welcome" />
+    </slot>
+
+    <slot id="app_store" alias="ob_slot_store" standard="apk_store">
+        <component name="com.bbk.appstore/com.bbk.appstore.ui.AppStore" />
+        <component name="com.heytap.market/com.heytap.market.activity.MainActivity" source="oppo_app_store" />
+        <component name="com.htcmarket/com.htc.android.sense.activity.HelpActivity" />
+        <component name="com.huawei.appmarket/com.huawei.appmarket.MainActivity" />
+        <component name="com.lenovo.leos.appstore/com.lenovo.leos.appstore.activities.Main" />
+        <component name="com.letv.app.appstore/com.letv.app.appstore.MainActivity" />
+        <component name="com.meizu.mstore/com.meizu.flyme.appcenter.activitys.AppMainActivity" />
+        <component name="com.nbc.appstore/com.tencent.assistant.activity.SplashActivity" />
+        <component name="com.oppo.market/com.oppo.market.activity.MainActivity" source="oppo_app_store" />
+        <component name="com.sec.android.app.samsungapps/com.sec.android.app.samsungapps.SamsungAppsMainActivity" />
+        <component name="com.smartisanos.appstore/com.smartisanos.appstore.AppStoreActivity" />
+        <component name="com.xiaomi.market/com.xiaomi.market.ui.DefaultLauncherIcon" source="miui_market" />
+        <component name="com.xiaomi.market/com.xiaomi.market.ui.MarketTabActivity" source="miui_market" />
+    </slot>
+
+    <slot id="scanner" alias="ob_slot_scanner" standard="erweima">
+        <component name="cn.nubia.scanner/cn.nubia.scanner.activity.WelcomeActivity" />
+        <component name="com.coloros.ocrscanner/com.oplus.scanner.ui.main.CameraActivity" />
+        <component name="com.meizu.flyme.scanner/com.meizu.flyme.scanner.activity.ScannerActivity" />
+        <component name="com.xiaomi.scanner/com.xiaomi.scanner.app.ScanActivity" />
+    </slot>
+
+    <slot id="download" alias="ob_slot_download" standard="download">
+        <component name="com.android.documentsui/com.android.documentsui.Launcher" />
+        <component name="com.android.documentsui/com.android.documentsui.LauncherActivity" />
+        <component name="com.android.providers.downloads.ui/com.android.providers.downloads.ui.DownloadActivity" />
+        <component name="com.android.providers.downloads.ui/com.android.providers.downloads.ui.DownloadList" />
+        <component name="com.jide.remixos.downloadsui/com.jide.remixos.downloadsui.JideDownloadStarter" />
+        <component name="com.nbc.filemanager/com.fihtdc.filemanager.FileManager" />
+    </slot>
+
+    <slot id="translate" alias="ob_slot_translate" standard="translate">
+        <component name="com.coloros.translate/com.coloros.translate.ui.main.NewMainActivity" />
+        <component name="com.coloros.translate/com.coloros.translate.ui.MainActivity" />
+        <component name="com.xiaomi.aiasst.vision/com.xiaomi.aiasst.vision.intent.DesktopShortcutRouterActivity" source="miui_translate" />
+        <component name="com.xiaomi.aiasst.vision/com.xiaomi.aiasst.vision.intent.IntentAiTranslateServiceActivity" source="miui_translate" />
+        <component name="com.xiaomi.aiasst.vision/com.xiaomi.aiasst.vision.ui.MainActivity" source="miui_translate" />
+    </slot>
+
+    <slot id="sim_toolkit" alias="ob_slot_sim_toolkit" standard="sim_toolkit">
+        <component name="com.android.stk/com.android.stk.StkLauncherActivity2" />
+        <component name="com.android.stk/com.android.stk.StkLauncherActivity_DualSim" />
+        <component name="com.android.stk/com.android.stk.StkLauncherActivity" />
+        <component name="com.android.stk/com.android.stk.StkMain" />
+        <component name="com.android.stk2/com.android.stk2.StkLauncherActivity" />
+        <component name="com.android.stk/com.android.stk.OplusStkLauncherActivity1" />
+        <component name="com.android.stk/com.android.stk.OplusStkLauncherActivity2" />
+    </slot>
+
+    <!-- ========================================================================= -->
+    <!-- Tier 2: Brand-Cross-Switch Extended Slots (8 categories without generic)  -->
+    <!-- ========================================================================= -->
+
+    <slot id="notes">
+        <component name="com.miui.notes/com.miui.notes.ui.NotesListActivity"
+            alias="ob_slot_notes_miui" standard="miui_note" />
+        <component name="com.miui.notes/com.miui.notes.notesui.feature.note.presentation.list.AINoteListActivity"
+            alias="ob_slot_notes_miui" standard="miui_note" />
+        <component name="com.xiaomi.notes/com.xiaomi.notes.NoteListActivity"
+            alias="ob_slot_notes_miui" standard="miui_note" />
+        <component name="com.coloros.note/com.nearme.note.main.MainActivity"
+            alias="ob_slot_notes_oppo" standard="oppo_notes" />
+        <component name="com.oneplus.note/com.oneplus.note.ui.MainActivity"
+            alias="ob_slot_notes_oneplus" standard="oneplus_note" />
+        <component name="com.smartisanos.notes/com.smartisanos.notes.NotesActivity"
+            alias="ob_slot_notes_smartisan" standard="smartisan_notes" />
+        <component name="com.samsung.android.app.notes/com.samsung.android.app.notes.memolist.MemoListActivity"
+            alias="ob_slot_notes_samsung" standard="samsung_notes" />
+    </slot>
+
+    <slot id="compass">
+        <component name="com.miui.compass/com.miui.compass.CompassActivity"
+            alias="ob_slot_compass_miui" standard="miui_compass" />
+        <component name="com.coloros.compass2/com.coloros.compass.flat.FlatCompass"
+            alias="ob_slot_compass_oppo" standard="oppo_compass" />
+    </slot>
+
+    <slot id="security">
+        <component name="com.miui.securitycenter/com.miui.securityscan.MainActivity"
+            alias="ob_slot_security_miui" standard="miui_security" />
+        <component name="com.miui.securitymanager/com.miui.securitymain.SCMainEntryActivity"
+            alias="ob_slot_security_miui" standard="miui_security" />
+        <component name="com.color.safecenter/com.color.safecenter.SecureSafeMainActivity"
+            alias="ob_slot_security_oppo" standard="oppo_security" />
+        <component name="com.coloros.safecenter/com.coloros.safecenter.FakeActivity"
+            alias="ob_slot_security_oppo" standard="oppo_security" />
+        <component name="com.coloros.safecenter/com.coloros.safecenter.SecureSafeMainActivity"
+            alias="ob_slot_security_oppo" standard="oppo_security" />
+        <component name="com.oplus.phonemanagerlite/com.oplus.phonemanagerlite.MainActivity"
+            alias="ob_slot_security_oppo" standard="oppo_security" />
+        <component name="com.coloros.phonemanager/com.oplus.phonemanager.FakeActivity"
+            alias="ob_slot_security_oppo" standard="oppo_security" />
+        <component name="com.huawei.systemmanager/com.huawei.systemmanager.mainscreen.MainScreenActivity"
+            alias="ob_slot_security_emui" standard="emui_systemmanager" />
+    </slot>
+
+    <slot id="video">
+        <component name="com.heytap.yoli/com.heytap.yoli.icon_org"
+            alias="ob_slot_video_oppo" standard="oppo_video" />
+        <component name="com.huawei.hwvplayer/com.huawei.hwvplayer.framework.MainActivity"
+            alias="ob_slot_video_emui" standard="emui_hwvplayer" />
+    </slot>
+
+    <slot id="remote">
+        <component name="com.duokan.phone.remotecontroller/com.xiaomi.mitv.phone.remotecontroller.HoriWidgetMainActivityV2"
+            alias="ob_slot_remote_miui" standard="miui_remote" />
+        <component name="com.oplus.consumerIRApp/com.oplus.consumerIRApp.navigation.LauncherActivity"
+            alias="ob_slot_remote_oppo" standard="oppo_remote" />
+    </slot>
+
+    <slot id="wallet">
+        <component name="com.mipay.wallet/com.mipay.wallet.ui.MipayEntryActivity"
+            alias="ob_slot_wallet_miui" standard="miui_wallet" />
+        <component name="com.mipay.wallet/com.xiaomi.jr.app.MiFinanceActivity"
+            alias="ob_slot_wallet_miui" standard="miui_wallet" />
+        <component name="com.finshell.wallet/com.nearme.wallet.SplashActivity"
+            alias="ob_slot_wallet_oppo" standard="oppo_wallet" />
+        <component name="com.samsung.android.spay/com.samsung.android.spay.ui.SpayMainActivity"
+            alias="ob_slot_wallet_samsung" standard="samsung_pay" />
+    </slot>
+
+    <slot id="game_space">
+        <component name="com.miui.securityadd/com.miui.gamebooster.GameBoosterLauncherAlias"
+            alias="ob_slot_game_miui" standard="miui_game_booster" />
+        <component name="com.coloros.gamespace/com.coloros.gamespace.activity.MainActivity"
+            alias="ob_slot_game_oppo" standard="oppo_game_space" />
+        <component name="com.oplus.games/com.oplus.assistant.activity.SpeedUpStartActivity"
+            alias="ob_slot_game_oppo" standard="oppo_game_space" />
+        <component name="com.oneplus.gamespace/com.oneplus.gamespace.ui.main.MainActivity"
+            alias="ob_slot_game_oneplus" standard="game_space" />
+        <component name="com.smartisanos.gamestore/com.smartisanos.gamestore.GameStoreActivity"
+            alias="ob_slot_game_smartisan" standard="you__xi__zhong__xin" />
+        <component name="com.samsung.android.game.gamehome/com.samsung.android.game.gamehome.activity.StartActivity"
+            alias="ob_slot_game_samsung" standard="samsung_game_launcher" />
+        <component name="com.samsung.android.game.gamehome/com.samsung.android.game.gamehome.activity.StartActivityCN"
+            alias="ob_slot_game_samsung" standard="samsung_game_launcher" />
+    </slot>
+
+    <slot id="phone_clone">
+        <component name="com.miui.backup.transfer/com.miui.backup.ui.TransMainActivity"
+            alias="ob_slot_clone_miui" standard="move_to_miui" />
+        <component name="com.miui.huanji/com.miui.huanji.MainActivity"
+            alias="ob_slot_clone_miui" standard="move_to_miui" />
+        <component name="com.coloros.backuprestore/com.oplus.phoneclone.PhoneCloneMainActivity"
+            alias="ob_slot_clone_oppo" standard="oppo_phone_clone" />
+        <component name="com.oneplus.backuprestore/com.oneplus.backuprestore.activity.BootActivity"
+            alias="ob_slot_clone_oneplus" standard="oneplus_switch" />
+        <component name="com.sec.android.easyMover/com.sec.android.easyMover.ui.launch.LauncherActivity"
+            alias="ob_slot_clone_samsung" standard="samsung_smart_switch" />
+    </slot>
+
+    <!-- ========================================================================= -->
+    <!-- Selectable System Icon Styles (5 profiles)                                -->
+    <!-- ========================================================================= -->
+
+    <system key="standard" title="@string/icon_system_default" subtitle="Android"
+        preview="phone message browser camera gallery clock files calculator settings" />
+
+    <system key="miui" title="@string/icon_system_xiaomi" subtitle="HyperOS / MIUI"
+        brands="xiaomi redmi poco"
+        preview="miui_phone miui_sms miui_contacts miui_browser miui_camera miui_gallery miui_clock miui_calculator miui_settings">
+        <override slot="music" variant="miui_music" />
+        <override slot="phone" variant="miui_phone" />
+        <override slot="contacts" variant="miui_contacts" />
+        <override slot="message" variant="miui_sms" />
+        <override slot="browser" variant="miui_browser" />
+        <override slot="camera" variant="miui_camera" />
+        <override slot="gallery" variant="miui_gallery" />
+        <override slot="clock" variant="miui_clock" />
+        <override slot="calendar" variant="miui_calendar" calendar_prefix="miui_calendar_d" />
+        <override slot="calculator" variant="miui_calculator" />
+        <override slot="weather" variant="miui_weather" />
+        <override slot="files" variant="miui_fileexplorer" />
+        <override slot="settings" variant="miui_settings" />
+        <override slot="sound_recorder" variant="miui_recorder" />
+        <override slot="themes" variant="miui_themes" />
+        <override slot="app_store" variant="miui_market" />
+        <override slot="scanner" variant="miui_scanner" />
+        <override slot="download" variant="miui_downloads" />
+        <override slot="translate" variant="miui_translate" />
+        <override slot="notes" variant="miui_note" />
+        <override slot="compass" variant="miui_compass" />
+        <override slot="security" variant="miui_security" />
+        <override slot="remote" variant="miui_remote" />
+        <override slot="wallet" variant="miui_wallet" />
+        <override slot="game_space" variant="miui_game_booster" />
+        <override slot="phone_clone" variant="move_to_miui" />
+    </system>
+
+    <system key="coloros" title="OPPO" subtitle="ColorOS" brands="oppo realme"
+        preview="oppo_phone oppo_message oppo_contacts oppo_camera oppo_gallery oppo_clock oppo_calendar oppo_weather oppo_settings">
+        <override slot="music" variant="oppo_music" />
+        <override slot="phone" variant="oppo_phone" />
+        <override slot="contacts" variant="oppo_contacts" />
+        <override slot="message" variant="oppo_message" />
+        <override slot="browser" variant="oppo_browser" />
+        <override slot="camera" variant="oppo_camera" />
+        <override slot="gallery" variant="oppo_gallery" />
+        <override slot="clock" variant="oppo_clock" />
+        <override slot="calendar" variant="oppo_calendar" calendar_prefix="oppo_calendar_d" />
+        <override slot="calculator" variant="oppo_calculator" />
+        <override slot="weather" variant="oppo_weather" />
+        <override slot="files" variant="oppo_files" />
+        <override slot="settings" variant="oppo_settings" />
+        <override slot="sound_recorder" variant="oppo_sound_recorder" />
+        <override slot="themes" variant="oppo_themes" />
+        <override slot="email" variant="oppo_email" />
+        <override slot="app_store" variant="oppo_app_store" />
+        <override slot="scanner" variant="oppo_ai_scanner" />
+        <override slot="download" variant="oppo_download" />
+        <override slot="translate" variant="oppo_translate" />
+        <override slot="sim_toolkit" variant="oppo_sim_toolkit" />
+        <override slot="notes" variant="oppo_notes" />
+        <override slot="compass" variant="oppo_compass" />
+        <override slot="security" variant="oppo_security" />
+        <override slot="video" variant="oppo_video" />
+        <override slot="remote" variant="oppo_remote" />
+        <override slot="wallet" variant="oppo_wallet" />
+        <override slot="game_space" variant="oppo_game_space" />
+        <override slot="phone_clone" variant="oppo_phone_clone" />
+    </system>
+
+    <system key="coloros_alt" title="OPPO Alt" subtitle="ColorOS Classic"
+        preview="oppo_phone_alt oppo_message_alt oppo_contacts_alt oppo_camera_alt oppo_gallery_alt oppo_clock_alt oppo_calendar_alt oppo_weather_alt oppo_settings">
+        <override slot="music" variant="oppo_music_alt" />
+        <override slot="phone" variant="oppo_phone_alt" />
+        <override slot="contacts" variant="oppo_contacts_alt" />
+        <override slot="message" variant="oppo_message_alt" />
+        <override slot="browser" variant="oppo_browser_alt" />
+        <override slot="camera" variant="oppo_camera_alt" />
+        <override slot="gallery" variant="oppo_gallery_alt" />
+        <override slot="clock" variant="oppo_clock_alt" />
+        <override slot="calendar" variant="oppo_calendar_alt" calendar_prefix="oppo_calendar_alt_d" />
+        <override slot="calculator" variant="oppo_calculator_alt" />
+        <override slot="weather" variant="oppo_weather_alt" />
+        <override slot="files" variant="oppo_files_alt" />
+        <override slot="settings" variant="oppo_settings" />
+        <override slot="sound_recorder" variant="oppo_sound_recorder_alt" />
+        <override slot="themes" variant="oppo_themes_alt" />
+        <override slot="email" variant="oppo_email_alt" />
+        <override slot="app_store" variant="oppo_app_store_alt" />
+        <override slot="scanner" variant="oppo_ai_scanner" />
+        <override slot="download" variant="oppo_download" />
+        <override slot="translate" variant="oppo_translate_alt" />
+        <override slot="sim_toolkit" variant="oppo_sim_toolkit" />
+        <override slot="notes" variant="oppo_notes" />
+        <override slot="compass" variant="oppo_compass" />
+        <override slot="security" variant="oppo_security_alt" />
+        <override slot="video" variant="oppo_video" />
+        <override slot="remote" variant="oppo_remote" />
+        <override slot="wallet" variant="oppo_wallet" />
+        <override slot="game_space" variant="oppo_game_space_alt" />
+        <override slot="phone_clone" variant="oppo_phone_clone" />
+    </system>
+
+    <system key="oneplus" title="@string/icon_system_oneplus" subtitle="OxygenOS" brands="oneplus"
+        preview="oneplus_camera oneplus_gallery oneplus_music oneplus_filemanager oneplus_soundrecorder oneplus_note game_space oneplus_switch">
+        <override slot="music" variant="oneplus_music" />
+        <override slot="camera" variant="oneplus_camera" />
+        <override slot="gallery" variant="oneplus_gallery" />
+        <override slot="files" variant="oneplus_filemanager" />
+        <override slot="sound_recorder" variant="oneplus_soundrecorder" />
+        <override slot="notes" variant="oneplus_note" />
+        <override slot="game_space" variant="game_space" />
+        <override slot="phone_clone" variant="oneplus_switch" />
+    </system>
+
+    <system key="smartisan" title="@string/icon_system_smartisan" subtitle="Smartisan OS" brands="smartisan"
+        preview="music file_manager dian__zi__you__jian smartisan_notes you__xi__zhong__xin smartisan_idearpills">
+        <override slot="files" variant="file_manager" />
+        <override slot="email" variant="dian__zi__you__jian" />
+        <override slot="notes" variant="smartisan_notes" />
+        <override slot="game_space" variant="you__xi__zhong__xin" />
+    </system>
+
+    <!-- Other OEMs participate in universal slots above and use built-in defaults when not overridden. -->
+    <system key="emui" title="@string/icon_system_huawei" subtitle="EMUI" brands="huawei"
+        preview="emui_hwvplayer emui_systemmanager emui_vassistant emui_health emui_hwouc" />
+    <system key="google" title="Google" subtitle="Pixel" brands="google"
+        preview="google_message chrome google_photo google_maps files_go googleplay gmail" />
+    <system key="samsung" title="@string/icon_system_samsung" subtitle="One UI" brands="samsung"
+        preview="samsung_phone samsung_messages samsung_contacts samsung_camera samsung_gallery samsung_clock samsung_calendar samsung_weather samsung_browser">
+        <override slot="music" variant="samsung_music" />
+        <override slot="phone" variant="samsung_phone" />
+        <override slot="contacts" variant="samsung_contacts" />
+        <override slot="message" variant="samsung_messages" />
+        <override slot="browser" variant="samsung_browser" />
+        <override slot="camera" variant="samsung_camera" />
+        <override slot="gallery" variant="samsung_gallery" />
+        <override slot="clock" variant="samsung_clock" />
+        <override slot="calendar" variant="samsung_calendar" calendar_prefix="samsung_calendar_d" />
+        <override slot="calculator" variant="samsung_calculator" />
+        <override slot="weather" variant="samsung_weather" />
+        <override slot="files" variant="samsung_files" />
+        <override slot="settings" variant="samsung_settings" />
+        <override slot="sound_recorder" variant="samsung_sound_recorder" />
+        <override slot="themes" variant="samsung_themes" />
+        <override slot="email" variant="samsung_email" />
+        <override slot="app_store" variant="samsung_app_store" />
+        <override slot="notes" variant="samsung_notes" />
+        <override slot="wallet" variant="samsung_pay" />
+        <override slot="game_space" variant="samsung_game_launcher" />
+        <override slot="phone_clone" variant="samsung_smart_switch" />
+    </system>
+    <system key="sony" title="@string/icon_system_sony" subtitle="Xperia" brands="sony"
+        preview="sony_support" />
+    <system key="vivo" title="vivo" subtitle="OriginOS" brands="vivo iqoo" preview="easy_share" />
+    <system key="nothing" title="Nothing" subtitle="Nothing OS" brands="nothing" preview="nothing_glyph_composer" />
+</variants>

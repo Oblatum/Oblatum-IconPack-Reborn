@@ -19,7 +19,7 @@
         Set the bool below to true if you want your static picture to be set by default, instead
         of user's wallpaper. Otherwise, leave it as false.
     -->
-    <string name="static_icons_preview_picture"></string>
+    <string name="static_icons_preview_picture">default_preview_wallpaper</string>
     <bool name="static_icons_preview_picture_by_default">false</bool>
 
     <!--
@@ -45,7 +45,7 @@
     <!--
         Set to true if your icon pack includes adaptive icons. false otherwise
     -->
-    <bool name="includes_adaptive_icons">true</bool>
+    <bool name="includes_adaptive_icons">false</bool>
 
     <!-- Icon Pack designer/owner e-mail -->
     <string name="email">oblatum@qq.com</string>
@@ -79,6 +79,6 @@
     -->
     <string name="arctic_backend_api_key" translatable="false"></string>
 
-    <string name="apptracker_access_key" translatable="false">INJECT_APPTRACKER_KEY</string>
-    <string name="apptracker_base_url" translatable="false">INJECT_APPTRACKER_URL</string>
+    <string name="apptracker_access_key" translatable="false" formatted="false">INJECT_APPTRACKER_KEY</string>
+    <string name="apptracker_base_url" translatable="false" formatted="false">INJECT_APPTRACKER_URL</string>
 </resources>

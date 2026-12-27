@@ -1,11 +1,22 @@
+import com.android.build.api.artifact.SingleArtifact
+
 apply plugin: 'com.android.application'
-apply plugin: 'org.jetbrains.kotlin.android'
 apply plugin: 'kotlin-parcelize'
-apply plugin: 'com.google.devtools.ksp'
+apply plugin: 'org.jetbrains.kotlin.plugin.compose'
+
+def isPreview = providers.gradleProperty('oblatumPreview').orNull == 'true'
+def releaseStore = providers.environmentVariable('OBLATUM_KEYSTORE').orNull
+
+base {
+    archivesName = MyApp.appId + (isPreview ? ".preview-" : "-") + MyApp.versionName
+}
 
 android {
 
     namespace MyApp.appId
+    compileSdk Versions.targetSdk
+    compileSdkMinor 2
+    buildToolsVersion Versions.buildTools
     defaultConfig {
         buildConfigField("String", "ONESIGNAL_APP_ID", "\"$OneSignal.appId\"")
         manifestPlaceholders = [
@@ -14,37 +25,40 @@ android {
         ]
         applicationId MyApp.appId
         minSdkVersion Versions.minSdk
-        compileSdk Versions.targetSdk
         targetSdkVersion Versions.targetSdk
         versionCode MyApp.version
         versionName MyApp.versionName
-        setProperty("archivesBaseName", applicationId + "-" + versionName)
+        if (isPreview) {
+            applicationIdSuffix '.preview'
+            versionNameSuffix '-preview'
+            versionCode providers.gradleProperty('oblatumPreviewCode').getOrElse(MyApp.version.toString()).toInteger()
+        }
         vectorDrawables.useSupportLibrary = true
-        proguardFiles 'proguard-android-optimize.txt', 'proguard-rules.pro'
+    }
 
-        ksp {
-            arg("room.schemaLocation", "$projectDir/schemas")
-            arg("room.incremental", "true")
-            arg("room.expandProjection", "true")
+    signingConfigs {
+        if (!isPreview && releaseStore) {
+            release {
+                storeFile file(releaseStore)
+                keyAlias providers.environmentVariable('SIGNING_KEY_ALIAS').orNull
+                storePassword providers.environmentVariable('SIGNING_STORE_PASSWORD').orNull
+                keyPassword providers.environmentVariable('SIGNING_KEY_PASSWORD').orNull
+            }
         }
     }
 
     buildTypes {
-        buildTypes.each {
-            it.buildConfigField("String", "ONESIGNAL_APP_ID", "\"$OneSignal.appId\"")
-        }
         release {
+            if (isPreview) signingConfig signingConfigs.debug
+            else if (releaseStore) signingConfig signingConfigs.release
             debuggable false
             zipAlignEnabled true
             minifyEnabled true
             shrinkResources false
-            proguardFiles 'proguard-android-optimize.txt', 'proguard-rules.pro'
+            proguardFiles getDefaultProguardFile('proguard-android-optimize.txt'), 'proguard-rules.pro'
         }
     }
 
-    sourceSets {
-        main.java.srcDirs += 'src/main/kotlin'
-    }
     packagingOptions {
         resources {
             pickFirsts += [
@@ -62,12 +76,9 @@ android {
         targetCompatibility JavaVersion.VERSION_17
     }
 
-    kotlinOptions {
-        jvmTarget = '17'
-    }
-
     buildFeatures {
         buildConfig = true
+        compose = true
     }
     lint {
         abortOnError false
@@ -77,23 +88,59 @@ android {
 }
 
 dependencies {
-    implementation(Libs.blueprint) {
+    testImplementation 'junit:junit:4.13.2'
+    def blueprintVersion = providers.gradleProperty('blueprintVersion').getOrElse('local')
+    implementation("${Libs.blueprint}:$blueprintVersion") {
         transitive = true
     }
+    implementation Libs.miuix
+    implementation Libs.miuixPreference
+    implementation Libs.miuixBlur
+    implementation Libs.miuixGlass
+    implementation Libs.miuixIcons
     // TODO: Remove comment marks to enable
     // implementation Libs.oneSignal
 }
 
-// Task to copy XML files from res/xml to assets
-tasks.register('copyXMLs', Copy) {
-    from "$projectDir/src/main/res/xml/appfilter.xml",
-         "$projectDir/src/main/res/xml/drawable.xml"
-    into "$projectDir/src/main/assets/"
-}
+// Generated sources overlay the authoring XML. Never rewrite tracked files in preBuild.
+androidComponents {
+    onVariants(selector().all()) { variant ->
+        def title = variant.name.capitalize()
+        def xml = layout.projectDirectory.dir('src/main/res/xml')
+        def generator = rootProject.layout.projectDirectory.file('scripts/icon_variants.py')
+        def mappings = tasks.register("generate${title}IconMappings", GenerateIconMappings) { job ->
+            job.script.set(generator)
+            job.catalog.set(xml.file('blueprint_icon_variants.xml'))
+            job.appfilter.set(xml.file('appfilter.xml'))
+            job.picker.set(xml.file('drawable.xml'))
+            job.preview.set(isPreview)
+        }
+        variant.sources.res.addGeneratedSourceDirectory(mappings, { it.resDir })
+        variant.sources.assets.addGeneratedSourceDirectory(mappings, { it.assetsDir })
 
-// Run copyXMLs before preBuild to ensure assets are up-to-date
-afterEvaluate {
-    tasks.named('preBuild').configure {
-        dependsOn tasks.named('copyXMLs')
+        def signing = android.buildTypes.getByName(variant.buildType).signingConfig
+        def linked = variant.artifacts.get(SingleArtifact.RUNTIME_SYMBOL_LIST.INSTANCE)
+        def sdkDir = sdkComponents.sdkDirectory
+        def androidJar = sdkComponents.bootClasspath.map { files ->
+            files.find { it.asFile.name == "android.jar" }
+        }
+        def splits = tasks.register("generate${title}IconSplits", GenerateIconSplits) { job ->
+            job.script.set(generator)
+            job.catalog.set(xml.file('blueprint_icon_variants.xml'))
+            job.symbols.set(linked)
+            job.platform.set(androidJar)
+            job.tools.set(sdkDir.map { it.dir("build-tools/${Versions.buildTools}").asFile.absolutePath })
+            job.appId.set(variant.applicationId)
+            job.version.set(variant.outputs.first().versionCode)
+            job.minSdk.set(variant.minSdk.apiLevel)
+            if (signing != null) {
+                job.dependsOn("validateSigning${title}")
+                job.store.fileValue(signing.storeFile)
+                job.alias.set(signing.keyAlias)
+                job.storePassword.set(signing.storePassword)
+                job.keyPassword.set(signing.keyPassword)
+            }
+        }
+        variant.sources.assets.addGeneratedSourceDirectory(splits, { it.assetsDir })
     }
 }

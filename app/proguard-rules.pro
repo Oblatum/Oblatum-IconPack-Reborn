@@ -23,6 +23,12 @@
 -keep class dev.jahir.frames.** { *; }
 -keep class dev.jahir.kuper.** { *; }
 -keep class dev.jahir.blueprint.** { *; }
+-keep class com.oblatum.iconpack.ui.miuix.OblatumSettingsFragment { *; }
+-keep class com.oblatum.iconpack.WallpaperColorsApi27 { *; }
+# Isolate API 33+ miuix-blur / miuix-glass / RuntimeShader symbols from R8 inlining into API 24-32 verified classes.
+-keep class com.oblatum.iconpack.ui.miuix.HyperOsGlassChrome { *; }
+-keep class com.oblatum.iconpack.ui.miuix.OblatumPaperApi33Chrome { *; }
+-keep class com.oblatum.iconpack.ui.miuix.OblatumVellumApi33 { *; }
 
 -keep class androidx.core.app.CoreComponentFactory { *; }
 -keep class com.google.**
@@ -67,5 +73,9 @@
 # is used.
 -keep,allowobfuscation,allowshrinking class kotlin.coroutines.Continuation
 
--dontwarn
--ignorewarnings
+# Targeted suppressions for optional transitive references (avoid blanket -dontwarn/-ignorewarnings)
+-dontwarn top.yukonga.miuix.kmp.blur.**
+-dontwarn com.onesignal.**
+-dontwarn org.kustom.**
+-dontwarn com.github.javiersantos.**
+-dontwarn dev.jahir.**

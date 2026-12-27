@@ -1,0 +1,12 @@
+<data-extraction-rules>
+    <cloud-backup>
+        <exclude domain="sharedpref" path="icon_install.xml" />
+        <exclude domain="sharedpref" path="privacy.xml" />
+        <exclude domain="sharedpref" path="oblatum_changelog_state.xml" />
+    </cloud-backup>
+    <device-transfer>
+        <exclude domain="sharedpref" path="icon_install.xml" />
+        <exclude domain="sharedpref" path="privacy.xml" />
+        <exclude domain="sharedpref" path="oblatum_changelog_state.xml" />
+    </device-transfer>
+</data-extraction-rules>

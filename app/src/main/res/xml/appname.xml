@@ -1,15 +1,1749 @@
 <?xml version="1.0" encoding="utf-8"?>
 <appnames>
-    <!--
-			Default (fallback) icon name mapping.
-			key: drawable resource name (without extension)
-			value: display name
-
-			Example:
-			<item drawable="amber_circle" name="Amber Circle" />
-		-->
+    <item drawable="a_123__yun__pan" name="123 Yun Pan" />
+    <item drawable="a_139__you__xiang" name="139 You Xiang" />
+    <item drawable="a_1password" name="1Password" />
+    <item drawable="a_4399__you__xi__he" name="4399 You Xi He" />
+    <item drawable="a_50yin" name="50Yin Origin" />
+    <item drawable="a_58__tong__cheng" name="58.com" />
+    <item drawable="a_95fen" name="95fen" />
+    <item drawable="a__li__yun__pan" name="A Li Yun Pan" />
+    <item drawable="abbey" name="Abbey Music Player" />
+    <item drawable="abc" name="Abc" />
+    <item drawable="accubattery" name="AccuBattery" />
+    <item drawable="acfun" name="AcFun" />
+    <item drawable="acrobat" name="Adobe Acrobat Reader" />
+    <item drawable="actinium" name="Actinium" />
+    <item drawable="action_launcher" name="Action Launcher" />
+    <item drawable="ad_wars" name="Ad Wars" />
+    <item drawable="adguard" name="AdGuard" />
+    <item drawable="adm_pro" name="ADM Pro" />
+    <item drawable="adobe_capture" name="Adobe Capture" />
+    <item drawable="adobe_flashplayer" name="Adobe Flash Player" />
+    <item drawable="adobe_lrmobile" name="Adobe Lightroom" />
+    <item drawable="adobe_scan" name="Adobe Scan" />
+    <item drawable="adobe_xd" name="Adobe XD" />
+    <item drawable="aether_lsposed" name="Aether" />
+    <item drawable="afdian" name="Afdian" />
+    <item drawable="afterpay" name="Afterpay" />
+    <item drawable="agc_gcam_v14" name="AGC GCam v14" />
+    <item drawable="agc_gcam_v5" name="AGC GCam v5" />
+    <item drawable="ai__wan__ji__gong__ju__xiang" name="Ai Wan Ji Gong Ju Xiang" />
+    <item drawable="aide" name="AIDE- IDE for Android Java C++" />
+    <item drawable="aihuishou" name="Aihuishou" />
+    <item drawable="aijiang_dango" name="Aijiang Dango" />
+    <item drawable="aijiang_handdrawn" name="Aijiang Handdrawn" />
+    <item drawable="aijiasu" name="Aijiasu" />
+    <item drawable="ainanning" name="Ainanning" />
+    <item drawable="aios_3d_iconpack" name="Aios 3d Iconpack" />
+    <item drawable="airbattery" name="AirBattery" />
+    <item drawable="airdroid" name="AirDroid" />
+    <item drawable="airfrozen" name="AirFrozen" />
+    <item drawable="ali_smartdail" name="Ali Smartdail" />
+    <item drawable="alibaba" name="Alibaba" />
+    <item drawable="aliexpress" name="AliExpress" />
+    <item drawable="alipay" name="Alipay" />
+    <item drawable="aliyun" name="Aliyun" />
+    <item drawable="aliyun_alink" name="Aliyun Alink" />
+    <item drawable="allhistory" name="Allhistory" />
+    <item drawable="aloha" name="Aloha" />
+    <item drawable="alook" name="Alook" />
+    <item drawable="alterx" name="AlterX" />
+    <item drawable="amalor" name="Amalor" />
+    <item drawable="amazon" name="Amazon Shopping" />
+    <item drawable="ampere" name="Ampere" />
+    <item drawable="android_p_ify" name="Android P ify" />
+    <item drawable="angry_birds2" name="Angry Birds 2" />
+    <item drawable="anich" name="AniCh" />
+    <item drawable="animeko" name="Animeko" />
+    <item drawable="animepipe" name="AnimePipe" />
+    <item drawable="aniyomi" name="Aniyomi" />
+    <item drawable="anjuke" name="Anjuke" />
+    <item drawable="ankidroid" name="AnkiDroid" />
+    <item drawable="ansole" name="Ansole" />
+    <item drawable="ant_fortune" name="Ant Fortune" />
+    <item drawable="antutu" name="Antutu" />
+    <item drawable="anxin_overtime" name="Anxin Overtime" />
+    <item drawable="anyview" name="Anyview Reader" />
+    <item drawable="anz_plus" name="ANZ Plus" />
+    <item drawable="apex" name="Apex Launcher" />
+    <item drawable="apk_store" name="App Store" />
+    <item drawable="apkmirror" name="APKMirror" />
+    <item drawable="apkpure" name="APKPure" />
+    <item drawable="apktool_m" name="Apktool M" />
+    <item drawable="aplayer" name="APlayer" />
+    <item drawable="apowersoft_eraser" name="Apowersoft Eraser" />
+    <item drawable="app_51_green" name="51 Video" />
+    <item drawable="app_91_red" name="91 Video" />
+    <item drawable="app__fen__xiang" name="App Fen Xiang" />
     <item drawable="app_logo" name="Oblatum IconPack" />
+    <item drawable="app_market_orange" name="App Market" />
+    <item drawable="app_qq" name="App Qq" />
+    <item drawable="app_tracker" name="App Tracker" />
+    <item drawable="apple_music" name="Apple Music" />
+    <item drawable="appopsx" name="AppOpsX" />
+    <item drawable="aqjypt" name="Aqjypt" />
+    <item drawable="arcaea" name="Arcaea" />
+    <item drawable="artwork_provider" name="Artwork Provider" />
+    <item drawable="asphalt9" name="Asphalt 9" />
+    <item drawable="astrobox" name="AstroBox" />
+    <item drawable="asus_router" name="ASUS Router" />
+    <item drawable="audiofx" name="AudioFX" />
+    <item drawable="aurora_store" name="Aurora Store" />
+    <item drawable="authenticator" name="Authenticator" />
+    <item drawable="autohome" name="Autohome" />
+    <item drawable="avplay" name="AvPlay" />
+    <item drawable="awesome_qr" name="Awesome QR" />
+    <item drawable="b612" name="B612 Camera&amp;Photo/Video Editor" />
+    <item drawable="b612_jimeng" name="Faceu" />
+    <item drawable="babel_browser" name="Babel Browser" />
+    <item drawable="baicizhan" name="Baicizhan" />
+    <item drawable="baidu" name="Baidu" />
+    <item drawable="baidu_browser" name="Baidu Browser" />
+    <item drawable="baidu_homework" name="Baidu Homework" />
+    <item drawable="baidu_input" name="Baidu Input" />
+    <item drawable="baidu_map" name="Baidu Maps" />
+    <item drawable="baidu_netdisk" name="Baidu Netdisk" />
+    <item drawable="baidu_nuomi" name="Baidu Nuomi" />
+    <item drawable="baidu_read" name="Baidu Read" />
+    <item drawable="baidu_tieba" name="Baidu Tieba" />
+    <item drawable="baidu_translate" name="Baidu Translate" />
+    <item drawable="baidu_tuiguang" name="Baidu Tuiguang" />
+    <item drawable="baiguoyuan" name="Baiguoyuan" />
+    <item drawable="baimiao" name="Baimiao" />
+    <item drawable="bangumi" name="Bangumi" />
+    <item drawable="bank_jiangsu" name="Bank Jiangsu" />
+    <item drawable="bank_pingan" name="Bank Pingan" />
+    <item drawable="bankcomm" name="Bankcomm" />
+    <item drawable="banyuetan" name="Banyuetan" />
+    <item drawable="bar_iconpack" name="Bar Icon Pack" />
+    <item drawable="baseus" name="Baseus" />
+    <item drawable="battery_guru" name="Battery Guru" />
+    <item drawable="bcut" name="BCut" />
+    <item drawable="behance" name="Behance" />
+    <item drawable="belong" name="Belong" />
+    <item drawable="benghuai3" name="Benghuai3" />
+    <item drawable="beoplay" name="Beoplay" />
+    <item drawable="beyond_gravity" name="Beyond Gravity" />
+    <item drawable="bifrostv" name="BifrostV" />
+    <item drawable="bilibili" name="bilibili" />
+    <item drawable="bilibili_blue" name="Bilibili Blue" />
+    <item drawable="bilibili_cn" name="Bilibili (Play)" />
+    <item drawable="bilibili_comic" name="Bilibili Comic" />
+    <item drawable="bilibili_link" name="Bilibili Link" />
+    <item drawable="bilipai" name="BiliPai" />
+    <item drawable="binfen_jelly" name="Binfen Jelly" />
+    <item drawable="bing_dict" name="Bing Dict" />
+    <item drawable="bitwarden" name="Bitwarden" />
+    <item drawable="biubiu_jiasuqi" name="Biubiu Jiasuqi" />
+    <item drawable="blackhouse" name="Blackhouse" />
+    <item drawable="blackmagic_camera" name="Blackmagic Camera" />
+    <item drawable="blockads" name="BlockAds" />
+    <item drawable="blue_archive" name="Blue Archive" />
+    <item drawable="bluecoins" name="Bluecoins" />
+    <item drawable="blued" name="Blued" />
+    <item drawable="blued_int" name="Blued International" />
+    <item drawable="bluemail" name="BlueMail" />
+    <item drawable="bluesky" name="Bluesky" />
+    <item drawable="blurone" name="Blurone" />
+    <item drawable="bmap" name="Bmap" />
+    <item drawable="boa" name="Bank of America" />
+    <item drawable="boc" name="Boc" />
+    <item drawable="bodian_music" name="Bodian Music" />
+    <item drawable="boohee_health" name="Boohee Health" />
+    <item drawable="book_cp" name="Book Cp" />
+    <item drawable="book_douban" name="Book Douban" />
+    <item drawable="book_jj" name="Book Jj" />
+    <item drawable="bookshelf" name="BookShelf" />
+    <item drawable="bose_connect" name="Bose Connect" />
+    <item drawable="bosszhipin" name="Bosszhipin" />
+    <item drawable="brave__liu__lan__qi" name="Brave Browser" />
+    <item drawable="breeno_next" name="Breeno Next" />
+    <item drawable="breeno_voice" name="Breeno" />
+    <item drawable="breeze_app" name="Breeze" />
+    <item drawable="brother_mobile_connect" name="Brother Mobile Connect" />
+    <item drawable="browser" name="Browser" />
+    <item drawable="bsz" name="Bsz" />
+    <item drawable="btkanba_player" name="Btkanba Player" />
+    <item drawable="bubblegum" name="Bubblegum Icon Pack" />
+    <item drawable="bubeidanci" name="Bubeidanci" />
+    <item drawable="buddy_crt_iconpack" name="Buddy" />
+    <item drawable="bugjaeger_adb" name="Beetle ADB" />
+    <item drawable="bullet_message" name="Bullet Message" />
+    <item drawable="business_calendar" name="Business Calendar" />
+    <item drawable="butter_camera" name="Butter Camera" />
+    <item drawable="buzhibu_felt" name="Buzhibu Felt" />
+    <item drawable="byd_dynasty" name="BYD" />
+    <item drawable="byd_flashcharge" name="BYD Flash Charge" />
+    <item drawable="byd_ocean" name="BYD Ocean" />
+    <item drawable="byfen_gamebox" name="Byfen Gamebox" />
+    <item drawable="c001apk" name="C001apk" />
+    <item drawable="cainiao" name="Cainiao" />
+    <item drawable="calculator" name="Calculator" />
+    <item drawable="calendar_d31" name="Calendar Day 31" />
     <item drawable="calendar_dynamic" name="Calendar" />
+    <item drawable="camera" name="Camera" />
+    <item drawable="camscanner" name="Camscanner" />
+    <item drawable="canva" name="Canva" />
+    <item drawable="caocao_driver" name="Caocao Driver" />
+    <item drawable="captivemgr" name="CaptiveMgr" />
+    <item drawable="car_inc" name="CAR Inc" />
+    <item drawable="caramel_iconpack" name="Caramel Icon Pack" />
+    <item drawable="card_emulator_pro" name="Card Emulator Pro" />
+    <item drawable="cardboard" name="Cardboard" />
+    <item drawable="cardboard_camera" name="Cardboard Camera" />
+    <item drawable="ccb" name="Ccb" />
+    <item drawable="ccleaner" name="CCleaner" />
+    <item drawable="cctv_news" name="CCTV News" />
+    <item drawable="cdb_student_loan" name="CDB Student Loan" />
+    <item drawable="cebbank" name="Cebbank" />
+    <item drawable="cece" name="Cece" />
+    <item drawable="cesuwang" name="SpeedTest CN" />
+    <item drawable="cgb_bank" name="Cgb Bank" />
+    <item drawable="chanding_kongjian" name="Chanding Kongjian" />
+    <item drawable="changsha_metro" name="Changsha Metro" />
+    <item drawable="changzhou_subway" name="Changzhou Subway" />
+    <item drawable="chaoniyuan_iconpack" name="Chaoniyuan Iconpack" />
+    <item drawable="chatbox" name="Chatbox" />
+    <item drawable="chatgpt" name="ChatGPT" />
+    <item drawable="cheapflights" name="Cheapflights" />
+    <item drawable="chelaile" name="Chelaile" />
+    <item drawable="china_broadnet" name="China Broadnet" />
+    <item drawable="china_daily" name="China Daily" />
+    <item drawable="china_eastern" name="China Eastern" />
+    <item drawable="china_tax" name="China Tax" />
+    <item drawable="chinalife_ebz" name="China Life" />
+    <item drawable="chinamobile" name="Chinamobile" />
+    <item drawable="chinatelecom" name="Chinatelecom" />
+    <item drawable="chinaunicom" name="Chinaunicom" />
+    <item drawable="choice_data" name="Choice Data" />
+    <item drawable="chong__chong__zhu__shou" name="Chong Chong Zhu Shou" />
+    <item drawable="chrissen_card" name="Chrissen Card" />
+    <item drawable="chrome" name="Chrome" />
+    <item drawable="chrome_beta" name="Chrome Beta" />
+    <item drawable="chrome_canary" name="Chrome Canary" />
+    <item drawable="chrome_dev" name="Chrome Dev" />
+    <item drawable="chromium" name="Chromium" />
+    <item drawable="chsi_xuexin" name="Chsi Xuexin" />
+    <item drawable="chunqiu_native_check" name="Chunqiu Native Check" />
+    <item drawable="chushou" name="Chushou" />
+    <item drawable="cibaoku" name="Cibaoku" />
+    <item drawable="cict_vision" name="CICT Vision" />
+    <item drawable="cjzc" name="Cjzc" />
+    <item drawable="clash_for_android" name="Clash for Android" />
+    <item drawable="clash_meta_for_android" name="Clash Meta for Android" />
+    <item drawable="clash_mi" name="Clash Mi" />
+    <item drawable="clash_of_clans" name="Clash of Clans" />
+    <item drawable="clash_royale" name="Clash Royale" />
+    <item drawable="class_163" name="Class 163" />
+    <item drawable="classroom" name="Google Classroom" />
+    <item drawable="claude" name="Claude" />
+    <item drawable="cldq_magnet" name="CLDQ" />
+    <item drawable="cliff" name="Cliff" />
+    <item drawable="clock" name="Clock" />
+    <item drawable="cloudx" name="CloudX" />
+    <item drawable="cmb" name="Cmb" />
+    <item drawable="cmb_xft" name="Cmb Xft" />
+    <item drawable="cmbc" name="Cmbc" />
+    <item drawable="cmcc_aihome" name="China Mobile AI Home" />
+    <item drawable="cmcc_mcloud" name="Cmcc Mcloud" />
+    <item drawable="cms_securities" name="CMS Securities" />
+    <item drawable="cn_500px" name="Cn 500px" />
+    <item drawable="cn_gov_tax" name="Cn Gov Tax" />
+    <item drawable="cninfo_news" name="CNINFO" />
+    <item drawable="colmo_smarthome" name="COLMO" />
+    <item drawable="coloralive" name="ColorAlive" />
+    <item drawable="colorcapture" name="Colorcapture" />
+    <item drawable="colorful_widget" name="Colorful Widget" />
+    <item drawable="coloros_enhance" name="ColorOS Enhance" />
+    <item drawable="coloros_mod" name="ColorOS Mod" />
+    <item drawable="commbank" name="CommBank" />
+    <item drawable="contacts" name="Contacts" />
+    <item drawable="coolapk" name="CoolApk" />
+    <item drawable="core_patch_n" name="CorePatch" />
+    <item drawable="coremail_lunkr" name="Coremail Lunkr" />
+    <item drawable="cortana" name="Cortana" />
+    <item drawable="cos_icon_workshop" name="ColorOS Icon Workshop" />
+    <item drawable="coui_expressive" name="COE" />
+    <item drawable="coui_plugin_tuner" name="COUI Plugin Tuner" />
+    <item drawable="crystal_pebble" name="Crystal Pebble" />
+    <item drawable="csdn" name="CSDN" />
+    <item drawable="ctrip" name="Trip.com Corporate" />
+    <item drawable="ctrl_plus" name="Ctrl +" />
+    <item drawable="cube_iconpack" name="Cube Icon Pack" />
+    <item drawable="curtayn_cube" name="Curtayn Cube" />
+    <item drawable="curtayn_duo" name="Curtayn Duo" />
+    <item drawable="cute_lifebuoy_pack" name="Cute Lifebuoy Pack" />
+    <item drawable="cytus_ii" name="Cytus II" />
+    <item drawable="cz_file_manager" name="Cz File Manager" />
+    <item drawable="cz_texteditor" name="CZ TextEditor" />
+    <item drawable="d115" name="115 Cloud" />
+    <item drawable="damai" name="Damai" />
+    <item drawable="damon_ps2" name="DamonPS2 Pro" />
+    <item drawable="dancing_line" name="Dancing Line" />
     <item drawable="dandelion" name="AweSeed" />
-    <item drawable="googlecalendar" name="Calendar" />
+    <item drawable="daodai" name="Daodai" />
+    <item drawable="daojucheng" name="Daojucheng" />
+    <item drawable="daomeng_space" name="Daomeng Space" />
+    <item drawable="data_monitor" name="Data Monitor" />
+    <item drawable="databackup" name="DataBackup" />
+    <item drawable="datong_dict" name="Datong Dictionary" />
+    <item drawable="daxue_soutijiang" name="Daxue Soutijiang" />
+    <item drawable="daydream" name="Daydream" />
+    <item drawable="days_matter" name="Days Matter" />
+    <item drawable="dear_translate" name="Dear Translate" />
+    <item drawable="deepseek" name="DeepSeek" />
+    <item drawable="deli_qutietie" name="Deli Label" />
+    <item drawable="delta_force" name="Delta Force" />
+    <item drawable="dev_tools_trinea" name="Dev Tools Trinea" />
+    <item drawable="devcheck" name="DevCheck" />
+    <item drawable="di__wu__ren__ge" name="Di Wu Ren Ge" />
+    <item drawable="dian__zi__you__jian" name="Smartisan Mail" />
+    <item drawable="dianbiao" name="Dianbiao" />
+    <item drawable="diangong_exam" name="Diangong Exam" />
+    <item drawable="dianping" name="Dianping" />
+    <item drawable="dida_music" name="Dida Music" />
+    <item drawable="didi" name="Didi" />
+    <item drawable="didi_driver" name="Didi Driver" />
+    <item drawable="digit" name="Digit" />
+    <item drawable="dikong" name="Dikong" />
+    <item drawable="ding__dong__fm__dian__tai" name="Ding Dong Fm Dian Tai" />
+    <item drawable="ding_talk" name="Ding Talk" />
+    <item drawable="dingdong_maicai" name="Dingdong Maicai" />
+    <item drawable="dir" name="Dir" />
+    <item drawable="discord" name="Discord" />
+    <item drawable="diting_app" name="Diting" />
+    <item drawable="diyidan" name="Diyidan" />
+    <item drawable="dji_lightcut" name="LightCut" />
+    <item drawable="dji_mimo" name="DJI Mimo" />
+    <item drawable="dmzj" name="Dmzj" />
+    <item drawable="dnf_zhushou" name="Dnf Zhushou" />
+    <item drawable="dock_walls" name="Dock Walls" />
+    <item drawable="dolphin" name="Dolphin" />
+    <item drawable="dongchedi" name="Dongchedi" />
+    <item drawable="donghuabizhi" name="Donghuabizhi" />
+    <item drawable="dongka_kongjian" name="Dongka Kongjian" />
+    <item drawable="dongqiudi" name="Dongqiudi" />
+    <item drawable="dont_starve" name="Dont Starve" />
+    <item drawable="dou__sheng__sheng" name="Dou Sheng Sheng" />
+    <item drawable="douban" name="Douban" />
+    <item drawable="doubao" name="Doubao" />
+    <item drawable="doubao_ime" name="Doubao Ime" />
+    <item drawable="doudian" name="Doudian" />
+    <item drawable="douyin" name="TikTok" />
+    <item drawable="douyin_alt" name="TikTok Alt" />
+    <item drawable="douyin_jingxuan" name="Douyin Selected" />
+    <item drawable="douyin_lite" name="Douyin Lite" />
+    <item drawable="douyin_mall" name="Douyin Mall" />
+    <item drawable="douyutv" name="Douyutv" />
+    <item drawable="download" name="Downloads" />
+    <item drawable="drcom" name="Drcom" />
+    <item drawable="dreame_home" name="Dreamehome" />
+    <item drawable="droid_ify" name="Droid-ify" />
+    <item drawable="drops" name="Drops" />
+    <item drawable="dsh_go" name="DSH Go" />
+    <item drawable="du" name="Du" />
+    <item drawable="duck_detector" name="Duck Detector" />
+    <item drawable="duckduckgo" name="DuckDuckGo" />
+    <item drawable="duia" name="Duia" />
+    <item drawable="duitang" name="Duitang" />
+    <item drawable="dujia_news" name="Dujia News" />
+    <item drawable="duoduo_jinbao" name="Duoduo Jinbao" />
+    <item drawable="duoduo_tv" name="Duoduo TV" />
+    <item drawable="duokan_reader" name="Duokan Reader" />
+    <item drawable="duolingo" name="Duolingo" />
+    <item drawable="duoshan" name="Duoshan" />
+    <item drawable="duxiaoman" name="Duxiaoman" />
+    <item drawable="dxy" name="Dxy" />
+    <item drawable="e_fuzhou" name="E Fuzhou" />
+    <item drawable="ea_fc_mobile" name="EA SPORTS FC Mobile" />
+    <item drawable="earth" name="Google Earth" />
+    <item drawable="easi" name="EASI" />
+    <item drawable="eastmoney" name="Eastmoney" />
+    <item drawable="easy_download" name="Easy Download" />
+    <item drawable="easy_share" name="Easy Share" />
+    <item drawable="ecloud" name="Ecloud" />
+    <item drawable="ecovacs_home" name="ECOVACS HOME" />
+    <item drawable="edxposed_manager" name="EdXposed Manager" />
+    <item drawable="eh_viewer" name="EhViewer" />
+    <item drawable="ehai_car" name="eHi Car" />
+    <item drawable="ehuiban" name="Ehuiban" />
+    <item drawable="eleme" name="Eleme" />
+    <item drawable="element_x" name="Element X" />
+    <item drawable="elexusclub" name="eLexusClub" />
+    <item drawable="email" name="Email" />
+    <item drawable="emby_server" name="Emby Server" />
+    <item drawable="emobile7" name="e-mobile 7" />
+    <item drawable="emore" name="EMore" />
+    <item drawable="emui_bone" name="Emui Bone" />
+    <item drawable="emui_findmyphone" name="Emui Findmyphone" />
+    <item drawable="emui_health" name="Emui Health" />
+    <item drawable="emui_hwouc" name="Emui Hwouc" />
+    <item drawable="emui_hwvplayer" name="HUAWEI Video Player" />
+    <item drawable="emui_phoneservice" name="Emui Phoneservice" />
+    <item drawable="emui_systemmanager" name="Emui Systemmanager" />
+    <item drawable="emui_vassistant" name="Emui Vassistant" />
+    <item drawable="emui_vdrive" name="Emui Vdrive" />
+    <item drawable="epic_games" name="Epic Games" />
+    <item drawable="erbing" name="Erbing" />
+    <item drawable="erweima" name="Scanner" />
+    <item drawable="eswenjian" name="ES File Explorer" />
+    <item drawable="etao" name="eTao" />
+    <item drawable="ether_fi" name="Ether.fi" />
+    <item drawable="eudic_dictionary" name="Eudic Dictionary" />
+    <item drawable="evernote" name="Evernote" />
+    <item drawable="excel" name="Microsoft Excel" />
+    <item drawable="exteragram" name="exteraGram" />
+    <item drawable="ezviz_videogo" name="Ezviz Videogo" />
+    <item drawable="f___droid" name="F-Droid" />
+    <item drawable="f__droid" name="F-Droid" />
+    <item drawable="facebook" name="Facebook" />
+    <item drawable="fake_location" name="Fake Location" />
+    <item drawable="faloo_bookreader" name="Faloo Bookreader" />
+    <item drawable="famijia" name="Famijia" />
+    <item drawable="fan__qie__mian__fei__xiao__shuo" name="Fan Qie Mian Fei Xiao Shuo" />
+    <item drawable="fangxun_iconpack" name="Fangxun Icon Pack" />
+    <item drawable="fangyun_icons" name="Fangyun Icons" />
+    <item drawable="fanqie_fm" name="Fanqie Fm" />
+    <item drawable="fanqie_writer" name="Fanqie Writer" />
+    <item drawable="fasthub" name="FastHub for GitHub" />
+    <item drawable="faxianjc" name="Faxianjc" />
+    <item drawable="fcmfix_coloros" name="FCMFix ColorOS" />
+    <item drawable="feedly" name="Feedly" />
+    <item drawable="feishu" name="Feishu" />
+    <item drawable="feizhu" name="Feizhu" />
+    <item drawable="feng__chao" name="Feng Chao" />
+    <item drawable="fengshou_hulian" name="ZJRCC Mobile" />
+    <item drawable="fengwei_camera" name="Fengwei Camera" />
+    <item drawable="fenqile" name="Fenqile" />
+    <item drawable="fgo_fate" name="Fate/Grand Order" />
+    <item drawable="figma" name="Figma" />
+    <item drawable="file_explorer" name="File Explorer" />
+    <item drawable="file_manager" name="File Manager" />
+    <item drawable="files" name="Files" />
+    <item drawable="files_go" name="Files by Google" />
+    <item drawable="filmix_lut" name="Filmix LUT" />
+    <item drawable="firefox" name="Firefox" />
+    <item drawable="firefox_focus" name="Firefox Focus" />
+    <item drawable="fit" name="Google Fit" />
+    <item drawable="fk_coloros" name="FKColorOS" />
+    <item drawable="flare_app" name="Flare" />
+    <item drawable="flash_download" name="Flash Download" />
+    <item drawable="flash_magnet" name="Flash Magnet" />
+    <item drawable="flatco_iconpack" name="Flatco Icon Pack" />
+    <item drawable="flclash" name="FlClash" />
+    <item drawable="flipboard" name="Flipboard" />
+    <item drawable="fluent_icon_pack" name="Fluent Icon Pack" />
+    <item drawable="fluffy_panda_pack" name="Fluffy Panda Pack" />
+    <item drawable="fluid_n_g" name="Fluid Navigation Gestures" />
+    <item drawable="flyme_temperedglass" name="Flyme Temperedglass" />
+    <item drawable="flyme_wujie" name="Flyme Wujie" />
+    <item drawable="font_editor" name="Font Editor" />
+    <item drawable="fooview" name="fooView" />
+    <item drawable="fotolut" name="FotoLUT" />
+    <item drawable="fotor_jiying" name="Fotor Jiying" />
+    <item drawable="foxit_pdf" name="Foxit Pdf" />
+    <item drawable="frdic" name="Frdic" />
+    <item drawable="freeshift" name="FreeShift" />
+    <item drawable="frosted_glass_0203" name="Frosted Glass 0203" />
+    <item drawable="frosted_iconpack" name="Frosted Icon Pack" />
+    <item drawable="frosted_mm" name="Frosted MM" />
+    <item drawable="fruit_ninja" name="Fruit Ninja" />
+    <item drawable="fsbi" name="Flat Style Bar Indicators" />
+    <item drawable="fuguang_weilan" name="Fuguang Weilan" />
+    <item drawable="fusion_app" name="Fusion App" />
+    <item drawable="fusion_updater" name="FusionUpdater" />
+    <item drawable="gallery" name="Gallery" />
+    <item drawable="game_sdorica" name="Game Sdorica" />
+    <item drawable="game_space" name="OnePlus Games" />
+    <item drawable="gamehub_egggame" name="Gamehub Egggame" />
+    <item drawable="gaode_maps" name="Amap" />
+    <item drawable="gboard" name="Gboard" />
+    <item drawable="gdnx_bank" name="Guangdong Rural Credit" />
+    <item drawable="ge__chuang__gong__zuo__tai" name="Ge Chuang Gong Zuo Tai" />
+    <item drawable="geek360" name="Geek360" />
+    <item drawable="gei__wei__lai__xie__feng__xin" name="Gei Wei Lai Xie Feng Xin" />
+    <item drawable="generali_china" name="Generali China" />
+    <item drawable="geometric_weather" name="Geometric Weather" />
+    <item drawable="get" name="Get" />
+    <item drawable="ghostlock" name="GhostLock" />
+    <item drawable="gif_helper" name="GIF Helper" />
+    <item drawable="github" name="GitHub" />
+    <item drawable="gkd" name="GKD" />
+    <item drawable="gkd_xap" name="GKD XAP" />
+    <item drawable="global_icon_pack" name="Global Icon Pack" />
+    <item drawable="glossy_icon_project" name="Glossy Icon Project" />
+    <item drawable="glow_hdr" name="Glow HDR" />
+    <item drawable="glyph_notify" name="Glyph" />
+    <item drawable="gmail" name="Gmail" />
+    <item drawable="gogogo" name="Gogogo" />
+    <item drawable="gohosts" name="Go Hosts" />
+    <item drawable="gongan_ywtb" name="Public Security Portal" />
+    <item drawable="good_guardians" name="Good Guardians" />
+    <item drawable="good_lock" name="Good Lock" />
+    <item drawable="google" name="Google" />
+    <item drawable="google_allo" name="Google Allo" />
+    <item drawable="google_antigravity" name="Google Antigravity" />
+    <item drawable="google_assistant" name="Google Assistant" />
+    <item drawable="google_authenticator" name="Google Authenticator" />
+    <item drawable="google_docs" name="Google Docs" />
+    <item drawable="google_drive" name="Drive" />
+    <item drawable="google_duo" name="Google Duo" />
+    <item drawable="google_find_hub" name="Google Find Hub" />
+    <item drawable="google_forms" name="Google Forms" />
+    <item drawable="google_gemini" name="Google Gemini" />
+    <item drawable="google_home" name="Google Home" />
+    <item drawable="google_maps" name="Maps" />
+    <item drawable="google_message" name="Messages" />
+    <item drawable="google_one" name="Google One" />
+    <item drawable="google_opinion_rewards" name="Google Opinion Rewards" />
+    <item drawable="google_pay" name="Google Wallet" />
+    <item drawable="google_photo" name="Photos" />
+    <item drawable="google_play_books" name="Google Play Books" />
+    <item drawable="google_play_console" name="Google Play Console" />
+    <item drawable="google_play_games" name="Games" />
+    <item drawable="google_play_movies" name="Google TV" />
+    <item drawable="google_play_newsstand" name="Google News" />
+    <item drawable="google_plus" name="Google+" />
+    <item drawable="google_podcasts" name="Google Podcasts" />
+    <item drawable="google_slides" name="Google Slides" />
+    <item drawable="google_space" name="Google Space" />
+    <item drawable="google_translate" name="Translate" />
+    <item drawable="google_voice" name="Google Voice" />
+    <item drawable="google_voice_search" name="Google Voice Search" />
+    <item drawable="google_wallpaper" name="Google Wallpaper" />
+    <item drawable="google_wear" name="Wear OS by Google" />
+    <item drawable="googlecalendar" name="Google Calendar" />
+    <item drawable="googleplay" name="Play Store" />
+    <item drawable="gopeed" name="Gopeed" />
+    <item drawable="gotokeep" name="Keep" />
+    <item drawable="grab" name="Grab" />
+    <item drawable="grace_settings" name="Grace Settings" />
+    <item drawable="gree_plus" name="Gree+" />
+    <item drawable="greenify" name="Greenify" />
+    <item drawable="grok" name="Grok" />
+    <item drawable="gta_sa" name="GTA SA" />
+    <item drawable="guang__huan__zhu__shou" name="Guang Huan Zhu Shou" />
+    <item drawable="guangxinongxin" name="Guangxinongxin" />
+    <item drawable="guangya_cloud" name="Guangya Cloud" />
+    <item drawable="guanzhi_meiriyiwen" name="Guanzhi Meiriyiwen" />
+    <item drawable="guga_community" name="Guga Community" />
+    <item drawable="guitartuna" name="GuitarTuna" />
+    <item drawable="guizhou_rcb" name="Guizhou Rural Credit" />
+    <item drawable="gumtree" name="Gumtree" />
+    <item drawable="guo__jia__wang__luo__shen__fen__ren__zheng" name="Guo Jia Wang Luo Shen Fen Ren Zheng" />
+    <item drawable="guojiang_video" name="Guojiang Video" />
+    <item drawable="guotie_jixun" name="CRGT iLife" />
+    <item drawable="habits" name="Habits" />
+    <item drawable="haier_smarthome" name="Haier Smart Home" />
+    <item drawable="hail_freezer" name="Hail" />
+    <item drawable="hainan_airlines" name="Hainan Airlines" />
+    <item drawable="haka_comic" name="HaKa Comic" />
+    <item drawable="han1meviewer" name="Han1meViewer" />
+    <item drawable="hangouts" name="Hangouts" />
+    <item drawable="hanju_tv" name="Hanju Tv" />
+    <item drawable="hanks_notes" name="Hanks Notes" />
+    <item drawable="hao__you__kuai__bao" name="Hao You Kuai Bao" />
+    <item drawable="haoce" name="Haoce" />
+    <item drawable="haoka_172" name="172 SIM Card" />
+    <item drawable="haoyi_app" name="Haoyi" />
+    <item drawable="happyelements" name="Anipop" />
+    <item drawable="harmonyos6_icons" name="HarmonyOS 6 Icons" />
+    <item drawable="harmonyos_next_3d" name="Harmonyos Next 3d" />
+    <item drawable="hassle_kam_cn" name="HassleKam" />
+    <item drawable="hdplive" name="Hdplive" />
+    <item drawable="hdqwalls_4k" name="HDQWALLS HD 4k Wallpapers And Backgrounds [BETA]" />
+    <item drawable="hearthstone" name="Hearthstone" />
+    <item drawable="heiyu" name="Brevent" />
+    <item drawable="hello_voice" name="Hello Voice" />
+    <item drawable="hellobike" name="Hellobike" />
+    <item drawable="hellobike_hitch" name="Hellobike Hitch" />
+    <item drawable="hema" name="Hema" />
+    <item drawable="hentaipark" name="HentaiPark" />
+    <item drawable="heping_yingdi" name="Peacekeeper Camp" />
+    <item drawable="hermit" name="Hermit" />
+    <item drawable="hexin" name="Hexin" />
+    <item drawable="hey_night_iconpack" name="Hey Night Iconpack" />
+    <item drawable="heytap_headset" name="HeyMelody" />
+    <item drawable="hghub" name="HGhub" />
+    <item drawable="hiby_music" name="Hiby Music" />
+    <item drawable="hiker" name="Hiker" />
+    <item drawable="hikvision_dashcam" name="Hikvision Dashcam" />
+    <item drawable="hima_auto" name="HIMA" />
+    <item drawable="hisense_aijia" name="Hisense Aijia" />
+    <item drawable="hma_oss" name="HMA OSS" />
+    <item drawable="holi_weather" name="Holi Weather" />
+    <item drawable="hometint" name="HomeTint" />
+    <item drawable="hong_iconpack" name="Hong Icon Pack" />
+    <item drawable="hongguo_duanju" name="Hongguo Duanju" />
+    <item drawable="hongguo_res" name="Hongguo Res" />
+    <item drawable="honkai_starrail" name="Honkai Starrail" />
+    <item drawable="hook_model" name="AppEnv" />
+    <item drawable="hookvip" name="HookVip" />
+    <item drawable="hoyoget" name="HoYoGet" />
+    <item drawable="hq_icon" name="HQ ICON" />
+    <item drawable="hsbank" name="Hsbank" />
+    <item drawable="hsbb" name="Hsbb" />
+    <item drawable="hsrj" name="Hsrj" />
+    <item drawable="huajin_securities" name="Huajin Securities" />
+    <item drawable="huantai_toolbox" name="Huantai Toolbox" />
+    <item drawable="huawei_hilink" name="Huawei Hilink" />
+    <item drawable="huawei_smarthome" name="Huawei Smarthome" />
+    <item drawable="huaxiaozhu_driver" name="Huaxiaozhu Driver" />
+    <item drawable="huaxiaozhu_rider" name="Huaxiaozhu Rider" />
+    <item drawable="huazhu" name="Huazhu" />
+    <item drawable="huihuaweijian" name="Huihuaweijian" />
+    <item drawable="huluxia" name="Huluxia" />
+    <item drawable="hungrypanda" name="HungryPanda" />
+    <item drawable="hunhepan" name="Hunhepan" />
+    <item drawable="hupu" name="Hupu" />
+    <item drawable="hupu_shihuo" name="Hupu Shihuo" />
+    <item drawable="huya_plus" name="Huya Plus" />
+    <item drawable="huyazhibo" name="Huyazhibo" />
+    <item drawable="hyper_privacy_guard" name="Hyper Privacy Guard" />
+    <item drawable="hyper_themetool" name="Hyper Themetool" />
+    <item drawable="hyperbar" name="HyperBar" />
+    <item drawable="hyperbreak_dev" name="HyperBreak" />
+    <item drawable="hyperceiler" name="HyperCeiler" />
+    <item drawable="hyperchanger" name="HyperChanger" />
+    <item drawable="hyperintervals" name="HyperIntervals" />
+    <item drawable="hyperisland" name="HyperIsland" />
+    <item drawable="hyperos_anime_pack" name="HyperOS Anime Pack" />
+    <item drawable="hyxd" name="Hyxd" />
+    <item drawable="i_nuaa" name="I Nuaa" />
+    <item drawable="i_reader" name="I Reader" />
+    <item drawable="iamachair" name="IamAChair" />
+    <item drawable="icbc" name="Icbc" />
+    <item drawable="icbc_elife" name="ICBC e-Life" />
+    <item drawable="icbc_im" name="Icbc Im" />
+    <item drawable="ice_box" name="IceBox" />
+    <item drawable="ice_cube_iconpack" name="Ice Cube Iconpack" />
+    <item drawable="icmbc" name="Icmbc" />
+    <item drawable="icon_editor" name="IconEditor" />
+    <item drawable="icon_packer" name="Icon Packer" />
+    <item drawable="iconpack_creator" name="Icon Pack Creator" />
+    <item drawable="idm_plus" name="IDM+" />
+    <item drawable="idroid" name="IDroid" />
+    <item drawable="ifanr" name="Ifanr" />
+    <item drawable="ifont" name="Ifont" />
+    <item drawable="ifttt" name="IFTTT" />
+    <item drawable="iherb" name="Iherb" />
+    <item drawable="ikan_video" name="iKan" />
+    <item drawable="ikuuuvpn" name="IKuuuVPN" />
+    <item drawable="im_motors" name="Im Motors" />
+    <item drawable="image_compare" name="Image Compare" />
+    <item drawable="image_toolbox" name="Image Toolbox" />
+    <item drawable="imeihua" name="Imeihua" />
+    <item drawable="implosion" name="Implosion" />
+    <item drawable="imzhiqiang_time" name="Imzhiqiang Time" />
+    <item drawable="in_jiashan" name="in Jiashan" />
+    <item drawable="industrial_securities" name="Industrial Securities" />
+    <item drawable="ing_banking" name="ING Banking" />
+    <item drawable="ingress" name="Ingress Prime" />
+    <item drawable="ingress_prime" name="Ingress Prime" />
+    <item drawable="ink_jade_dragon" name="Ink Jade Dragon" />
+    <item drawable="instagram" name="Instagram" />
+    <item drawable="installerx_revived" name="InstallerX Revived" />
+    <item drawable="integrity_checker" name="Play Integrity API Checker" />
+    <item drawable="ios26_iconpack" name="iOS 26 Icon Pack" />
+    <item drawable="ios27_anthony" name="iOS 27 Icon Pack" />
+    <item drawable="ios27_dark" name="iOS 27 Dark" />
+    <item drawable="ios27_glass_v2" name="iOS 27 Glass v2" />
+    <item drawable="ios_c16" name="iOS C16" />
+    <item drawable="iqiyi" name="Iqiyi" />
+    <item drawable="irenshi" name="iHR" />
+    <item drawable="iscreen" name="iScreen" />
+    <item drawable="island" name="Island" />
+    <item drawable="it_home" name="It Home" />
+    <item drawable="iwordnet" name="Iwordnet" />
+    <item drawable="iyf_tv" name="Iyf Tv" />
+    <item drawable="jade_lotus_pack" name="Jade Lotus Pack" />
+    <item drawable="javdb" name="JavDB" />
+    <item drawable="jd" name="Jd" />
+    <item drawable="jd_car" name="Jd Car" />
+    <item drawable="jd_jinrong" name="Jd Jinrong" />
+    <item drawable="jd_joyai" name="JD Joy AI" />
+    <item drawable="jd_lite" name="JD Lite" />
+    <item drawable="jegotrip" name="JegoTrip" />
+    <item drawable="jelly_pudding_pack" name="Jelly Pudding Pack" />
+    <item drawable="jg12123" name="Jg12123" />
+    <item drawable="ji__pin__fei__che__ji__jie" name="Ji Pin Fei Che Ji Jie" />
+    <item drawable="jiakao_baodian" name="Jiakao Baodian" />
+    <item drawable="jian_zhushou" name="Jian Zhushou" />
+    <item drawable="jianguo_iconpack" name="Jianguo Icon Pack" />
+    <item drawable="jianxun" name="Jianxun" />
+    <item drawable="jianying" name="Jianying" />
+    <item drawable="jiaoyicat" name="Jiaoyicat" />
+    <item drawable="jiaoyimao" name="Jiaoyimao" />
+    <item drawable="jiaxing_bank" name="Bank of Jiaxing" />
+    <item drawable="jie__ya__suo__quan__neng__wang" name="Jie Ya Suo Quan Neng Wang" />
+    <item drawable="jike" name="Jike" />
+    <item drawable="jimeng_ai" name="Dreamina AI" />
+    <item drawable="jin__chan__chan__zhi__zhan" name="Jin Chan Chan Zhi Zhan" />
+    <item drawable="jing__dong__kuai__di" name="Jing Dong Kuai Di" />
+    <item drawable="jing__dong__xiao__jia" name="Jing Dong Xiao Jia" />
+    <item drawable="jing__fen" name="Jing Fen" />
+    <item drawable="jingjie_adblock" name="Jingjie" />
+    <item drawable="jingjie_iconpack" name="Jingjie Iconpack" />
+    <item drawable="jisu_browser" name="Jisu Browser" />
+    <item drawable="jiwu_box" name="Jiwu" />
+    <item drawable="jmail" name="JadeMail" />
+    <item drawable="jmcomic3" name="JMComic3" />
+    <item drawable="jmcomicx" name="JMComicX" />
+    <item drawable="jump" name="Jump" />
+    <item drawable="k_9__mail" name="K-9 Mail" />
+    <item drawable="ka_music" name="Ka Music" />
+    <item drawable="kai__lian" name="Kai Lian" />
+    <item drawable="kai__yan" name="Kai Yan" />
+    <item drawable="kakaotalk" name="KakaoTalk" />
+    <item drawable="kan_xiuzhou" name="Kan Xiuzhou" />
+    <item drawable="kaochong" name="Kaochong" />
+    <item drawable="kaoshibao" name="Kaoshibao" />
+    <item drawable="kazumi" name="Kazumi" />
+    <item drawable="keep" name="Keep notes" />
+    <item drawable="keepass_2_android" name="Keepass2Android" />
+    <item drawable="kernel_adiutor" name="Kernel Adiutor" />
+    <item drawable="kernelsu" name="KernelSU" />
+    <item drawable="key_attestation" name="Key Attestation" />
+    <item drawable="kfc" name="Kfc" />
+    <item drawable="kikoflu" name="KikoFlu" />
+    <item drawable="kimi_ai" name="Kimi" />
+    <item drawable="kindle" name="Amazon Kindle" />
+    <item drawable="kitchen_stories" name="Kitchen Stories" />
+    <item drawable="kiwi_browser" name="Kiwi Browser" />
+    <item drawable="kmroot" name="KMRoot" />
+    <item drawable="knowspace" name="Knowspace" />
+    <item drawable="komikku" name="Komikku" />
+    <item drawable="kotatsu" name="Kotatsu" />
+    <item drawable="kototoro" name="Kototoro" />
+    <item drawable="kuaidi100" name="Kuaidi100" />
+    <item drawable="kuaidui_ai" name="Kuaidui AI" />
+    <item drawable="kuaifaka" name="Kuaifaka" />
+    <item drawable="kuaishou" name="Kuaishou" />
+    <item drawable="kuaishou_nebula" name="Kuaishou Nebula" />
+    <item drawable="kugou_lite" name="Kugou Lite" />
+    <item drawable="kugou_music" name="Kugou Music" />
+    <item drawable="kuwo_music" name="Kuwo Music" />
+    <item drawable="kysc_fatcat" name="Kaiyuan Securities" />
+    <item drawable="la_chuxing" name="La Chuxing" />
+    <item drawable="la_niwu" name="La Niwu" />
+    <item drawable="la_niwu_dlc" name="La Niwu Dlc" />
+    <item drawable="la_qingyuan" name="La Qingyuan" />
+    <item drawable="la_xinfang" name="La Xinfang" />
+    <item drawable="laddervpn" name="LadderVPN" />
+    <item drawable="lanbai_search" name="Lanbai Search" />
+    <item drawable="lantern" name="Lantern" />
+    <item drawable="lanyun_disk" name="LanYun" />
+    <item drawable="lastpass" name="LastPass" />
+    <item drawable="lawnchair" name="Lawnchair" />
+    <item drawable="lawnicons" name="Lawnicons" />
+    <item drawable="lbe_security" name="LBE Security Master" />
+    <item drawable="leafpic" name="LeafPic" />
+    <item drawable="leapmotor" name="Leapmotor" />
+    <item drawable="lebo_cast" name="HappyCast" />
+    <item drawable="leica_lux_cn" name="Leica LUX" />
+    <item drawable="leisu_sports" name="Leisu Sports" />
+    <item drawable="lenovo_smartpan" name="Lenovo Smart Storage" />
+    <item drawable="lens_launcher" name="Lens Launcher" />
+    <item drawable="leoao_fitness" name="Leoao Fitness" />
+    <item drawable="li__tiao__tiao" name="Li Tiao Tiao" />
+    <item drawable="libchecker" name="LibChecker" />
+    <item drawable="liepin" name="Liepin" />
+    <item drawable="light_beauty" name="Light Beauty" />
+    <item drawable="light_start" name="Light Start" />
+    <item drawable="lincoln_way" name="Lincoln Way" />
+    <item drawable="line" name="LINE" />
+    <item drawable="line_lite" name="LINE Lite" />
+    <item drawable="linewebtoon" name="WEBTOON" />
+    <item drawable="lingguang" name="Lingguang" />
+    <item drawable="lingjing_theme" name="Lingjing" />
+    <item drawable="linksys" name="Linksys" />
+    <item drawable="liuguang_glass_anime" name="Liuguang Glass Anime" />
+    <item drawable="liuguang_helper" name="Liuguang Helper" />
+    <item drawable="live_cc" name="Live Cc" />
+    <item drawable="lls" name="Lls" />
+    <item drawable="lofter" name="LOFTER" />
+    <item drawable="lol_friend" name="Riot Mobile" />
+    <item drawable="lovebizhi" name="Lovebizhi" />
+    <item drawable="lovely_iconpack" name="Lovely Iconpack" />
+    <item drawable="lsr_themefeedback" name="Lsr Themefeedback" />
+    <item drawable="luckin_coffee" name="Luckin Coffee" />
+    <item drawable="ludashi" name="Ludashi" />
+    <item drawable="luo__ke__wang__guo__shi__jie" name="Luo Ke Wang Guo Shi Jie" />
+    <item drawable="lushi" name="Lushi" />
+    <item drawable="lv__fa__shi__ying__di" name="Lv Fa Shi Ying Di" />
+    <item drawable="lxqw" name="Lxqw" />
+    <item drawable="ma__yi__a__fu" name="Ma Yi A Fu" />
+    <item drawable="mada_travel" name="Mada Travel" />
+    <item drawable="magicalstory_cleaner" name="Magicalstory Cleaner" />
+    <item drawable="magisk_manager" name="Magisk" />
+    <item drawable="mahjong_soul" name="Mahjong Soul" />
+    <item drawable="maidanba" name="Maidanba" />
+    <item drawable="maiduidui" name="Maiduidui" />
+    <item drawable="mail_master" name="Mail Master" />
+    <item drawable="maimai" name="Maimai" />
+    <item drawable="maimemo" name="Maimemo" />
+    <item drawable="majiang_iconpack" name="Majiang Iconpack" />
+    <item drawable="man__man__mai" name="Man Man Mai" />
+    <item drawable="mancamera" name="Mancamera" />
+    <item drawable="mandu" name="Mandu" />
+    <item drawable="mangguo_edu" name="Mangguo Education" />
+    <item drawable="mango_tv" name="Mango TV" />
+    <item drawable="manhuaren" name="Manhuaren" />
+    <item drawable="manus_ai" name="Manus" />
+    <item drawable="manwa4" name="Manwa4" />
+    <item drawable="manyou" name="Manyou" />
+    <item drawable="maomao_oppo" name="Maomao Oppo" />
+    <item drawable="maoyan" name="Maoyan" />
+    <item drawable="maoyan_pro" name="Maoyan Pro" />
+    <item drawable="maple_detect" name="Maple Detect" />
+    <item drawable="math_formulas" name="Math Formulas" />
+    <item drawable="mcdonalds" name="Mcdonalds" />
+    <item drawable="md3_icon_forge" name="MD3IconForge" />
+    <item drawable="meeye" name="Meeye Icon Pack" />
+    <item drawable="mega" name="MEGA" />
+    <item drawable="mei__tuan__you__xuan" name="Mei Tuan You Xuan" />
+    <item drawable="meili_xiuxing" name="Bevol" />
+    <item drawable="meilox" name="MeiloX" />
+    <item drawable="meitu" name="Meitu" />
+    <item drawable="meitu_wink" name="Wink" />
+    <item drawable="meituan" name="Meituan" />
+    <item drawable="meiyan_camera" name="BeautyCam" />
+    <item drawable="meiying_flyme" name="Meiying Flyme" />
+    <item drawable="meiyou" name="Meiyou" />
+    <item drawable="memory_zone" name="Memory Zone" />
+    <item drawable="message" name="Messages" />
+    <item drawable="metro" name="Metro" />
+    <item drawable="mhxy_zxqy" name="Mhxy Zxqy" />
+    <item drawable="mi_control_center" name="Mi Control Center" />
+    <item drawable="mi_home" name="Mi Home" />
+    <item drawable="mi_router" name="Mi Router" />
+    <item drawable="miaomiaozhe" name="Miaomiaozhe" />
+    <item drawable="microg_re" name="MicroG Services" />
+    <item drawable="microsoft_365_copilot" name="Microsoft 365 Copilot" />
+    <item drawable="microsoft_authenticator" name="Microsoft Authenticator" />
+    <item drawable="microsoft_bing" name="Microsoft Bing" />
+    <item drawable="microsoft_edge" name="Microsoft Edge" />
+    <item drawable="microsoft_launcher" name="Microsoft Launcher" />
+    <item drawable="microsoft_teams" name="Microsoft Teams" />
+    <item drawable="microsoft_todo" name="Microsoft To Do" />
+    <item drawable="midea_ac" name="Midea Ac" />
+    <item drawable="midea_meiju" name="Midea Meiju" />
+    <item drawable="migrate" name="Migrate" />
+    <item drawable="migu_video" name="Migu Video" />
+    <item drawable="mihomo_remote" name="Mihomo Remote" />
+    <item drawable="mihon" name="Mihon" />
+    <item drawable="mihoyo_hyperion" name="Mihoyo Hyperion" />
+    <item drawable="minecraft" name="Minecraft" />
+    <item drawable="ming__chao" name="Ming Chao" />
+    <item drawable="mingrifangzhou" name="Mingrifangzhou" />
+    <item drawable="mini_metro" name="Mini Metro" />
+    <item drawable="minimax_code" name="MiniMax Code" />
+    <item drawable="mint_bookkeeping" name="Mint Bookkeeping" />
+    <item drawable="miru" name="Miru" />
+    <item drawable="miui_auto_task" name="Xiaomi Automated Tasks" />
+    <item drawable="miui_bbs" name="Miui Bbs" />
+    <item drawable="miui_browser" name="Xiaomi Browser" />
+    <item drawable="miui_calculator" name="Xiaomi Calculator" />
+    <item drawable="miui_calendar" name="Xiaomi Calendar" />
+    <item drawable="miui_camera" name="Xiaomi Camera" />
+    <item drawable="miui_clock" name="Xiaomi Clock" />
+    <item drawable="miui_compass" name="Xiaomi Compass" />
+    <item drawable="miui_contacts" name="Xiaomi Contacts" />
+    <item drawable="miui_downloads" name="Xiaomi Downloads" />
+    <item drawable="miui_fileexplorer" name="Xiaomi File Manager" />
+    <item drawable="miui_gallery" name="Xiaomi Gallery" />
+    <item drawable="miui_game_booster" name="Xiaomi Game Turbo" />
+    <item drawable="miui_game_center" name="Xiaomi Game Center" />
+    <item drawable="miui_greenguard" name="Miui Greenguard" />
+    <item drawable="miui_guardian" name="Xiaomi Family Guard" />
+    <item drawable="miui_health" name="Miui Health" />
+    <item drawable="miui_market" name="Miui Market" />
+    <item drawable="miui_miservice" name="Xiaomi Services &amp; Feedback" />
+    <item drawable="miui_music" name="Xiaomi Music" />
+    <item drawable="miui_note" name="Xiaomi Notes" />
+    <item drawable="miui_phone" name="Xiaomi Phone" />
+    <item drawable="miui_recorder" name="Xiaomi Recorder" />
+    <item drawable="miui_remote" name="Miui Remote" />
+    <item drawable="miui_scanner" name="Xiaomi Scanner" />
+    <item drawable="miui_screenrecorder" name="Miui Screenrecorder" />
+    <item drawable="miui_security" name="Miui Security" />
+    <item drawable="miui_settings" name="Xiaomi Settings" />
+    <item drawable="miui_sms" name="Xiaomi Messaging" />
+    <item drawable="miui_themes" name="Xiaomi Themes" />
+    <item drawable="miui_tinygame" name="Xiaomi Mini Games" />
+    <item drawable="miui_translate" name="Xiaomi Translate" />
+    <item drawable="miui_video" name="Xiaomi Video" />
+    <item drawable="miui_wallet" name="Xiaomi Wallet" />
+    <item drawable="miui_weather" name="Xiaomi Weather" />
+    <item drawable="miui_xiao_ai" name="Miui Xiao Ai" />
+    <item drawable="miuix" name="Miuix" />
+    <item drawable="mix_explorer" name="MiXplorer" />
+    <item drawable="mjweather" name="Mjweather" />
+    <item drawable="mjweather_light" name="Mjweather Light" />
+    <item drawable="mobai" name="Mobai" />
+    <item drawable="mobile_collaboration" name="Mobile Collaboration" />
+    <item drawable="mobvoi" name="Mobvoi Store" />
+    <item drawable="modian" name="Modian" />
+    <item drawable="moeneko" name="MoeNeko" />
+    <item drawable="moji__wen__da" name="Moji Wen Da" />
+    <item drawable="moji_dict" name="MOJiDict" />
+    <item drawable="moji_kana" name="MOJiKana" />
+    <item drawable="moji_read" name="MOJiRead" />
+    <item drawable="moji_test" name="MOJiTest" />
+    <item drawable="moli_iconpack" name="Moli Icon Pack" />
+    <item drawable="momo" name="Momo" />
+    <item drawable="momogram" name="MomoGram" />
+    <item drawable="monet_icons" name="Monet Icons" />
+    <item drawable="monet_lines_iconpack" name="Monet Lines Iconpack" />
+    <item drawable="monkeybook" name="Monkeybook" />
+    <item drawable="monument" name="Monument Valley" />
+    <item drawable="monument2" name="Monument Valley 2" />
+    <item drawable="moonlight" name="Moonlight" />
+    <item drawable="moonreader" name="Moon+ Reader" />
+    <item drawable="morphe" name="Morphe" />
+    <item drawable="mosoteach" name="Mosoteach" />
+    <item drawable="mova_home" name="MOVAhome" />
+    <item drawable="move_to_miui" name="Mi Mover" />
+    <item drawable="mr_translator" name="Mr Translator" />
+    <item drawable="mtglq" name="MT Manager" />
+    <item drawable="mtgp_lol" name="Mtgp Lol" />
+    <item drawable="mtwm" name="Mtwm" />
+    <item drawable="multitts" name="MultiTTS" />
+    <item drawable="muran_iconpack" name="Muran Iconpack" />
+    <item drawable="muse_app" name="Muse" />
+    <item drawable="music" name="Music" />
+    <item drawable="music_adapter" name="Music Adapter" />
+    <item drawable="music_search" name="Music Search" />
+    <item drawable="music_tag" name="Music Tag" />
+    <item drawable="musicfree" name="MusicFree" />
+    <item drawable="musicfx" name="MusicFX" />
+    <item drawable="mx_player" name="MX Player" />
+    <item drawable="my_nanjing" name="My Nanjing" />
+    <item drawable="my_realme" name="My realme" />
+    <item drawable="my_weather_cat" name="My Weather" />
+    <item drawable="mybank" name="Mybank" />
+    <item drawable="mygov" name="myGov" />
+    <item drawable="mysagov" name="mySA GOV" />
+    <item drawable="nab_bank" name="NAB" />
+    <item drawable="nagram_xf" name="Nagram X" />
+    <item drawable="nami_ai" name="Nami AI" />
+    <item drawable="nan__fang__hang__kong" name="Nan Fang Hang Kong" />
+    <item drawable="nanfang_plus" name="Nanfang Plus" />
+    <item drawable="nanguayingshi" name="Nanguayingshi" />
+    <item drawable="nanning_guidaojiaotong" name="Nanning Guidaojiaotong" />
+    <item drawable="nano_iconpack_tools" name="IconPackTools" />
+    <item drawable="national_antifraud" name="National Antifraud" />
+    <item drawable="national_medical_insurance" name="National Healthcare Security" />
+    <item drawable="nba2k_allstar" name="NBA 2K All-Star" />
+    <item drawable="nba2k_helper" name="NBA 2K Assistant" />
+    <item drawable="nba_strongest" name="NBA Finest" />
+    <item drawable="nearme_game_center" name="OPPO Game Center" />
+    <item drawable="nekogram" name="Nekogram" />
+    <item drawable="neon_clock_iconpack" name="Neon Clock Iconpack" />
+    <item drawable="neriplayer" name="NeriPlayer" />
+    <item drawable="netcare" name="Huawei NetCare" />
+    <item drawable="netease_cartoonreader" name="Netease Cartoonreader" />
+    <item drawable="netease_cloudgame" name="Netease Cloudgame" />
+    <item drawable="netease_cloudmusic" name="NetEase Music" />
+    <item drawable="netease_filmly" name="Filmly" />
+    <item drawable="netease_moba" name="Netease Moba" />
+    <item drawable="netease_news" name="Netease News" />
+    <item drawable="netease_uu" name="Netease Uu" />
+    <item drawable="netease_uuremote" name="Netease Uuremote" />
+    <item drawable="netflix" name="Netflix" />
+    <item drawable="nevo" name="Nevo" />
+    <item drawable="newpipe" name="NewPipe" />
+    <item drawable="next_player" name="Next Player" />
+    <item drawable="nga" name="Nga" />
+    <item drawable="nga_git" name="NGA Open Source" />
+    <item drawable="niagara_launcher" name="Niagara Launcher" />
+    <item drawable="niagram" name="Niagram X" />
+    <item drawable="nian_cow_iconpack" name="Nian Icon Pack" />
+    <item drawable="nice" name="nice" />
+    <item drawable="nike" name="Nike" />
+    <item drawable="ninepatch_editor" name="Ninepatch Editor" />
+    <item drawable="nintendo_switch_online" name="Nintendo Switch Online" />
+    <item drawable="nishuihan" name="Justice Mobile" />
+    <item drawable="niwodangnian" name="Niwodangnian" />
+    <item drawable="no_mans_sky" name="No Man's Sky" />
+    <item drawable="nokia_speedtest5g" name="Speedtest5g" />
+    <item drawable="nord_vpn" name="NordVPN" />
+    <item drawable="nothing_adaptive_icons" name="Nothing Adaptive Icons" />
+    <item drawable="nothing_glyph_composer" name="Composer" />
+    <item drawable="notion" name="Notion" />
+    <item drawable="novalauncher" name="Nova Launcher" />
+    <item drawable="novasetting" name="Nova Settings" />
+    <item drawable="novelmanager" name="Novelmanager" />
+    <item drawable="np_manager" name="NP Manager" />
+    <item drawable="ntfy" name="ntfy" />
+    <item drawable="nubia_theme_studio" name="Nubia Theme Studio" />
+    <item drawable="octohide_vpn" name="Octohide VPN" />
+    <item drawable="office_365_admin" name="Microsoft 365 Admin" />
+    <item drawable="office_lens" name="Office Lens" />
+    <item drawable="ofo" name="ofo" />
+    <item drawable="okpassword_days" name="Important Days" />
+    <item drawable="okta" name="Okta Mobile" />
+    <item drawable="oldroll" name="OldRoll" />
+    <item drawable="one_hand_operation" name="One Hand Operation +" />
+    <item drawable="onedrive" name="OneDrive" />
+    <item drawable="onekey_lockscreen" name="One-Key Lock" />
+    <item drawable="onenote" name="OneNote" />
+    <item drawable="oneplus_bbs" name="OnePlus Community" />
+    <item drawable="oneplus_camera" name="Oneplus Camera" />
+    <item drawable="oneplus_filemanager" name="Oneplus Filemanager" />
+    <item drawable="oneplus_gallery" name="OnePlus Gallery" />
+    <item drawable="oneplus_member" name="Oneplus Member" />
+    <item drawable="oneplus_music" name="Oneplus Music" />
+    <item drawable="oneplus_note" name="Oneplus Note" />
+    <item drawable="oneplus_soundrecorder" name="Oneplus Soundrecorder" />
+    <item drawable="oneplus_switch" name="Oneplus Switch" />
+    <item drawable="oneplus_toolbox" name="OnePlus Toolbox" />
+    <item drawable="oneui7_darkplan" name="One UI 7 Dark Plan" />
+    <item drawable="oneui7_hd_iconpack" name="Oneui7 Hd Iconpack" />
+    <item drawable="oneui_temperedglass" name="Oneui Temperedglass" />
+    <item drawable="onextbox" name="ONextBox" />
+    <item drawable="oneyou_themed_icons" name="OneYou Themed Icons" />
+    <item drawable="oolong_client" name="Oolong" />
+    <item drawable="open2share" name="Open2share" />
+    <item drawable="open_backrooms" name="Open The Backrooms" />
+    <item drawable="openhub" name="OpenHub for GitHub" />
+    <item drawable="opera" name="Opera" />
+    <item drawable="oplayer_pro" name="OPlayer Pro" />
+    <item drawable="oplus_root" name="Oplus Root" />
+    <item drawable="oplusx" name="OplusX" />
+    <item drawable="oppo_ai_notes" name="OPPO Notes" />
+    <item drawable="oppo_ai_scanner" name="OPPO Scanner" />
+    <item drawable="oppo_app_store" name="OPPO App Market" />
+    <item drawable="oppo_app_store_alt" name="OPPO App Market Alt" />
+    <item drawable="oppo_bookstore" name="Oppo Bookstore" />
+    <item drawable="oppo_breeno_memory" name="Breeno Memory" />
+    <item drawable="oppo_breeno_shortcuts" name="Oppo Breeno Shortcuts" />
+    <item drawable="oppo_browser" name="OPPO Browser" />
+    <item drawable="oppo_browser_alt" name="OPPO Browser Alt" />
+    <item drawable="oppo_calculator" name="OPPO Calculator" />
+    <item drawable="oppo_calculator_alt" name="OPPO Calculator Alt" />
+    <item drawable="oppo_calendar" name="OPPO Calendar" />
+    <item drawable="oppo_calendar_alt" name="OPPO Calendar Alt" />
+    <item drawable="oppo_camera" name="OPPO Camera" />
+    <item drawable="oppo_camera_alt" name="OPPO Camera Alt" />
+    <item drawable="oppo_clock" name="OPPO Clock" />
+    <item drawable="oppo_clock_alt" name="OPPO Clock Alt" />
+    <item drawable="oppo_cloud" name="Oppo Cloud" />
+    <item drawable="oppo_community" name="Oppo Community" />
+    <item drawable="oppo_compass" name="Oppo Compass" />
+    <item drawable="oppo_contacts" name="OPPO Contacts" />
+    <item drawable="oppo_contacts_alt" name="OPPO Contacts Alt" />
+    <item drawable="oppo_crowdsourcing" name="OPPO Crowdsourcing" />
+    <item drawable="oppo_documents" name="Oppo Documents" />
+    <item drawable="oppo_download" name="OPPO Downloads" />
+    <item drawable="oppo_email" name="OPPO Email" />
+    <item drawable="oppo_email_alt" name="OPPO Email Alt" />
+    <item drawable="oppo_family_guard" name="Oppo Family Guard" />
+    <item drawable="oppo_files" name="OPPO My Files" />
+    <item drawable="oppo_files_alt" name="OPPO My Files Alt" />
+    <item drawable="oppo_find_my_phone" name="OPPO Find My Phone" />
+    <item drawable="oppo_gallery" name="OPPO Photos" />
+    <item drawable="oppo_gallery_alt" name="OPPO Photos Alt" />
+    <item drawable="oppo_game_space" name="Oppo Game Space" />
+    <item drawable="oppo_game_space_alt" name="OPPO Game Space Alt" />
+    <item drawable="oppo_greenguard" name="Oppo Greenguard" />
+    <item drawable="oppo_health" name="Health" />
+    <item drawable="oppo_health_research" name="Oppo Health Research" />
+    <item drawable="oppo_member" name="My OPPO" />
+    <item drawable="oppo_message" name="OPPO Messages" />
+    <item drawable="oppo_message_alt" name="OPPO Messages Alt" />
+    <item drawable="oppo_mini_games" name="OPPO Mini Games" />
+    <item drawable="oppo_music" name="Oppo Music" />
+    <item drawable="oppo_music_alt" name="OPPO Music Alt" />
+    <item drawable="oppo_notes" name="Oppo Notes" />
+    <item drawable="oppo_oroaming" name="Oppo Oroaming" />
+    <item drawable="oppo_pc_play" name="Oppo Pc Play" />
+    <item drawable="oppo_phone" name="OPPO Phone" />
+    <item drawable="oppo_phone_alt" name="OPPO Phone Alt" />
+    <item drawable="oppo_phone_clone" name="Oppo Phone Clone" />
+    <item drawable="oppo_reader" name="Oppo Reader" />
+    <item drawable="oppo_relax" name="O Relax" />
+    <item drawable="oppo_remote" name="Oppo Remote" />
+    <item drawable="oppo_security" name="OPPO Phone Manager" />
+    <item drawable="oppo_security_alt" name="OPPO Phone Manager Alt" />
+    <item drawable="oppo_settings" name="OPPO Settings" />
+    <item drawable="oppo_sim_toolkit" name="OPPO SIM Toolkit" />
+    <item drawable="oppo_smarthome" name="Smart Home" />
+    <item drawable="oppo_sound_recorder" name="OPPO Recorder" />
+    <item drawable="oppo_sound_recorder_alt" name="OPPO Recorder Alt" />
+    <item drawable="oppo_stock" name="OPPO Stocks" />
+    <item drawable="oppo_store" name="Oppo Store" />
+    <item drawable="oppo_themes" name="OPPO Theme Store" />
+    <item drawable="oppo_themes_alt" name="OPPO Theme Store Alt" />
+    <item drawable="oppo_tips" name="Oppo Tips" />
+    <item drawable="oppo_translate" name="OPPO Translate" />
+    <item drawable="oppo_translate_alt" name="OPPO Translate Alt" />
+    <item drawable="oppo_video" name="Oppo Video" />
+    <item drawable="oppo_wallet" name="Oppo Wallet" />
+    <item drawable="oppo_weather" name="OPPO Weather" />
+    <item drawable="oppo_weather_alt" name="OPPO Weather Alt" />
+    <item drawable="oppopods" name="OPPOPods" />
+    <item drawable="originalwish_iconpack" name="OriginalWish Icon Pack" />
+    <item drawable="oringe_vr" name="Oringe Vr" />
+    <item drawable="os_iconpack" name="Os Iconpack" />
+    <item drawable="os_sliders" name="OS々" />
+    <item drawable="outline_wiki" name="Outline" />
+    <item drawable="outlook" name="Outlook" />
+    <item drawable="package_installer" name="Package Installer" />
+    <item drawable="panda_mobile" name="Panda Mobile" />
+    <item drawable="pandatv" name="Pandatv" />
+    <item drawable="paopao_ime" name="Paopao Ime" />
+    <item drawable="papago_focus" name="PAPAGO Focus" />
+    <item drawable="payback3" name="Payback3" />
+    <item drawable="paypal" name="PayPal" />
+    <item drawable="pdd" name="Pdd" />
+    <item drawable="peak_brain" name="Peak" />
+    <item drawable="peini" name="Bene" />
+    <item drawable="people_watch" name="People Watch" />
+    <item drawable="peoples_daily" name="People's Daily" />
+    <item drawable="perfect_icons" name="Perfect Icons" />
+    <item drawable="perfect_one_ii" name="Perfect One II" />
+    <item drawable="perfect_viewer" name="Perfect Viewer" />
+    <item drawable="perfect_world_esports" name="Perfect World Esports" />
+    <item drawable="perfectone_iconpack" name="Perfectone Iconpack" />
+    <item drawable="phoenix_ai_english" name="Phoenix AI English" />
+    <item drawable="phone" name="Phone" />
+    <item drawable="phonograph" name="Phonograph" />
+    <item drawable="photo_all_film" name="PhotoAll Film" />
+    <item drawable="photoeditor" name="Photoeditor" />
+    <item drawable="photon_camera" name="Photon Camera" />
+    <item drawable="photoroom" name="Photoroom" />
+    <item drawable="photos_go" name="Gallery Go" />
+    <item drawable="pianduoduo" name="Pianduoduo" />
+    <item drawable="piaoling_ghost_pack" name="Piaoling Ghost Pack" />
+    <item drawable="pica_comic" name="Pica Comic" />
+    <item drawable="picacg" name="PicACG" />
+    <item drawable="picc_insurance" name="Picc Insurance" />
+    <item drawable="picsart" name="Picsart" />
+    <item drawable="picture_renamer" name="Picture Manager" />
+    <item drawable="piliplus" name="PiliPlus" />
+    <item drawable="ping_vpn" name="Ping VPN" />
+    <item drawable="pingan_carowner" name="Ping An Car Owner" />
+    <item drawable="pinterest" name="Pinterest" />
+    <item drawable="pipixia" name="Pipixia" />
+    <item drawable="pix_material_pack" name="Pix Material Icon Pack" />
+    <item drawable="pixel_art_editor" name="Pixel Art Editor" />
+    <item drawable="pixel_watch" name="Google Pixel Watch" />
+    <item drawable="pixelboard" name="PixelBoard" />
+    <item drawable="pixez" name="PixEz" />
+    <item drawable="pixiv" name="pixiv" />
+    <item drawable="pixivhelperlite" name="PixivHelperLite" />
+    <item drawable="pkg_inspector" name="Pkg Inspector" />
+    <item drawable="pkg_names_viewer" name="Package Names Viewer" />
+    <item drawable="playstation" name="PlayStation App" />
+    <item drawable="plenty_weather" name="Plenty Weather" />
+    <item drawable="plus" name="Plus Messenger" />
+    <item drawable="pocket_casts" name="Pocket Casts" />
+    <item drawable="poe_ai" name="Poe" />
+    <item drawable="poison_t_iconpack" name="Poison T Iconpack" />
+    <item drawable="polarr" name="Polarr" />
+    <item drawable="poppin_iconpack" name="Poppin Icon Pack" />
+    <item drawable="potato" name="Potato Chat" />
+    <item drawable="power_clean" name="Power Clean" />
+    <item drawable="poweramp" name="Poweramp" />
+    <item drawable="powerpoint" name="Microsoft PowerPoint" />
+    <item drawable="ppiicc" name="Ppiicc" />
+    <item drawable="ppsspp" name="PPSSPP" />
+    <item drawable="protonmail" name="Proton Mail" />
+    <item drawable="proximity_sensor" name="Proximity Sensor" />
+    <item drawable="psbc" name="Psbc" />
+    <item drawable="pstouch" name="PS Touch" />
+    <item drawable="pu__pu__chao__shi" name="Pu Pu Chao Shi" />
+    <item drawable="pu_da_xi_beng" name="Pu Da Xi Beng" />
+    <item drawable="pubgm" name="PUBG MOBILE" />
+    <item drawable="pudding_ocr" name="Pudding Ocr" />
+    <item drawable="pui_demo" name="PUI Demo" />
+    <item drawable="pure_breeze_pack" name="Pure Breeze Pack" />
+    <item drawable="pure_grid_iconpack" name="Pure Grid Iconpack" />
+    <item drawable="pure_mosaic" name="Pure Mosaic" />
+    <item drawable="pure_weather" name="Pure Weather" />
+    <item drawable="pure_white_prism" name="Pure White Prism" />
+    <item drawable="pure_writer" name="Pure Writer" />
+    <item drawable="puretie" name="PureTie" />
+    <item drawable="pvz" name="Plants vs. Zombies" />
+    <item drawable="pvz_2" name="Pvz 2" />
+    <item drawable="pvz_3" name="Plants vs. Zombies 3" />
+    <item drawable="pydroid3" name="Pydroid 3" />
+    <item drawable="qbittorrent_remote" name="qBittorrent Remote" />
+    <item drawable="qcloud" name="Qcloud" />
+    <item drawable="qdreader" name="Qdreader" />
+    <item drawable="qi__miao__ying__yong" name="Qi Miao Ying Yong" />
+    <item drawable="qian__cheng__wu__you__51job" name="Qian Cheng Wu You 51job" />
+    <item drawable="qian__wen" name="Qian Wen" />
+    <item drawable="qiandao_echo" name="Qiandao Echo" />
+    <item drawable="qianji" name="Qianji" />
+    <item drawable="qianshou" name="Qianshou" />
+    <item drawable="qimao_novel" name="Qimao Novel" />
+    <item drawable="qimiao_installer" name="Qimiao Installer" />
+    <item drawable="qimiao_search" name="Qimiao Search" />
+    <item drawable="qinbaobao" name="Qinbaobao" />
+    <item drawable="qing__dao__yin__hang" name="Qing Dao Yin Hang" />
+    <item drawable="qing__zhuo" name="Qing Zhuo" />
+    <item drawable="qingdao_metro" name="Qingdao Metro" />
+    <item drawable="qingni_iconpack" name="Qingni Iconpack" />
+    <item drawable="qingniwu_penguin" name="Qingniwu Penguin" />
+    <item drawable="qingtingyingyu" name="Qingtingyingyu" />
+    <item drawable="qingzhi_liuguang" name="Qingzhi Liuguang" />
+    <item drawable="qishui_music" name="Qishui Music" />
+    <item drawable="qishui_wallpaper" name="Qishui Wallpaper" />
+    <item drawable="qpay" name="Qpay" />
+    <item drawable="qq" name="QQ" />
+    <item drawable="qq_ac" name="Qq Ac" />
+    <item drawable="qq_browser" name="Qq Browser" />
+    <item drawable="qq_inputs" name="Qq Inputs" />
+    <item drawable="qq_jp" name="Qq Jp" />
+    <item drawable="qq_music_local_player" name="Qq Music Local Player" />
+    <item drawable="qqmail" name="Qqmail" />
+    <item drawable="qqmusic" name="Qqmusic" />
+    <item drawable="qqtoken" name="Qqtoken" />
+    <item drawable="qqzc" name="Qqzc" />
+    <item drawable="qr_barcode_scanner" name="Qr Barcode Scanner" />
+    <item drawable="qtq_iconpack" name="Qtq Iconpack" />
+    <item drawable="quark" name="Quark" />
+    <item drawable="quark_clouddrive" name="Quark Clouddrive" />
+    <item drawable="quark_scanking" name="Quark Scan King" />
+    <item drawable="quehua_icons" name="Quehua Icons" />
+    <item drawable="quick_pic" name="QuickPic" />
+    <item drawable="quickedit" name="Quickedit" />
+    <item drawable="qunar" name="Qunar" />
+    <item drawable="qzone" name="Qzone" />
+    <item drawable="r_installer" name="R-Installer" />
+    <item drawable="radio" name="FM Radio" />
+    <item drawable="radioinfo" name="RadioInfo" />
+    <item drawable="rar" name="RAR" />
+    <item drawable="readvibe" name="ReadVibe" />
+    <item drawable="ready_iconpack" name="Ready Icon Pack" />
+    <item drawable="realme_community" name="Community" />
+    <item drawable="realme_link" name="realme Link" />
+    <item drawable="realme_store" name="Realme Store" />
+    <item drawable="realmeui7_anime" name="realme UI 7 Anime" />
+    <item drawable="reddit" name="Reddit" />
+    <item drawable="redhouse_iconpack" name="Redhouse Icon Pack" />
+    <item drawable="redraw_e_iconpack" name="Redraw E Iconpack" />
+    <item drawable="reex_player" name="Reex" />
+    <item drawable="relens" name="ReLens" />
+    <item drawable="remitly" name="Remitly" />
+    <item drawable="ret_1_3_iconpack" name="Ret 1.3 Icon Pack" />
+    <item drawable="ret_iconpack" name="Ret Icon Pack" />
+    <item drawable="retro_music" name="Retro Music" />
+    <item drawable="revanced_manager" name="ReVanced Manager" />
+    <item drawable="revera" name="Revera" />
+    <item drawable="rikka_appops" name="App Ops" />
+    <item drawable="ringtone_duoduo" name="Ringtone Duoduo" />
+    <item drawable="rise_of_eros" name="Rise of Eros" />
+    <item drawable="roborock" name="Roborock" />
+    <item drawable="rongya_star_pack" name="Rongya Star Pack" />
+    <item drawable="root_explorer" name="Root Explorer" />
+    <item drawable="roundcorner" name="Roundcorner" />
+    <item drawable="rrtv" name="Rrtv" />
+    <item drawable="rtmart_fresh" name="RT-Mart Fresh" />
+    <item drawable="ruoshui_toolbox" name="Ruoshui Toolbox" />
+    <item drawable="ruying_swatch_pack" name="Ruying Swatch Pack" />
+    <item drawable="sakuracat" name="SakuraCat" />
+    <item drawable="salt_player" name="Salt Player" />
+    <item drawable="sam_helper" name="Sam Helper" />
+    <item drawable="sams_club" name="Sams Club" />
+    <item drawable="samsung_app_store" name="Galaxy Store" />
+    <item drawable="samsung_assistant" name="Samsung Assistant" />
+    <item drawable="samsung_browser" name="Samsung Internet" />
+    <item drawable="samsung_calculator" name="Samsung Calculator" />
+    <item drawable="samsung_calendar" name="Samsung Calendar" />
+    <item drawable="samsung_camera" name="Samsung Camera" />
+    <item drawable="samsung_camera_assistant" name="Camera Assistant" />
+    <item drawable="samsung_clock" name="Samsung Clock" />
+    <item drawable="samsung_contacts" name="Samsung Contacts" />
+    <item drawable="samsung_display_assistant" name="Display Assistant" />
+    <item drawable="samsung_email" name="Samsung Email" />
+    <item drawable="samsung_files" name="Samsung My Files" />
+    <item drawable="samsung_find" name="Samsung Find" />
+    <item drawable="samsung_finder" name="Samsung Finder" />
+    <item drawable="samsung_flow" name="Samsung Flow" />
+    <item drawable="samsung_galaxycare" name="Samsung Members" />
+    <item drawable="samsung_gallery" name="Samsung Gallery" />
+    <item drawable="samsung_game_booster" name="Game Booster+" />
+    <item drawable="samsung_game_launcher" name="Samsung Game Launcher" />
+    <item drawable="samsung_health" name="Samsung Health" />
+    <item drawable="samsung_health_monitor" name="Samsung Health Monitor" />
+    <item drawable="samsung_keys_cafe" name="Keys Cafe" />
+    <item drawable="samsung_max" name="Samsung Max" />
+    <item drawable="samsung_messages" name="Samsung Messages" />
+    <item drawable="samsung_minor_mode" name="Samsung Minor Mode" />
+    <item drawable="samsung_music" name="Samsung Music" />
+    <item drawable="samsung_notes" name="Samsung Notes" />
+    <item drawable="samsung_notistar" name="NotiStar" />
+    <item drawable="samsung_pay" name="Samsung Pay" />
+    <item drawable="samsung_pay_watch" name="Samsung Pay (Watch)" />
+    <item drawable="samsung_pentastic" name="Pentastic" />
+    <item drawable="samsung_phone" name="Samsung Phone" />
+    <item drawable="samsung_reading" name="Samsung Reading" />
+    <item drawable="samsung_reminder" name="Samsung Reminder" />
+    <item drawable="samsung_roaming" name="Samsung Roaming" />
+    <item drawable="samsung_routines" name="Modes and Routines" />
+    <item drawable="samsung_secure_folder" name="Secure Folder" />
+    <item drawable="samsung_settings" name="Samsung Settings" />
+    <item drawable="samsung_shop" name="Samsung Shop" />
+    <item drawable="samsung_smart_collect" name="Samsung Smart Collect" />
+    <item drawable="samsung_smart_switch" name="Smart Switch" />
+    <item drawable="samsung_smartthings" name="SmartThings" />
+    <item drawable="samsung_sound_assistant" name="Sound Assistant" />
+    <item drawable="samsung_sound_recorder" name="Samsung Voice Recorder" />
+    <item drawable="samsung_theme_park" name="Theme Park" />
+    <item drawable="samsung_themes" name="Galaxy Themes" />
+    <item drawable="samsung_tips" name="Samsung Tips" />
+    <item drawable="samsung_wearable" name="Galaxy Wearable" />
+    <item drawable="samsung_weather" name="Samsung Weather" />
+    <item drawable="scene" name="Scene" />
+    <item drawable="sd_nongxin_bank" name="Sd Nongxin Bank" />
+    <item drawable="sdcleaner" name="Sdcleaner" />
+    <item drawable="sdmaid" name="SD Maid" />
+    <item drawable="seal" name="Seal" />
+    <item drawable="search_by_image" name="Search By Image" />
+    <item drawable="search_lite" name="Search Lite" />
+    <item drawable="searchpicturetool" name="Searchpicturetool" />
+    <item drawable="secretinput" name="SecretInput" />
+    <item drawable="secure_vpn" name="Secure VPN" />
+    <item drawable="seekbooks" name="Seekbooks" />
+    <item drawable="sense2_iconpack" name="Sense2 Iconpack" />
+    <item drawable="sense_icon_pack" name="Sense Icon Pack" />
+    <item drawable="settings" name="Settings" />
+    <item drawable="sf_express" name="Sf Express" />
+    <item drawable="sgcc_echarge" name="Sgcc Echarge" />
+    <item drawable="shadowrocket_v2cross" name="Shadowrocket" />
+    <item drawable="shanbay_listen" name="Shanbay Listen" />
+    <item drawable="shanbay_news" name="Shanbay News" />
+    <item drawable="shanbei_words" name="Shanbei Words" />
+    <item drawable="shanghai_parking" name="Shanghai Parking" />
+    <item drawable="shansong" name="Shansong" />
+    <item drawable="share" name="Share" />
+    <item drawable="sharepoint" name="Microsoft SharePoint" />
+    <item drawable="shark_theater" name="Shark Theater" />
+    <item drawable="shazam" name="Shazam" />
+    <item drawable="shellpro_screenshot" name="Shellpro Screenshot" />
+    <item drawable="shengxia_baimiao" name="Shengxia Baimiao" />
+    <item drawable="shengxia_dopamine" name="Shengxia Dopamine" />
+    <item drawable="shenqi_browser" name="Magic Browser" />
+    <item drawable="shenzhen_rcb" name="Shenzhen Rural Commercial Bank" />
+    <item drawable="shixu_iconpack" name="Shixu Icon Pack" />
+    <item drawable="shizuku" name="Shizuku" />
+    <item drawable="shortcut_creator" name="Shortcut Creator" />
+    <item drawable="shu__zi__ren__min__bi" name="Shu Zi Ren Min Bi" />
+    <item drawable="shuimitao_video" name="Shuimitao Video" />
+    <item drawable="shuiyinbao" name="Shuiyinbao" />
+    <item drawable="shuluo_shield" name="Shuluo Shield" />
+    <item drawable="shuttle" name="Shuttle+" />
+    <item drawable="sibionics_cgm" name="SIBIONICS CGM" />
+    <item drawable="silenthill_downpour" name="Silent Hill: Downpour" />
+    <item drawable="sim_toolkit" name="SIM Toolkit" />
+    <item drawable="sitong_launcher" name="Sitong Launcher" />
+    <item drawable="sketchbook" name="Sketchbook" />
+    <item drawable="sleep" name="Sleep as Android" />
+    <item drawable="smart_launcher" name="Smart Launcher" />
+    <item drawable="smart_xiaolian" name="Smart Xiaolian" />
+    <item drawable="smartisan_icon_hub" name="Smartisan Icon" />
+    <item drawable="smartisan_idearpills" name="Idea Pills" />
+    <item drawable="smartisan_notes" name="Notes" />
+    <item drawable="smartisan_os_pack" name="Smartisan OS Icons" />
+    <item drawable="smartisan_ribbon_pack" name="Smartisan Ribbon Pack" />
+    <item drawable="smartisan_store" name="Smartisan Store" />
+    <item drawable="smartisan_with_md" name="Smartisan With Md" />
+    <item drawable="smzdm" name="Smzdm" />
+    <item drawable="snailread" name="Snailread" />
+    <item drawable="snap" name="Snap Camera HDR" />
+    <item drawable="snapchat" name="Snapchat" />
+    <item drawable="snapmod" name="Snapmod" />
+    <item drawable="snapseed" name="Snapseed" />
+    <item drawable="snkrs" name="Snkrs" />
+    <item drawable="soap" name="Soap" />
+    <item drawable="socmark" name="SoC Mark" />
+    <item drawable="solid_explorer" name="Solid Explorer File Manager" />
+    <item drawable="somagnet_search" name="SoMagnet" />
+    <item drawable="sonify_music" name="Sonify" />
+    <item drawable="sony_creators_app" name="Creators' App" />
+    <item drawable="sony_headphones" name="Sony Sound Connect" />
+    <item drawable="sony_support" name="Support" />
+    <item drawable="sougou_input" name="Sougou Input" />
+    <item drawable="souhu_video" name="Sohu Video" />
+    <item drawable="soul" name="Soul" />
+    <item drawable="soul_knight" name="Soul Knight" />
+    <item drawable="sound" name="Jabra Sound+" />
+    <item drawable="sound_recorder" name="Sound Recorder" />
+    <item drawable="soundcloud" name="SoundCloud" />
+    <item drawable="spark_large_iconpack" name="Spark Large Iconpack" />
+    <item drawable="spdb_bank" name="SPDB Bank" />
+    <item drawable="spdbccc" name="Spdbccc" />
+    <item drawable="speedtest" name="Speedtest" />
+    <item drawable="spektralens" name="SpektraLens" />
+    <item drawable="spiderman_game" name="Spider-Man" />
+    <item drawable="spotify" name="Spotify" />
+    <item drawable="spring_airlines" name="Spring Airlines" />
+    <item drawable="ss" name="Shadowsocks" />
+    <item drawable="ssr" name="SSR" />
+    <item drawable="ssrr" name="SSRR" />
+    <item drawable="star_walk2" name="Star Walk 2" />
+    <item drawable="starbucks" name="Starbucks" />
+    <item drawable="stash_app" name="Stash" />
+    <item drawable="state_grid" name="State Grid" />
+    <item drawable="status_c17" name="Status C17" />
+    <item drawable="steam" name="Steam" />
+    <item drawable="steam_lite" name="Steam Lite" />
+    <item drawable="steampy" name="SteamPY" />
+    <item drawable="stellar" name="Stellar" />
+    <item drawable="stellio" name="Stellio" />
+    <item drawable="stitch" name="Stitch" />
+    <item drawable="sto" name="STO Express" />
+    <item drawable="stocard" name="Stocard" />
+    <item drawable="storage_isolation" name="Storage Isolation" />
+    <item drawable="subnautica" name="Subnautica" />
+    <item drawable="substratum" name="Substratum" />
+    <item drawable="suishouji" name="Suishouji" />
+    <item drawable="sukisu_nova" name="SukiSU Nova" />
+    <item drawable="summer_bubbles_pack" name="Summer Bubbles Pack" />
+    <item drawable="suning" name="Suning" />
+    <item drawable="sunlogin_remote_control" name="Sunlogin Remote Control" />
+    <item drawable="super3d_iconpack" name="Super 3D Icon Pack" />
+    <item drawable="super_class_schedule" name="Super Class Schedule" />
+    <item drawable="super_mario_odyssey" name="Super Mario Odyssey" />
+    <item drawable="super_monet" name="Super Monet" />
+    <item drawable="super_pad" name="SuperPads" />
+    <item drawable="super_proxy" name="Super Proxy" />
+    <item drawable="super_vpn" name="SuperVPN" />
+    <item drawable="superimage" name="SuperImage" />
+    <item drawable="superstar" name="Superstar" />
+    <item drawable="supersu" name="SuperSU" />
+    <item drawable="surf_vpn" name="Surf VPN" />
+    <item drawable="surface" name="Surface" />
+    <item drawable="swift_backup" name="Swift Backup" />
+    <item drawable="swiftkey" name="Microsoft SwiftKey" />
+    <item drawable="syncthing_fork" name="Syncthing Fork" />
+    <item drawable="syncthing_fork_debug" name="Syncthing Fork Debug" />
+    <item drawable="sz_citizencard" name="Sz Citizencard" />
+    <item drawable="szfreego" name="Szfreego" />
+    <item drawable="szzc" name="Szzc" />
+    <item drawable="t3_driver" name="T3 Driver" />
+    <item drawable="t_12306" name="T 12306" />
+    <item drawable="taichi" name="Taichi" />
+    <item drawable="taikang_online" name="Taikang Online" />
+    <item drawable="tailscale" name="Tailscale" />
+    <item drawable="tanghulu_haw" name="Tanghulu Haw" />
+    <item drawable="taobao" name="Taobao" />
+    <item drawable="taobao_islefish" name="Idle Fish" />
+    <item drawable="taobao_live" name="Taobao Live" />
+    <item drawable="taobao_movie" name="Taobao Movie" />
+    <item drawable="taobao_union" name="Taobao Union" />
+    <item drawable="taptap" name="TapTap" />
+    <item drawable="tarsin_ehviewer" name="EhViewer" />
+    <item drawable="tcl_home" name="TCL Home" />
+    <item drawable="tcl_plus" name="TCL" />
+    <item drawable="teamspeak" name="TeamSpeak" />
+    <item drawable="teamtalk_im" name="TeamTalk" />
+    <item drawable="teamviewer" name="TeamViewer" />
+    <item drawable="ted" name="TED" />
+    <item drawable="tegou_video" name="Tegou" />
+    <item drawable="telegram" name="Telegram" />
+    <item drawable="telegram_premium" name="Telegram Premium" />
+    <item drawable="telegram_x" name="Telegram X" />
+    <item drawable="telemetry_cleaner" name="Telemetry Cleaner" />
+    <item drawable="tencent_docs" name="Tencent Docs" />
+    <item drawable="tencent_ima" name="Tencent ima" />
+    <item drawable="tencent_karaoke" name="Tencent Karaoke" />
+    <item drawable="tencent_maps" name="Tencent Maps" />
+    <item drawable="tencent_miaojian" name="Miaojian" />
+    <item drawable="tencent_news" name="Tencent News" />
+    <item drawable="tencent_speedmobile" name="Tencent Speedmobile" />
+    <item drawable="tencent_stock" name="Tencent Finance" />
+    <item drawable="tencent_video" name="Tencent Video" />
+    <item drawable="tencent_wemeet" name="Tencent Wemeet" />
+    <item drawable="tencent_weread" name="Tencent Weread" />
+    <item drawable="tencent_yuanbao" name="Tencent Yuanbao" />
+    <item drawable="teng__xun__shou__ji__guan__jia" name="Teng Xun Shou Ji Guan Jia" />
+    <item drawable="teng__xun__shou__you__jia__su__qi" name="Teng Xun Shou You Jia Su Qi" />
+    <item drawable="teng__xun__wei__shi" name="Teng Xun Wei Shi" />
+    <item drawable="termux" name="Termux" />
+    <item drawable="terrarium_tv" name="Terrarium Tv" />
+    <item drawable="tesla_unread" name="TeslaUnread" />
+    <item drawable="tgp" name="Tgp" />
+    <item drawable="the_ghost_game" name="The Ghost Game" />
+    <item drawable="themes" name="Themes" />
+    <item drawable="themetool_akimlc" name="ThemeTool" />
+    <item drawable="thix_life" name="LIFE" />
+    <item drawable="threads" name="Threads" />
+    <item drawable="throne_of_desire" name="Throne of Desire" />
+    <item drawable="tiana_music" name="Tiana Music" />
+    <item drawable="tianfu_tongban" name="Tianfu Tongban" />
+    <item drawable="tiantian_kanqiu" name="Tiantian Kanqiu" />
+    <item drawable="tianyin_wallpaper" name="Tianyin Wallpaper" />
+    <item drawable="ticktick_task" name="Ticktick Task" />
+    <item drawable="tidal" name="TIDAL" />
+    <item drawable="tide" name="Tide" />
+    <item drawable="tieyou" name="Tieyou" />
+    <item drawable="tim" name="Tim" />
+    <item drawable="timegear_iconpack" name="Timegear Iconpack" />
+    <item drawable="timeroot" name="TimerRoot" />
+    <item drawable="tingyu_blazar" name="TingYu Blazar" />
+    <item drawable="tingyu_chibi_pack" name="Tingyu Chibi Pack" />
+    <item drawable="tmall" name="Tmall" />
+    <item drawable="tmgp_cf" name="CrossFire Mobile" />
+    <item drawable="toast_fangwu_pack" name="Toast Fangwu Icons" />
+    <item drawable="toast_glass_pack" name="Toast Glass Icons" />
+    <item drawable="toast_light_pack" name="Toast Light Icons" />
+    <item drawable="toast_sketch_pack" name="Toast Sketch Icons" />
+    <item drawable="toast_skeuo_pack" name="Toast Skeuo Icons" />
+    <item drawable="toast_sticker_pack" name="Toast Sticker Icons" />
+    <item drawable="today_ai" name="Today AI" />
+    <item drawable="today_s_headline" name="Today S Headline" />
+    <item drawable="todesk" name="ToDesk" />
+    <item drawable="todolist" name="Todolist" />
+    <item drawable="tong__cheng__lv__xing" name="Tong Cheng Lv Xing" />
+    <item drawable="tong__xin__xing__cheng__ka" name="Tong Xin Xing Cheng Ka" />
+    <item drawable="toolbox_300" name="300 Toolbox" />
+    <item drawable="top_widgets" name="Top Widgets" />
+    <item drawable="torchlight2" name="Torchlight2" />
+    <item drawable="total_launcher" name="Total Launcher" />
+    <item drawable="touchretouch" name="Retouch" />
+    <item drawable="township" name="Township" />
+    <item drawable="tp_link" name="TP-LINK" />
+    <item drawable="tplink_iot" name="TP-LINK IoT" />
+    <item drawable="tpybx" name="Tpybx" />
+    <item drawable="tracker_network" name="Tracker Network" />
+    <item drawable="trae_ai" name="TRAE" />
+    <item drawable="transit" name="Transit" />
+    <item drawable="translate" name="Translate" />
+    <item drawable="trip_com" name="Trip.com" />
+    <item drawable="tripview_lite" name="TripView Lite" />
+    <item drawable="truckers_europe3" name="Truckers Europe3" />
+    <item drawable="tuchong" name="Tuchong" />
+    <item drawable="tudaodao" name="Tudaodao" />
+    <item drawable="tuhu_car" name="Tuhu Car" />
+    <item drawable="tumblr" name="Tumblr" />
+    <item drawable="tun2socks" name="Tun2Socks" />
+    <item drawable="tusky" name="Tusky" />
+    <item drawable="twilight_toolbox" name="Twilight Toolbox" />
+    <item drawable="twitake" name="TwiTake" />
+    <item drawable="twitch" name="Twitch" />
+    <item drawable="twitter" name="X" />
+    <item drawable="twitter_alt" name="Twitter Classic" />
+    <item drawable="twosteps" name="2bulu Outdoor" />
+    <item drawable="twrp" name="TWRP" />
+    <item drawable="uber" name="Uber" />
+    <item drawable="uber_driver" name="Uber Driver" />
+    <item drawable="uber_eats" name="Uber Eats" />
+    <item drawable="uc_browser" name="UC Browser" />
+    <item drawable="uc_turbo" name="UC Turbo" />
+    <item drawable="ucmooc" name="Ucmooc" />
+    <item drawable="umetrip" name="Umetrip" />
+    <item drawable="unicanta" name="UniCanta" />
+    <item drawable="unionpay" name="Unionpay" />
+    <item drawable="universal_lyrics_provider" name="Universal Lyrics Provider" />
+    <item drawable="unzip_expert" name="Unzip Expert" />
+    <item drawable="uu_router_booster" name="UU Console Booster" />
+    <item drawable="v2er" name="V2er" />
+    <item drawable="v2ray_ng" name="v2rayNG" />
+    <item drawable="v2vpn" name="V2VPN" />
+    <item drawable="vainglory" name="Vainglory" />
+    <item drawable="valorant_helper" name="Valorant Companion" />
+    <item drawable="vangogh_iconpack" name="Vangogh Iconpack" />
+    <item drawable="venera_comic" name="Venera" />
+    <item drawable="verykuai_vk" name="Verykuai Vk" />
+    <item drawable="via" name="Via" />
+    <item drawable="video_rr" name="Video Rr" />
+    <item drawable="video_wanmei" name="Video Wanmei" />
+    <item drawable="viper4android" name="ViPER4Android" />
+    <item drawable="virgin_australia" name="Virgin Australia" />
+    <item drawable="visiongt_iconpack" name="Visiongt Iconpack" />
+    <item drawable="vivo_photography" name="vivo Photography" />
+    <item drawable="vlc" name="VLC" />
+    <item drawable="vmall" name="Vmall" />
+    <item drawable="voez" name="VOEZ" />
+    <item drawable="voice_tmall" name="Voice Tmall" />
+    <item drawable="vpn_hotspot" name="Vpn Hotspot" />
+    <item drawable="vue" name="VUEVlog" />
+    <item drawable="w3cschool" name="W3cschool" />
+    <item drawable="wakeup" name="WakeUp" />
+    <item drawable="walli" name="Walli" />
+    <item drawable="walp_wallpapers" name="WalP" />
+    <item drawable="wan__quan__peng__pai" name="Wan Quan Peng Pai" />
+    <item drawable="wanda_film" name="Wanda Cinema" />
+    <item drawable="wandoujia" name="Wandoujia" />
+    <item drawable="wang__zhe__wan__xiang__qi" name="Wang Zhe Wan Xiang Qi" />
+    <item drawable="wangyidashen" name="Wangyidashen" />
+    <item drawable="wanmeixiaoyaun" name="Wanmeixiaoyaun" />
+    <item drawable="wanshitong" name="Wanshitong" />
+    <item drawable="wanxiang_app" name="Wanxiang" />
+    <item drawable="wb_miui_iconpack" name="WB MIUI Icon Pack" />
+    <item drawable="wb_waterdrop" name="Wb Waterdrop" />
+    <item drawable="wearos_toolbox" name="WearOS Toolbox" />
+    <item drawable="weather" name="Weather" />
+    <item drawable="webank" name="WeBank" />
+    <item drawable="wechat_mp" name="Wechat Mp" />
+    <item drawable="wechat_scanonescan" name="Wechat Scanonescan" />
+    <item drawable="wechat_work" name="WeCom" />
+    <item drawable="wei__pin__hui" name="Wei Pin Hui" />
+    <item drawable="wei_account" name="Wei Account" />
+    <item drawable="weibo" name="Weibo" />
+    <item drawable="weibo_int" name="WeiboIntl" />
+    <item drawable="weibo_see" name="See" />
+    <item drawable="weico" name="Weico" />
+    <item drawable="weidian" name="Weidian" />
+    <item drawable="weigou_album" name="Weigou Album" />
+    <item drawable="weixin" name="WeChat" />
+    <item drawable="weixin_alt" name="WeChat Classic" />
+    <item drawable="weiyi" name="Weiyi" />
+    <item drawable="welink" name="WeLink" />
+    <item drawable="wemeeting" name="WeMeeting" />
+    <item drawable="wenxin_ai" name="ERNIE Bot" />
+    <item drawable="wetype" name="Wetype" />
+    <item drawable="wetype_hook" name="Wetype Hook" />
+    <item drawable="whatsapp" name="WhatsApp" />
+    <item drawable="white_ehviewer" name="EhViewer White" />
+    <item drawable="wifilocating" name="WiFi Master Key" />
+    <item drawable="wikihow" name="wikiHow" />
+    <item drawable="wikipedia" name="Wikipedia" />
+    <item drawable="windscribe" name="Windscribe VPN" />
+    <item drawable="wireguard" name="WireGuard" />
+    <item drawable="wisdom_tree" name="Wisdom Tree" />
+    <item drawable="wo__de__qing__dao" name="Wo De Qing Dao" />
+    <item drawable="word" name="Microsoft Word" />
+    <item drawable="workbuddy" name="WorkBuddy" />
+    <item drawable="wps_office" name="WPS Office" />
+    <item drawable="wudaokou_hippo" name="Wudaokou Hippo" />
+    <item drawable="wukong_browser" name="Wukong Browser" />
+    <item drawable="wzry" name="Wzry" />
+    <item drawable="wzry_helper" name="Wzry Helper" />
+    <item drawable="x_apm" name="X Apm" />
+    <item drawable="x_icon_changer" name="X Icon Changer" />
+    <item drawable="x_plore" name="X-plore" />
+    <item drawable="xbj" name="Xbj" />
+    <item drawable="xbox" name="Xbox" />
+    <item drawable="xbox_game_pass" name="Xbox Game Pass" />
+    <item drawable="xbrowser" name="Xbrowser" />
+    <item drawable="xcamera_xpan" name="XCamera" />
+    <item drawable="xda_lab" name="XDA" />
+    <item drawable="xgsp" name="Xgsp" />
+    <item drawable="xhey_camera" name="Xhey Camera" />
+    <item drawable="xiachufang" name="Xiachufang" />
+    <item drawable="xiami_music" name="Xiami Music" />
+    <item drawable="xianisi_iconpack" name="Xianisi Iconpack" />
+    <item drawable="xianyou" name="Xianyou" />
+    <item drawable="xianyun_eyecare" name="Xianyun Eyecare" />
+    <item drawable="xiao__qi__e__shu__ru__fa__5" name="Xiao Qi E Shu Ru Fa 5" />
+    <item drawable="xiaoche_rc" name="Xiaoche Rc" />
+    <item drawable="xiaoenai" name="Xiaoenai" />
+    <item drawable="xiaofeiji_disk" name="Xiaofeiji Cloud" />
+    <item drawable="xiaofeixiang" name="Xiaofeixiang" />
+    <item drawable="xiaoheihe" name="Xiaoheihe" />
+    <item drawable="xiaoheihe_car" name="HeyBox Auto" />
+    <item drawable="xiaohonghe" name="Xiaohonghe" />
+    <item drawable="xiaohongshu" name="Xiaohongshu" />
+    <item drawable="xiaohongshu_juguang" name="Xiaohongshu Spotlight" />
+    <item drawable="xiaoji_gameworld" name="GameSir World" />
+    <item drawable="xiaoji_kankan" name="Xiaoji Kankan" />
+    <item drawable="xiaolu_kuaikan" name="Xiaolu Kuaikan" />
+    <item drawable="xiaomeng_gif" name="CuteGIF" />
+    <item drawable="xiaomi_shop" name="Xiaomi Shop" />
+    <item drawable="xiaomi_speaker" name="Xiao Ai Speaker" />
+    <item drawable="xiaomi_youpin" name="Xiaomi Youpin" />
+    <item drawable="xiaoniu_diandong" name="Xiaoniu Diandong" />
+    <item drawable="xiaorichang" name="Xiaorichang" />
+    <item drawable="xiaoxiang_supermarket" name="Xiaoxiang Supermarket" />
+    <item drawable="xiaoxing_bookkeeping" name="Xiaoxing Bookkeeping" />
+    <item drawable="xiaoyuan_circle" name="Xiaoyuan Circle" />
+    <item drawable="xiaoyuzhou" name="Xiaoyuzhou" />
+    <item drawable="ximalayafm" name="Ximalayafm" />
+    <item drawable="xing__bu__gu__di" name="Xing Bu Gu Di" />
+    <item drawable="xing__ye__yin__hang" name="Xing Ye Yin Hang" />
+    <item drawable="xinghai_helper" name="Xinghai Helper" />
+    <item drawable="xinghuo_iconpack" name="Xinghuo Iconpack" />
+    <item drawable="xingtu" name="Xingtu" />
+    <item drawable="xinhua_news" name="Xinhua News" />
+    <item drawable="xinyue_vip" name="Xinyue Vip" />
+    <item drawable="xixili_iconpack" name="Xixili Iconpack" />
+    <item drawable="xmhealth" name="Xmhealth" />
+    <item drawable="xposed" name="Xposed Installer" />
+    <item drawable="xuebao_clean" name="Xuebao Clean" />
+    <item drawable="xueqiu" name="Xueqiu" />
+    <item drawable="xuexi_cn" name="Xuexi Cn" />
+    <item drawable="xun__fei__you__sheng" name="Xun Fei You Sheng" />
+    <item drawable="xunfei_input" name="Xunfei Input" />
+    <item drawable="xunji_fitness" name="Xunji" />
+    <item drawable="xunlei" name="Xunlei" />
+    <item drawable="xyst" name="Xyst" />
+    <item drawable="yaki_writing_pack" name="Yaki Writing Pack" />
+    <item drawable="yandex_browser_beta" name="Yandex Browser Beta" />
+    <item drawable="yandex_disk" name="Yandex.Disk" />
+    <item drawable="yang__guang__hui__sheng__huo" name="Yang Guang Hui Sheng Huo" />
+    <item drawable="yangjibao" name="Yangjibao" />
+    <item drawable="yangshipin" name="Yangshipin" />
+    <item drawable="yanxuan" name="Yanxuan" />
+    <item drawable="yefeng_iconpack" name="Yefeng Iconpack" />
+    <item drawable="ygmh" name="Ygmh" />
+    <item drawable="yi__feng__gong__ju__xiang" name="Yi Feng Gong Ju Xiang" />
+    <item drawable="yicai_news" name="Yicai" />
+    <item drawable="yidianzixun" name="Yidianzixun" />
+    <item drawable="yige_app" name="Yige App" />
+    <item drawable="yimu_bill" name="Yimu Bill" />
+    <item drawable="ying__xiong__lian__meng__shou__you" name="Ying Xiong Lian Meng Shou You" />
+    <item drawable="yingyongbao" name="Yingyongbao" />
+    <item drawable="yishangwang" name="Yishangwang" />
+    <item drawable="yiyunsou" name="Yiyunsou" />
+    <item drawable="yizhifu" name="Yizhifu" />
+    <item drawable="ykjl" name="ZaZaRemote" />
+    <item drawable="you__dao__yun__bi__ji" name="You Dao Yun Bi Ji" />
+    <item drawable="you__xi__zhong__xin" name="You Xi Zhong Xin" />
+    <item drawable="youdao_dict" name="Youdao Dict" />
+    <item drawable="youdao_net_note" name="Youdao Net Note" />
+    <item drawable="youku" name="Youku" />
+    <item drawable="your_phone_companion" name="Link to Windows" />
+    <item drawable="youtube" name="YouTube" />
+    <item drawable="youtube_morphe" name="YouTube Morphe" />
+    <item drawable="youtube_music" name="YouTube Music" />
+    <item drawable="youtube_revanced" name="YouTube ReVanced" />
+    <item drawable="yuanlv_circle" name="Yuanlv Circle" />
+    <item drawable="yuanmeng_zhixing" name="Yuanmeng Zhixing" />
+    <item drawable="yuanshen" name="Yuanshen" />
+    <item drawable="yuehong_root" name="Yuehong Root" />
+    <item drawable="yuepanel" name="YuePanel" />
+    <item drawable="yujian_browser_intl" name="Yujian Browser Intl" />
+    <item drawable="yun__zhi__jia" name="Yun Zhi Jia" />
+    <item drawable="yunduo_nighttools" name="Yunduo Nighttools" />
+    <item drawable="yunxiang_guangyuan" name="Yunxiang Guangyuan" />
+    <item drawable="yunyang_module" name="Yunyang" />
+    <item drawable="yys" name="Yys" />
+    <item drawable="yysls" name="Yysls" />
+    <item drawable="zaker" name="Zaker" />
+    <item drawable="zarchiver" name="ZArchiver" />
+    <item drawable="zarchiver_pro" name="ZArchiver Pro" />
+    <item drawable="zedge" name="Zedge" />
+    <item drawable="zenge" name="Zenge" />
+    <item drawable="zenly" name="Zenly" />
+    <item drawable="zero_vpn" name="Zero VPN" />
+    <item drawable="zhang__shang__chu__xing" name="Zhang Shang Chu Xing" />
+    <item drawable="zheliban" name="Zheliban" />
+    <item drawable="zhen__xin__wen" name="Zhen Xin Wen" />
+    <item drawable="zhezhengding" name="Zhezhengding" />
+    <item drawable="zhi__xing__huo__che__piao" name="Zhi Xing Huo Che Piao" />
+    <item drawable="zhibo8" name="Zhibo8" />
+    <item drawable="zhibogou" name="Zhibogou" />
+    <item drawable="zhihu" name="Zhihu" />
+    <item drawable="zhihu_daily" name="Zhihu Daily" />
+    <item drawable="zhilianzhaoping" name="Zhilianzhaoping" />
+    <item drawable="zhipu_qingyan" name="Zhipu Qingyan" />
+    <item drawable="zhixia_iconpack" name="Zhixia Iconpack" />
+    <item drawable="zhiyin_box" name="Zhiyin Box" />
+    <item drawable="zhongan_insurance" name="ZhongAn Insurance" />
+    <item drawable="zhuanzhuan" name="Zhuanzhuan" />
+    <item drawable="zhuishu" name="Zhuishu" />
+    <item drawable="zhuishudashen" name="Zhuishudashen" />
+    <item drawable="ziyuanmao" name="Ziyuanmao" />
+    <item drawable="zonghengxiaoshuo" name="Zonghengxiaoshuo" />
+    <item drawable="zte_smarthome" name="ZTE Smart Home" />
+    <item drawable="zuiyou" name="Zuiyou" />
+    <item drawable="zygisk_detach" name="Zygisk Detach" />
+    <item drawable="zzw" name="Zzw" />
+    <item drawable="zzz_nap" name="Zzz Nap" />
 </appnames>

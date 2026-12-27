@@ -2,7 +2,7 @@
 
 [![](https://img.shields.io/badge/download-coolapk-brightgreen.svg)](https://www.coolapk.com/apk/com.oblatum.iconpack)
 ![](https://img.shields.io/github/license/Oblatum/Oblatum_IconPack.svg)
-![](https://img.shields.io/badge/api-16+-green.svg)
+![](https://img.shields.io/badge/api-24+-green.svg)
 ![](https://img.shields.io/badge/release-2.6.0-green.svg)
 ![](https://img.shields.io/badge/icons-1082-orange.svg)
 [![Donate](https://img.shields.io/badge/donate-Alipay|WeChat|TenPay-blue.svg)](http://pay.hotapp.cn/25674636)
@@ -23,6 +23,14 @@ MIUI主题授权：@麻豆时光
 ![1263097055@qq.com](https://img.shields.io/badge/Mail-PzHown-green.svg?longCache=true&style=social)
 ![n872485238@gmail.com](https://img.shields.io/badge/Mail-直男不懂哲学-green.svg?longCache=true&style=social)
 
+
+## 图标维护
+
+[脚本使用指南](utils/README.md) 介绍了批量导入图标、补全应用名称、同步资源和构建发布的执行顺序，以及各脚本会覆盖的文件和平台限制。
+
+在 **图标 → 系统图标** 中按系统整套切换。每个文件夹最多预览 9 个原图标。[系统图标说明](docs/icon-styles.md) 包含匹配范围、真机验证和使用糯米纸版 Blueprint 2.6.0 构建单个 APK 的方法。
+
+首页、系统图标入口和选择页在糯米纸应用层使用 Miuix。[界面与上游同步说明](docs/miuix.md) 列出了与 Blueprint 的接入点、依赖版本和同步后的检查步骤。
 
 ## LICENSE
 <a rel="license" href="http://creativecommons.org/licenses/by/4.0/"><img alt="知识共享许可协议" style="border-width:0" src="https://i.creativecommons.org/l/by/4.0/88x31.png" /></a><br />本作品主体采用<a rel="license" href="http://creativecommons.org/licenses/by/4.0/">知识共享署名 4.0 国际许可协议</a>进行许可。

@@ -1,0 +1,6 @@
+<full-backup-content>
+    <!-- Package sessions, local privacy consent, and per-install changelog state are device-specific. -->
+    <exclude domain="sharedpref" path="icon_install.xml" />
+    <exclude domain="sharedpref" path="privacy.xml" />
+    <exclude domain="sharedpref" path="oblatum_changelog_state.xml" />
+</full-backup-content>

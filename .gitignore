@@ -17,6 +17,8 @@
 *.pydevproject
 .metadata
 .gradle
+.kotlin
+__pycache__/
 bin/
 *.tmp
 *.bak
@@ -84,7 +86,7 @@ proguard/
 .idea/libraries
 #gradle.properties
 *.iml
-=======
+.serena/
 .DS_Store
 /captures
 /projectFilesBackup

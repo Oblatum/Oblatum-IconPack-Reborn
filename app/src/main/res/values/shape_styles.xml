@@ -26,9 +26,9 @@
         <item name="cornerSize">@dimen/cards_corner_size</item>
     </style>
 
-    <style name="ShapeAppearance.Blueprint.IconsPreview" parent="ShapeAppearance.Frames.MediumComponent">
+    <style name="ShapeAppearance.Blueprint.IconsPreview" parent="ShapeAppearance.Frames.LargeComponent">
         <item name="cornerFamily">rounded</item>
-        <item name="cornerSize">0dp</item>
+        <item name="cornerSize">24dp</item>
     </style>
 
 </resources>

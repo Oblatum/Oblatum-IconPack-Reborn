@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.preference.PreferenceScreen xmlns:android="http://schemas.android.com/apk/res/android"
+    android:key="prefs">
+    <androidx.preference.PreferenceCategory android:key="interface_prefs" android:title="@string/interface_title">
+        <androidx.preference.Preference android:key="app_language" android:title="@string/app_language" />
+        <androidx.preference.Preference android:key="app_theme" android:summary="@string/follow_system_theme" android:title="@string/app_theme" />
+        <androidx.preference.Preference android:key="app_style"
+            android:persistent="false"
+            android:summary="@string/app_style_summary_oblatum" android:title="@string/app_style_title" />
+        <androidx.preference.Preference android:key="preview_wallpaper"
+            android:persistent="false"
+            android:title="@string/preview_wallpaper_title" />
+        <androidx.preference.SwitchPreferenceCompat android:key="use_amoled"
+            android:summary="@string/use_amoled_theme_summary" android:title="@string/use_amoled_theme" />
+        <androidx.preference.SwitchPreferenceCompat android:key="use_material_you" android:title="Material You" />
+        <androidx.preference.SwitchPreferenceCompat android:key="colored_navigation_bar" android:title="@string/colored_navigation_bar" />
+        <androidx.preference.SwitchPreferenceCompat android:key="interface_animations"
+            android:summary="@string/interface_animations_summary" android:title="@string/interface_animations" />
+    </androidx.preference.PreferenceCategory>
+    <androidx.preference.PreferenceCategory android:key="data_prefs" android:title="@string/data_and_storage">
+        <androidx.preference.SwitchPreferenceCompat android:key="full_res_previews" android:summary="@string/display_full_res_previews_summary" android:title="@string/display_full_res_previews" />
+        <androidx.preference.SwitchPreferenceCompat android:key="download_on_wifi_only" android:summary="@string/download_on_wifi_only_summary" android:title="@string/download_on_wifi_only" />
+        <androidx.preference.SwitchPreferenceCompat android:key="crop_pictures" android:summary="@string/crop_pictures_summary" android:title="@string/crop_pictures" />
+        <androidx.preference.Preference android:key="download_location" android:title="@string/download_location" />
+        <androidx.preference.Preference android:key="clear_data_cache" android:summary="@string/clear_data_cache_summary" android:title="@string/clear_data_cache" />
+    </androidx.preference.PreferenceCategory>
+    <androidx.preference.PreferenceCategory android:key="notifications_prefs" android:title="@string/notifications">
+        <androidx.preference.SwitchPreferenceCompat android:key="notifications" android:title="@string/enable_notifications" />
+    </androidx.preference.PreferenceCategory>
+    <androidx.preference.PreferenceCategory android:key="legal" android:title="@string/legal">
+        <androidx.preference.Preference android:key="privacy" android:persistent="true" android:title="@string/privacy_policy" />
+        <androidx.preference.Preference android:key="terms" android:persistent="true" android:title="@string/terms_conditions" />
+    </androidx.preference.PreferenceCategory>
+    <androidx.preference.PreferenceCategory android:key="oblatum_legal" android:title="@string/legal">
+        <androidx.preference.Preference android:key="privacy_local" android:persistent="false" android:title="@string/privacy_policy" />
+        <androidx.preference.Preference android:key="icp_filing" android:persistent="false" android:title="@string/oblatum_icp_title" android:summary="@string/oblatum_icp_number" />
+    </androidx.preference.PreferenceCategory>
+    <androidx.preference.PreferenceCategory android:key="versions" android:title="@string/versions">
+        <androidx.preference.Preference android:key="app_version" android:persistent="true" />
+        <androidx.preference.Preference android:key="dashboard_version" android:persistent="true" />
+    </androidx.preference.PreferenceCategory>
+</androidx.preference.PreferenceScreen>

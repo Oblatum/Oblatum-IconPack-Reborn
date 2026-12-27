@@ -33,6 +33,32 @@
         <item name="customFontNormal">@font/manrope_normal_fam</item>
     </style>
 
+    <!-- HyperOS appearance overlay. Day/night values resolve via values/ and values-night/. -->
+    <style name="MyApp.Default.HyperOs" parent="MyApp.Default">
+        <item name="colorPrimary">@color/hyperos_background</item>
+        <item name="colorPrimaryDark">@color/hyperos_background</item>
+        <item name="colorPrimaryVariant">@color/hyperos_background</item>
+        <item name="colorSecondary">@color/hyperos_accent</item>
+        <item name="colorAccent">@color/hyperos_accent</item>
+        <item name="colorOnSecondary">#FFFFFF</item>
+        <item name="colorSurface">@color/hyperos_surface</item>
+        <item name="android:windowBackground">@color/hyperos_background</item>
+        <item name="bottomNavigationStyle">@style/MyApp.BottomNavigationView.HyperOs</item>
+    </style>
+
+    <!-- Oblatum Modern Paper UI appearance overlay. -->
+    <style name="MyApp.Default.OblatumPaper" parent="MyApp.Default">
+        <item name="colorPrimary">@color/oblatum_paper_background</item>
+        <item name="colorPrimaryDark">@color/oblatum_paper_background</item>
+        <item name="colorPrimaryVariant">@color/oblatum_paper_background</item>
+        <item name="colorSecondary">@color/oblatum_paper_accent</item>
+        <item name="colorAccent">@color/oblatum_paper_accent</item>
+        <item name="colorOnSecondary">#FFFFFF</item>
+        <item name="colorSurface">@color/oblatum_paper_surface</item>
+        <item name="android:windowBackground">@color/oblatum_paper_background</item>
+        <item name="bottomNavigationStyle">@style/MyApp.BottomNavigationView.HyperOs</item>
+    </style>
+
     <!-- Don't change the parent style -->
     <style name="MyApp.BottomNavigationView" parent="Widget.Blueprint.BottomNavigationView">
         <!--
@@ -45,6 +71,12 @@
             Learn more: https://developer.android.com/reference/com/google/android/material/bottomnavigation/LabelVisibilityMode
         -->
         <item name="labelVisibilityMode">labeled</item>
+        <item name="elevation">0dp</item>
+    </style>
+
+    <style name="MyApp.BottomNavigationView.HyperOs" parent="MyApp.BottomNavigationView">
+        <item name="elevation">0dp</item>
+        <item name="itemActiveIndicatorStyle">@null</item>
     </style>
 
 </resources>

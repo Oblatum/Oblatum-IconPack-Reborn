@@ -20,7 +20,7 @@
         True, means yes.
         False, means no.
     -->
-    <bool name="show_menu_in_home_page">false</bool>
+    <bool name="show_menu_in_home_page">true</bool>
 
     <!--
         Do you want the quick apply button to show its text?
@@ -36,46 +36,9 @@
     -->
     <string name="quick_apply_custom_text"></string>
 
-    <!-- These arrays are for the list of apps or links in main section. -->
-    <string-array name="home_list_titles">
-        <item>官网</item>
-        <item>隐私政策</item>
-        <item>问题反馈</item>
-        <!-- <item>上酷安评论</item> -->
-        <item>糯米纸PY小店</item>
-        <item>加入QQ群</item>
-        <item>备案号</item>
-        <item>App Tracker</item>
-    </string-array>
-    <string-array name="home_list_descriptions">
-        <item>oblatum.art</item>
-        <item>》》》》</item>
-        <item>使用时遇到问题？来这里问</item>
-        <!-- <item>参加讨论上酷安话题#Oblatum图标#</item> -->
-        <item>全新糯米纸PY小店现已上架</item>
-        <item>欢迎加入Oblatum图标应援团</item>
-        <item>蜀ICP备2024061249号-2A</item>
-        <item>帮助我们丰富应用数据库</item>
-    </string-array>
-    <string-array name="home_list_icons">
-        <item>oblatum_lgbtqiaplus</item>
-        <item>cliff</item>
-        <item>message_1</item>
-        <!-- <item>coolapk</item> -->
-        <item>alipay_alt2</item>
-        <item>qq_sp</item>
-        <item>adguard</item>
-        <item>app_tracker</item>
-    </string-array>
-    <string-array name="home_list_links">
-        <item>https://oblatum.art</item>
-        <item>https://docs.qq.com/doc/DRGJnU293ZG9KVWhn</item>
-        <item>https://txc.qq.com/products/133538</item>
-        <!-- <item>https://www.coolapk.com/t/Oblatum%E5%9B%BE%E6%A0%87?type=0</item> -->
-        <item>https://qr.alipay.com/00c06445cgqhoqhbs8joc0b</item>
-<!--        <item>https://img.vim-cn.com/10/9d20ea07cc8dbb98dfd98a3f4cfa3862e0cde1.png</item>-->
-        <item>https://qm.qq.com/q/hEzYZz86wU</item>
-        <item>https://oblatum.art/</item>
-        <item>https://github.com/Oblatum/App-Tracker-for-Icon-Pack-Client-Side-Android-Version/releases</item>
-    </string-array>
+    <!-- External links now live in About, Request, and Settings instead of crowding Home. -->
+    <string-array name="home_list_titles" />
+    <string-array name="home_list_descriptions" />
+    <string-array name="home_list_icons" />
+    <string-array name="home_list_links" />
 </resources>

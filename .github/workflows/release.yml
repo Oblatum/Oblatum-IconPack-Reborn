@@ -2,74 +2,88 @@ name: Release
 
 on:
   push:
-    branches:
-      - "*"
-    tags:
-      - "v*.*"
+    branches: ["*"]
+    tags: ["v*.*"]
   workflow_dispatch:
+
+permissions:
+  contents: read
 
 jobs:
   assemble:
-    name: Generate Signed APK
+    name: Generate signed APK
     runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: code
+    env:
+      RELEASE_BUILD: ${{ startsWith(github.ref, 'refs/tags/v') || github.ref == format('refs/heads/{0}', github.event.repository.default_branch) }}
     steps:
-      - uses: actions/checkout@v3
-
-      - name: Set up JDK 17
-        uses: actions/setup-java@v3
+      - uses: actions/checkout@v4
         with:
-          distribution: zulu
+          path: code
+          persist-credentials: false
+
+      - uses: actions/checkout@v4
+        with:
+          repository: Oblatum/Blueprint
+          ref: ${{ vars.OBLATUM_BLUEPRINT_REF || '717e579b9650635fdf43934d08ae6a7277090f7f' }}
+          path: Blueprint
+          persist-credentials: false
+
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
           java-version: 17
           cache: gradle
 
-      - name: Delete some caches
-        run: rm -f ~/.gradle/caches/modules-2/modules-2.lock; rm -fr ~/.gradle/caches/*/plugin-resolution/
+      - name: Prepare Android SDK
+        run: sdkmanager 'platforms;android-37.0' 'platforms;android-37.2' 'build-tools;37.0.0'
 
-      - name: Cache Gradle
-        uses: actions/cache@v3
-        with:
-          path: |
-            ~/.android/build-cache
-            ~/.m2
-            ~/.gradle
-            ~/.gradle/caches
-            ~/.gradle/wrapper
-          key: ${{ runner.os }}-gradle-${{ hashFiles('gradle/wrapper/gradle-wrapper.properties') }}
-          restore-keys: |
-            ${{ runner.os }}-gradle-
+      - name: Assemble branch preview
+        if: env.RELEASE_BUILD != 'true'
+        run: ./gradlew -PoblatumPreview=true :app:assembleRelease
 
-      - name: Change wrapper permissions
-        run: chmod +x ./gradlew
-
-      - name: Inject secrets
-        run: |
-          chmod +x ./scripts/inject-secrets.sh
-          ./scripts/inject-secrets.sh
+      - name: Inject tracker settings
+        if: env.RELEASE_BUILD == 'true'
+        run: bash scripts/inject-secrets.sh
         env:
           APPTRACKER_ACCESS_KEY: ${{ secrets.APPTRACKER_ACCESS_KEY }}
           APPTRACKER_BASE_URL: ${{ vars.APPTRACKER_BASE_URL }}
 
-      - name: Assemble
-        run: ./gradlew clean assemble --full-stacktrace
-
-      - uses: r0adkll/sign-android-release@v1
-        name: Signing
-        id: sign_app
-        with:
-          releaseDirectory: app/build/outputs/apk/release
-          signingKeyBase64: ${{ secrets.KEYSTORE }}
-          alias: ${{ secrets.SIGNING_KEY_ALIAS }}
-          keyStorePassword: ${{ secrets.SIGNING_STORE_PASSWORD }}
-          keyPassword: ${{ secrets.SIGNING_KEY_PASSWORD }}
+      - name: Sign resource splits and base APK together
+        if: env.RELEASE_BUILD == 'true'
         env:
-          BUILD_TOOLS_VERSION: "34.0.0"
+          KEYSTORE_BASE64: ${{ secrets.KEYSTORE }}
+          SIGNING_KEY_ALIAS: ${{ secrets.SIGNING_KEY_ALIAS }}
+          SIGNING_STORE_PASSWORD: ${{ secrets.SIGNING_STORE_PASSWORD }}
+          SIGNING_KEY_PASSWORD: ${{ secrets.SIGNING_KEY_PASSWORD }}
+        run: |
+          export OBLATUM_KEYSTORE="$(mktemp "$RUNNER_TEMP/oblatum.XXXXXXXX")"
+          trap 'rm -f "$OBLATUM_KEYSTORE"' EXIT
+          printf '%s' "$KEYSTORE_BASE64" | base64 --decode > "$OBLATUM_KEYSTORE"
+          unset KEYSTORE_BASE64
+          ./gradlew --no-daemon :app:assembleRelease
+
+      - name: Verify all embedded APKs before upload
+        run: python3 scripts/icon_variants.py verify --tools "$ANDROID_HOME/build-tools/37.0.0" app/build/outputs/apk/release/*.apk
 
       - uses: actions/upload-artifact@v4
         with:
           name: Signed APK
-          path: ${{steps.sign_app.outputs.signedReleaseFile}}
+          path: code/app/build/outputs/apk/release/*.apk
+          if-no-files-found: error
 
-      - uses: softprops/action-gh-release@v1
-        if: startsWith(github.ref, 'refs/tags/')
+  publish:
+    if: startsWith(github.ref, 'refs/tags/v')
+    needs: assemble
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/download-artifact@v4
         with:
-          files: ${{steps.sign_app.outputs.signedReleaseFile}}
+          name: Signed APK
+      - uses: softprops/action-gh-release@v2
+        with:
+          files: "*.apk"

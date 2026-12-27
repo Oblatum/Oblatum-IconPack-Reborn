@@ -1,7 +1,7 @@
 import re
 import os
 
-drawable_path = os.path.join(os.getcwd(), os.path.dirname('app/src/main/assets/'), 'drawable.xml')
+drawable_path = os.path.join(os.getcwd(), 'app/src/main/res/xml/drawable.xml')
 iconpack_path = os.path.join(os.getcwd(), os.path.dirname('app/src/main/res/values/'), 'icon_pack.xml')
 
 if not os.path.exists(drawable_path):

@@ -213,13 +213,19 @@ def query_apptracker_name(*args, **kwargs):  # pragma: no cover
 	raise RuntimeError("query_apptracker_name 已弃用，请使用 query_apptracker_app + pick_localized_name")
 
 
-def build_drawable_to_package(pairs: Iterable[Tuple[str, str]]) -> Dict[str, str]:
-	"""为每个 drawable 选择一个 package（同 drawable 多条时取第一条）。"""
-	result: Dict[str, str] = {}
+def build_drawable_to_packages(pairs: Iterable[Tuple[str, str]]) -> Dict[str, List[str]]:
+	"""为每个 drawable 收集去重后的候选 package 列表（保持 appfilter 出现顺序）。"""
+	result: Dict[str, List[str]] = {}
 	for package_name, drawable in pairs:
-		if drawable not in result:
-			result[drawable] = package_name
+		lst = result.setdefault(drawable, [])
+		if package_name not in lst:
+			lst.append(package_name)
 	return result
+
+
+def build_drawable_to_package(pairs: Iterable[Tuple[str, str]]) -> Dict[str, str]:
+	"""兼容旧调用：为每个 drawable 选择首个 package。"""
+	return {d: pkgs[0] for d, pkgs in build_drawable_to_packages(pairs).items() if pkgs}
 
 
 _CHINESE_CHAR_RE = re.compile(r"[\u4e00-\u9fff]")
@@ -346,12 +352,12 @@ def main(argv: Optional[List[str]] = None) -> int:
 	appname_zh_rcn_text = appname_zh_rcn_path.read_text(encoding="utf-8")
 
 	pairs = parse_appfilter_items(appfilter_text)
-	drawable_to_package = build_drawable_to_package(pairs)
+	drawable_to_packages = build_drawable_to_packages(pairs)
 	existing_en = parse_existing_appname(appname_en_text)
 	existing_zh = parse_existing_appname(appname_zh_text)
 	existing_zh_rcn = parse_existing_appname(appname_zh_rcn_text)
 
-	total_drawables = len(drawable_to_package)
+	total_drawables = len(drawable_to_packages)
 	print(f"appfilter drawable 总数：{total_drawables}")
 	print(f"appname 已有映射数：en {len(existing_en)} / zh {len(existing_zh)} / zh-rCN {len(existing_zh_rcn)}")
 	if args.insecure:
@@ -378,7 +384,7 @@ def main(argv: Optional[List[str]] = None) -> int:
 	processed = 0
 	interrupted = False
 	try:
-		for drawable, package_name in drawable_to_package.items():
+		for drawable, candidate_packages in drawable_to_packages.items():
 			# 仅当三份文件都已有该 drawable，才跳过；否则补齐缺失的语言版本
 			if not args.update and (drawable in existing_en and drawable in existing_zh and drawable in existing_zh_rcn):
 				continue
@@ -388,42 +394,66 @@ def main(argv: Optional[List[str]] = None) -> int:
 
 			processed += 1
 
-			if package_name not in package_cache:
-				try:
-					package_cache[package_name] = query_apptracker_app(
-						package_name,
-						api_template=args.api_template,
-						verify_ssl=not args.insecure,
-						timeout_s=args.timeout,
-						encode_regex=not args.no_regex_encode,
-					)
-				except ApiSslError as e:
-					print("err: HTTPS 证书校验失败，无法访问 API。")
-					print(f"detail: {e}")
-					print("解决方案：")
-					print("  1) 先安装 requests 试试（可避免部分 urllib/证书问题）")
-					print("  2) 或在确认网络环境安全的前提下使用 --insecure")
-					return 3
-				except ApiNotFoundError as e:
-					print("err: API 返回 404 Not Found（接口路径可能已变更/不可用）。")
-					print(f"detail: {e}")
-					print("解决方案：")
-					print("  1) 用 --api-template 指向新的接口地址")
-					print("  2) 或确认域名/路径是否可访问")
-					return 4
-				except Exception as e:
-					print(f"warn: API 查询失败 {package_name}: {e}")
-					package_cache[package_name] = None
+			# 遍历该 drawable 下的候选包名（最多尝试前 3 个），直到拿到有效名称
+			zh_name: Optional[str] = None
+			en_name: Optional[str] = None
+			any_hit = False
+			for package_name in candidate_packages[:3]:
+				if package_name not in package_cache:
+					try:
+						package_cache[package_name] = query_apptracker_app(
+							package_name,
+							api_template=args.api_template,
+							verify_ssl=not args.insecure,
+							timeout_s=args.timeout,
+							encode_regex=not args.no_regex_encode,
+						)
+					except ApiSslError as e:
+						print("err: HTTPS 证书校验失败，无法访问 API。")
+						print(f"detail: {e}")
+						print("解决方案：")
+						print("  1) 先安装 requests 试试（可避免部分 urllib/证书问题）")
+						print("  2) 或在确认网络环境安全的前提下使用 --insecure")
+						return 3
+					except ApiNotFoundError as e:
+						print("err: API 返回 404 Not Found（接口路径可能已变更/不可用）。")
+						print(f"detail: {e}")
+						print("解决方案：")
+						print("  1) 用 --api-template 指向新的接口地址")
+						print("  2) 或确认域名/路径是否可访问")
+						return 4
+					except Exception as e:
+						print(f"warn: API 查询失败 {package_name}: {e}")
+						package_cache[package_name] = None
 
-			app = package_cache[package_name]
-			if not app:
+				app = package_cache[package_name]
+				if not app:
+					continue
+				any_hit = True
+				if not zh_name:
+					cand_zh = pick_localized_name(app, ("zh-CN", "zh-rCN", "zh-Hans-CN", "zh-Hans", "zh"))
+					if not cand_zh:
+						dn = str(app.get("defaultName") or "").strip()
+						if dn and _contains_chinese(dn):
+							cand_zh = dn
+					if cand_zh:
+						zh_name = cand_zh
+				if not en_name:
+					cand_en = pick_localized_name(app, ("en-US", "en"))
+					if cand_en and _contains_chinese(cand_en):
+						skipped_en += 1
+						cand_en = None
+					if cand_en:
+						en_name = cand_en
+				if zh_name and en_name:
+					break
+
+			if not any_hit:
 				miss_en += 1
 				miss_zh += 1
 				miss_zh_rcn += 1
 				continue
 
-			# zh / zh-rCN：按你的规则优先级：zh-CN > zh-rCN > zh-Hans-CN
-			zh_name = pick_localized_name(app, ("zh-CN", "zh-rCN", "zh-Hans-CN"))
 			if zh_name:
 				if drawable in merged_zh:
 					if args.update and merged_zh[drawable] != zh_name:
@@ -435,7 +465,7 @@ def main(argv: Optional[List[str]] = None) -> int:
 			else:
 				miss_zh += 1
 
-			zh_rcn_name = pick_localized_name(app, ("zh-CN", "zh-rCN", "zh-Hans-CN"))
+			zh_rcn_name = zh_name
 			if zh_rcn_name:
 				if drawable in merged_zh_rcn:
 					if args.update and merged_zh_rcn[drawable] != zh_rcn_name:
@@ -446,14 +476,6 @@ def main(argv: Optional[List[str]] = None) -> int:
 					added_zh_rcn += 1
 			else:
 				miss_zh_rcn += 1
-
-			# en：只使用 en-US；若 en-US 含中文则整条跳过；禁止 fallback defaultName
-			en_name = pick_localized_name(app, ("en-US",))
-			force_skip_en = False
-			if en_name and _contains_chinese(en_name):
-				skipped_en += 1
-				force_skip_en = True
-				en_name = None
 
 			if en_name:
 				if drawable in merged_en:

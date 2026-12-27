@@ -38,6 +38,17 @@
     <color name="darkThemeSnackbarTextColor">#de000000</color>
     <color name="darkThemeSnackbarButtonColor">#cc3266</color>
 
+    <!-- HyperOS Light Theme Colors -->
+    <color name="hyperos_background">#F7F7F7</color>
+    <color name="hyperos_surface">#FFFFFF</color>
+    <color name="hyperos_accent">#3482FF</color>
+    <color name="hyperos_container">#E5F0FF</color>
+
+    <!-- Oblatum Modern Paper UI Light Theme Colors (anchored to Oblatum icon #41C6F0) -->
+    <color name="oblatum_paper_background">#E5E8EE</color>
+    <color name="oblatum_paper_surface">#F6F6F4</color>
+    <color name="oblatum_paper_accent">#0A88B4</color>
+
     <!-- Amoled Theme Colors -->
     <color name="amoledThemePrimary">#000000</color>
     <color name="amoledThemePrimaryDark">#000000</color>

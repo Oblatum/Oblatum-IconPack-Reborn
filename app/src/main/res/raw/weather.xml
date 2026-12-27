@@ -22,8 +22,6 @@
         <drawable value="1018" res="ic_dynamic_weather_hurricane"/>
         <drawable value="1019" res="ic_dynamic_weather_sandstorm"/>
         <drawable value="9999" res="ic_dynamic_weather_unknown"/>
-    <item type="text" key="temp" alignX="left" alignY="center" offsetX="14dp" offsetY="10dp" textSize = "12dp" font="sans-serif" font_typeface="BOLD" color="white" shadowLayerX="1px" shadowLayerY="1px" shadowLayerRadius="1" shadowLayerColor="#F5F5F5" shadowLayerAlpha="0.059f"/>
     </item>
-
-
+    <item type="text" key="temp" alignX="left" alignY="center" offsetX="14dp" offsetY="10dp" textSize="12dp" font="sans-serif" font_typeface="BOLD" color="white" shadowLayerX="1px" shadowLayerY="1px" shadowLayerRadius="1" shadowLayerColor="#F5F5F5" shadowLayerAlpha="0.059f"/>
 </resources>
