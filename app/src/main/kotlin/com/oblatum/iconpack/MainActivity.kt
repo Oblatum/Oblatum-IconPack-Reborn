@@ -3,6 +3,7 @@ package com.oblatum.iconpack
 import android.app.WallpaperManager
 import android.content.Intent
 import android.content.SharedPreferences
+import android.content.res.Configuration
 import android.graphics.drawable.Drawable
 import android.os.Build
 import android.os.Bundle
@@ -44,7 +45,10 @@ import com.oblatum.iconpack.variants.IconStylesHeader
 import com.oblatum.iconpack.variants.IconUpdates
 import com.oblatum.iconpack.variants.InstalledIcons
 import dev.jahir.blueprint.R as BlueprintR
+import dev.jahir.blueprint.data.models.ChangelogContentBlock
+import dev.jahir.blueprint.data.models.ChangelogImageLoader
 import dev.jahir.blueprint.data.models.Launcher
+import dev.jahir.blueprint.data.models.loadChangelogReleases
 import dev.jahir.blueprint.data.requests.RequestState
 import dev.jahir.blueprint.data.requests.ShortcutScanSource
 import dev.jahir.blueprint.data.requests.ShortcutScanSummary
@@ -91,6 +95,13 @@ class MainActivity : BottomNavigationBlueprintActivity() {
     private var wallpaperColorsListener: Any? = null
     private var iconStylePrefsRegistered: Boolean = false
     private val mainHandler = Handler(Looper.getMainLooper())
+    private val autoShowChangelogRunnable = Runnable { showPendingAutoChangelog() }
+    private val decorPostChangelogRunnable = Runnable {
+        if (!pendingAutoShowChangelog || isFinishing || isDestroyed) return@Runnable
+        if (!lifecycle.currentState.isAtLeast(Lifecycle.State.RESUMED)) return@Runnable
+        mainHandler.removeCallbacks(autoShowChangelogRunnable)
+        mainHandler.postDelayed(autoShowChangelogRunnable, AUTO_SHOW_CHANGELOG_DELAY_MS)
+    }
 
     private val useHyperOsShell: Boolean
         get() = styleAtCreate.usesMiuixShell && pickerKey == 0
@@ -151,14 +162,13 @@ class MainActivity : BottomNavigationBlueprintActivity() {
         coloredNavAtCreate = preferences.shouldColorNavbar
         super.onCreate(savedInstanceState)
 
+        pendingAutoShowChangelog =
+            savedInstanceState?.getBoolean(KEY_PENDING_AUTO_CHANGELOG, false) == true
         if (useHyperOsShell) {
             val savedTabName = savedInstanceState?.getString(KEY_HYPEROS_TAB)
             val restoredTab = HyperOsTab.entries.firstOrNull { it.name == savedTabName } ?: HyperOsTab.HOME
             val restoredShowChangelog = savedInstanceState?.getBoolean(KEY_HYPEROS_SHOW_CHANGELOG, false) == true
             mountHyperOsShell(restoredTab, initialShowChangelog = restoredShowChangelog)
-        } else {
-            pendingAutoShowChangelog =
-                savedInstanceState?.getBoolean(KEY_PENDING_AUTO_CHANGELOG, false) == true
         }
         if (pickerKey == 0 && !iconStylePrefsRegistered) {
             IconUpdates.prefs(this).registerOnSharedPreferenceChangeListener(iconStylePrefsListener)
@@ -272,6 +282,8 @@ class MainActivity : BottomNavigationBlueprintActivity() {
                                 startActivity(Intent(this@MainActivity, OblatumSettingsActivity::class.java))
                             },
                             onOpenChangelog = {
+                                pendingAutoShowChangelog = false
+                                cancelScheduledAutoShowChangelog()
                                 updateShell { copy(showChangelog = true) }
                             },
                             onDismissChangelog = {
@@ -394,24 +406,75 @@ class MainActivity : BottomNavigationBlueprintActivity() {
     }
 
     private fun triggerAutoShowChangelog() {
-        if (useHyperOsShell) {
-            updateShell { copy(showChangelog = true) }
-        } else {
-            pendingAutoShowChangelog = true
-            window.decorView.post(::tryShowPendingBlueprintChangelog)
+        pendingAutoShowChangelog = true
+        prewarmChangelogImagesAsync()
+        schedulePendingAutoShowChangelog()
+    }
+
+    private fun prewarmChangelogImagesAsync() {
+        val appCtx = applicationContext
+        val isDark = (resources.configuration.uiMode and Configuration.UI_MODE_NIGHT_MASK) ==
+            Configuration.UI_MODE_NIGHT_YES
+        val maxWidthPx = resources.displayMetrics.widthPixels.coerceIn(720, 1440)
+        lifecycleScope.launch(Dispatchers.IO) {
+            val firstImages = runCatching {
+                appCtx.loadChangelogReleases(R.xml.changelog)
+                    .firstOrNull()
+                    ?.blocks
+                    ?.mapNotNull { (it as? ChangelogContentBlock.Illustration)?.image }
+                    ?.take(2)
+                    .orEmpty()
+            }.getOrDefault(emptyList())
+            firstImages.forEach { entry ->
+                runCatching {
+                    ChangelogImageLoader.loadBlocking(appCtx, entry, isDark, maxWidthPx)
+                }
+            }
         }
     }
 
-    private fun tryShowPendingBlueprintChangelog() {
-        if (useHyperOsShell || !pendingAutoShowChangelog) return
-        if (isFinishing || isDestroyed || supportFragmentManager.isStateSaved) return
+    private fun schedulePendingAutoShowChangelog() {
+        if (!pendingAutoShowChangelog || isFinishing || isDestroyed) return
+        cancelScheduledAutoShowChangelog()
+        // Wait until the first home frame is drawn, then pause briefly so the home screen
+        // settles calmly before the changelog sheet rises gently into view.
+        window.decorView.post(decorPostChangelogRunnable)
+    }
+
+    private fun cancelScheduledAutoShowChangelog() {
+        window?.decorView?.removeCallbacks(decorPostChangelogRunnable)
+        mainHandler.removeCallbacks(autoShowChangelogRunnable)
+    }
+
+    override fun showBlueprintChangelog() {
         pendingAutoShowChangelog = false
-        showBlueprintChangelog()
+        cancelScheduledAutoShowChangelog()
+        super.showBlueprintChangelog()
+    }
+
+    private fun showPendingAutoChangelog() {
+        if (!pendingAutoShowChangelog) return
+        if (isFinishing || isDestroyed || !lifecycle.currentState.isAtLeast(Lifecycle.State.RESUMED)) return
+        if (useHyperOsShell) {
+            pendingAutoShowChangelog = false
+            if (!shellState.showChangelog) {
+                updateShell { copy(showChangelog = true) }
+            }
+        } else {
+            if (supportFragmentManager.isStateSaved) return
+            pendingAutoShowChangelog = false
+            showBlueprintChangelog()
+        }
     }
 
     override fun onPostResume() {
         super.onPostResume()
-        tryShowPendingBlueprintChangelog()
+        schedulePendingAutoShowChangelog()
+    }
+
+    override fun onPause() {
+        cancelScheduledAutoShowChangelog()
+        super.onPause()
     }
 
     private fun isChangelogCurrentlyShowing(): Boolean =
@@ -750,11 +813,10 @@ class MainActivity : BottomNavigationBlueprintActivity() {
     }
 
     override fun onSaveInstanceState(outState: Bundle) {
+        outState.putBoolean(KEY_PENDING_AUTO_CHANGELOG, pendingAutoShowChangelog)
         if (useHyperOsShell) {
             outState.putString(KEY_HYPEROS_TAB, shellState.selectedTab.name)
             outState.putBoolean(KEY_HYPEROS_SHOW_CHANGELOG, shellState.showChangelog)
-        } else {
-            outState.putBoolean(KEY_PENDING_AUTO_CHANGELOG, pendingAutoShowChangelog)
         }
         super.onSaveInstanceState(outState)
     }
@@ -768,6 +830,7 @@ class MainActivity : BottomNavigationBlueprintActivity() {
     }
 
     override fun onDestroy() {
+        cancelScheduledAutoShowChangelog()
         unregisterWallpaperColorsListener()
         restorePromptDialog?.dismiss()
         restorePromptDialog = null
@@ -818,6 +881,7 @@ class MainActivity : BottomNavigationBlueprintActivity() {
         private const val KEY_HYPEROS_TAB = "hyperos_tab"
         private const val KEY_HYPEROS_SHOW_CHANGELOG = "hyperos_show_changelog"
         private const val KEY_PENDING_AUTO_CHANGELOG = "pending_auto_changelog"
+        private const val AUTO_SHOW_CHANGELOG_DELAY_MS = 1_100L
     }
 }
 

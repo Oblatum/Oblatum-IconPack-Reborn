@@ -187,6 +187,7 @@ internal fun MiuixMainShell(
             versions = changelogVersions,
             catalogByResId = catalogByResId,
             shapeIndex = state.iconShapeIndex,
+            animationsEnabled = state.animationsEnabled,
             onIconClick = { icon, cat ->
                 onDismissChangelog()
                 openIconPreview(icon, cat)

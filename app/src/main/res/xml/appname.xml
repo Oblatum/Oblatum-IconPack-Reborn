@@ -45,6 +45,7 @@
     <item drawable="alipay" name="Alipay" />
     <item drawable="aliyun" name="Aliyun" />
     <item drawable="aliyun_alink" name="Aliyun Alink" />
+    <item drawable="all_video_downloader" name="All Video Downloader" />
     <item drawable="allhistory" name="Allhistory" />
     <item drawable="aloha" name="Aloha" />
     <item drawable="alook" name="Alook" />
@@ -89,6 +90,7 @@
     <item drawable="astrobox" name="AstroBox" />
     <item drawable="asus_router" name="ASUS Router" />
     <item drawable="audiofx" name="AudioFX" />
+    <item drawable="aura_player" name="Aura Player" />
     <item drawable="aurora_store" name="Aurora Store" />
     <item drawable="authenticator" name="Authenticator" />
     <item drawable="autohome" name="Autohome" />
@@ -173,11 +175,13 @@
     <item drawable="business_calendar" name="Business Calendar" />
     <item drawable="butter_camera" name="Butter Camera" />
     <item drawable="buzhibu_felt" name="Buzhibu Felt" />
-    <item drawable="byd_dynasty" name="BYD" />
+    <item drawable="byd" name="BYD" />
+    <item drawable="byd_dynasty" name="BYD Dynasty" />
     <item drawable="byd_flashcharge" name="BYD Flash Charge" />
     <item drawable="byd_ocean" name="BYD Ocean" />
     <item drawable="byfen_gamebox" name="Byfen Gamebox" />
     <item drawable="c001apk" name="C001apk" />
+    <item drawable="c16_iconpack" name="C16 Icon Pack" />
     <item drawable="cainiao" name="Cainiao" />
     <item drawable="calculator" name="Calculator" />
     <item drawable="calendar_d31" name="Calendar Day 31" />
@@ -204,6 +208,7 @@
     <item drawable="changsha_metro" name="Changsha Metro" />
     <item drawable="changzhou_subway" name="Changzhou Subway" />
     <item drawable="chaoniyuan_iconpack" name="Chaoniyuan Iconpack" />
+    <item drawable="chaowujie_pack" name="Super Boundless" />
     <item drawable="chatbox" name="Chatbox" />
     <item drawable="chatgpt" name="ChatGPT" />
     <item drawable="cheapflights" name="Cheapflights" />
@@ -251,6 +256,7 @@
     <item drawable="cn_500px" name="Cn 500px" />
     <item drawable="cn_gov_tax" name="Cn Gov Tax" />
     <item drawable="cninfo_news" name="CNINFO" />
+    <item drawable="cod_mobile" name="Call of Duty: Mobile" />
     <item drawable="colmo_smarthome" name="COLMO" />
     <item drawable="coloralive" name="ColorAlive" />
     <item drawable="colorcapture" name="Colorcapture" />
@@ -264,6 +270,7 @@
     <item drawable="coremail_lunkr" name="Coremail Lunkr" />
     <item drawable="cortana" name="Cortana" />
     <item drawable="cos_icon_workshop" name="ColorOS Icon Workshop" />
+    <item drawable="cosmos_toolbox" name="Cosmos Toolbox" />
     <item drawable="coui_expressive" name="COE" />
     <item drawable="coui_plugin_tuner" name="COUI Plugin Tuner" />
     <item drawable="crystal_pebble" name="Crystal Pebble" />
@@ -291,6 +298,7 @@
     <item drawable="daxue_soutijiang" name="Daxue Soutijiang" />
     <item drawable="daydream" name="Daydream" />
     <item drawable="days_matter" name="Days Matter" />
+    <item drawable="dead_cells" name="Dead Cells" />
     <item drawable="dear_translate" name="Dear Translate" />
     <item drawable="deepseek" name="DeepSeek" />
     <item drawable="deli_qutietie" name="Deli Label" />
@@ -320,6 +328,7 @@
     <item drawable="dnf_zhushou" name="Dnf Zhushou" />
     <item drawable="dock_walls" name="Dock Walls" />
     <item drawable="dolphin" name="Dolphin" />
+    <item drawable="dongbao_ygzj" name="Dongbao Employee Home" />
     <item drawable="dongchedi" name="Dongchedi" />
     <item drawable="donghuabizhi" name="Donghuabizhi" />
     <item drawable="dongka_kongjian" name="Dongka Kongjian" />
@@ -355,6 +364,7 @@
     <item drawable="duoshan" name="Duoshan" />
     <item drawable="duxiaoman" name="Duxiaoman" />
     <item drawable="dxy" name="Dxy" />
+    <item drawable="dynamic_spot" name="dynamicSpot" />
     <item drawable="e_fuzhou" name="E Fuzhou" />
     <item drawable="ea_fc_mobile" name="EA SPORTS FC Mobile" />
     <item drawable="earth" name="Google Earth" />
@@ -390,6 +400,7 @@
     <item drawable="eswenjian" name="ES File Explorer" />
     <item drawable="etao" name="eTao" />
     <item drawable="ether_fi" name="Ether.fi" />
+    <item drawable="ets100_secondary" name="ETS 100 Secondary" />
     <item drawable="eudic_dictionary" name="Eudic Dictionary" />
     <item drawable="evernote" name="Evernote" />
     <item drawable="excel" name="Microsoft Excel" />
@@ -398,6 +409,7 @@
     <item drawable="f___droid" name="F-Droid" />
     <item drawable="f__droid" name="F-Droid" />
     <item drawable="facebook" name="Facebook" />
+    <item drawable="fachege_f1" name="Fachege" />
     <item drawable="fake_location" name="Fake Location" />
     <item drawable="faloo_bookreader" name="Faloo Bookreader" />
     <item drawable="famijia" name="Famijia" />
@@ -407,6 +419,7 @@
     <item drawable="fanqie_fm" name="Fanqie Fm" />
     <item drawable="fanqie_writer" name="Fanqie Writer" />
     <item drawable="fasthub" name="FastHub for GitHub" />
+    <item drawable="fasttap_adb" name="FastTap Auto Clicker" />
     <item drawable="faxianjc" name="Faxianjc" />
     <item drawable="fcmfix_coloros" name="FCMFix ColorOS" />
     <item drawable="feedly" name="Feedly" />
@@ -427,6 +440,7 @@
     <item drawable="firefox_focus" name="Firefox Focus" />
     <item drawable="fit" name="Google Fit" />
     <item drawable="fk_coloros" name="FKColorOS" />
+    <item drawable="flamingo_music" name="Flamingo Music" />
     <item drawable="flare_app" name="Flare" />
     <item drawable="flash_download" name="Flash Download" />
     <item drawable="flash_magnet" name="Flash Magnet" />
@@ -436,10 +450,17 @@
     <item drawable="fluent_icon_pack" name="Fluent Icon Pack" />
     <item drawable="fluffy_panda_pack" name="Fluffy Panda Pack" />
     <item drawable="fluid_n_g" name="Fluid Navigation Gestures" />
+    <item drawable="flyme_jihe" name="Flyme Geometry" />
+    <item drawable="flyme_qingying" name="Flyme Qingying" />
     <item drawable="flyme_temperedglass" name="Flyme Temperedglass" />
+    <item drawable="flyme_toolbox" name="Flyme Toolbox" />
     <item drawable="flyme_wujie" name="Flyme Wujie" />
+    <item drawable="folia_app" name="Folia" />
+    <item drawable="fomz" name="Fomz" />
     <item drawable="font_editor" name="Font Editor" />
+    <item drawable="fontweight_adjust" name="Font Weight Adjust" />
     <item drawable="fooview" name="fooView" />
+    <item drawable="forever_iconpack" name="Forever Icon Pack" />
     <item drawable="fotolut" name="FotoLUT" />
     <item drawable="fotor_jiying" name="Fotor Jiying" />
     <item drawable="foxit_pdf" name="Foxit Pdf" />
@@ -471,6 +492,7 @@
     <item drawable="github" name="GitHub" />
     <item drawable="gkd" name="GKD" />
     <item drawable="gkd_xap" name="GKD XAP" />
+    <item drawable="global_high_refresh" name="Global High Refresh Rate" />
     <item drawable="global_icon_pack" name="Global Icon Pack" />
     <item drawable="glossy_icon_project" name="Glossy Icon Project" />
     <item drawable="glow_hdr" name="Glow HDR" />
@@ -576,8 +598,10 @@
     <item drawable="hometint" name="HomeTint" />
     <item drawable="hong_iconpack" name="Hong Icon Pack" />
     <item drawable="hongguo_duanju" name="Hongguo Duanju" />
+    <item drawable="hongguo_manju" name="Hongguo Manju" />
     <item drawable="hongguo_res" name="Hongguo Res" />
     <item drawable="honkai_starrail" name="Honkai Starrail" />
+    <item drawable="honor_luminous" name="HONOR Luminous" />
     <item drawable="hook_model" name="AppEnv" />
     <item drawable="hookvip" name="HookVip" />
     <item drawable="hoyoget" name="HoYoGet" />
@@ -585,6 +609,7 @@
     <item drawable="hsbank" name="Hsbank" />
     <item drawable="hsbb" name="Hsbb" />
     <item drawable="hsrj" name="Hsrj" />
+    <item drawable="huafen_large_pack" name="Huafen Large" />
     <item drawable="huajin_securities" name="Huajin Securities" />
     <item drawable="huantai_toolbox" name="Huantai Toolbox" />
     <item drawable="huawei_hilink" name="Huawei Hilink" />
@@ -668,6 +693,7 @@
     <item drawable="jelly_pudding_pack" name="Jelly Pudding Pack" />
     <item drawable="jg12123" name="Jg12123" />
     <item drawable="ji__pin__fei__che__ji__jie" name="Ji Pin Fei Che Ji Jie" />
+    <item drawable="jiakao_122" name="Jiakao 122" />
     <item drawable="jiakao_baodian" name="Jiakao Baodian" />
     <item drawable="jian_zhushou" name="Jian Zhushou" />
     <item drawable="jianguo_iconpack" name="Jianguo Icon Pack" />
@@ -702,6 +728,7 @@
     <item drawable="kazumi" name="Kazumi" />
     <item drawable="keep" name="Keep notes" />
     <item drawable="keepass_2_android" name="Keepass2Android" />
+    <item drawable="keke_video" name="Keke Video" />
     <item drawable="kernel_adiutor" name="Kernel Adiutor" />
     <item drawable="kernelsu" name="KernelSU" />
     <item drawable="key_attestation" name="Key Attestation" />
@@ -732,6 +759,7 @@
     <item drawable="la_xinfang" name="La Xinfang" />
     <item drawable="laddervpn" name="LadderVPN" />
     <item drawable="lanbai_search" name="Lanbai Search" />
+    <item drawable="landrop" name="LANDrop" />
     <item drawable="lantern" name="Lantern" />
     <item drawable="lanyun_disk" name="LanYun" />
     <item drawable="lastpass" name="LastPass" />
@@ -758,10 +786,13 @@
     <item drawable="lingguang" name="Lingguang" />
     <item drawable="lingjing_theme" name="Lingjing" />
     <item drawable="linksys" name="Linksys" />
+    <item drawable="liquid_glass_pack" name="Liquid Glass Icon Pack" />
     <item drawable="liuguang_glass_anime" name="Liuguang Glass Anime" />
+    <item drawable="liuguang_glass_v2" name="Liuguang Glass" />
     <item drawable="liuguang_helper" name="Liuguang Helper" />
     <item drawable="live_cc" name="Live Cc" />
     <item drawable="lls" name="Lls" />
+    <item drawable="localsend" name="LocalSend" />
     <item drawable="lofter" name="LOFTER" />
     <item drawable="lol_friend" name="Riot Mobile" />
     <item drawable="lovebizhi" name="Lovebizhi" />
@@ -811,6 +842,7 @@
     <item drawable="meiyan_camera" name="BeautyCam" />
     <item drawable="meiying_flyme" name="Meiying Flyme" />
     <item drawable="meiyou" name="Meiyou" />
+    <item drawable="meizu_wujie_pack" name="Meizu Boundless" />
     <item drawable="memory_zone" name="Memory Zone" />
     <item drawable="message" name="Messages" />
     <item drawable="metro" name="Metro" />
@@ -839,6 +871,7 @@
     <item drawable="mingrifangzhou" name="Mingrifangzhou" />
     <item drawable="mini_metro" name="Mini Metro" />
     <item drawable="minimax_code" name="MiniMax Code" />
+    <item drawable="mino_4k" name="MINO 4K" />
     <item drawable="mint_bookkeeping" name="Mint Bookkeeping" />
     <item drawable="miru" name="Miru" />
     <item drawable="miui_auto_task" name="Xiaomi Automated Tasks" />
@@ -954,6 +987,7 @@
     <item drawable="netflix" name="Netflix" />
     <item drawable="nevo" name="Nevo" />
     <item drawable="newpipe" name="NewPipe" />
+    <item drawable="next_light_pack" name="NEXT Light Icon Pack" />
     <item drawable="next_player" name="Next Player" />
     <item drawable="nga" name="Nga" />
     <item drawable="nga_git" name="NGA Open Source" />
@@ -961,6 +995,7 @@
     <item drawable="niagram" name="Niagram X" />
     <item drawable="nian_cow_iconpack" name="Nian Icon Pack" />
     <item drawable="nice" name="nice" />
+    <item drawable="night_of_the_full_moon" name="Night of the Full Moon" />
     <item drawable="nike" name="Nike" />
     <item drawable="ninepatch_editor" name="Ninepatch Editor" />
     <item drawable="nintendo_switch_online" name="Nintendo Switch Online" />
@@ -1085,6 +1120,7 @@
     <item drawable="oppo_weather_alt" name="OPPO Weather Alt" />
     <item drawable="oppopods" name="OPPOPods" />
     <item drawable="originalwish_iconpack" name="OriginalWish Icon Pack" />
+    <item drawable="originos7_dark" name="OriginOS 7 Dark" />
     <item drawable="oringe_vr" name="Oringe Vr" />
     <item drawable="os_iconpack" name="Os Iconpack" />
     <item drawable="os_sliders" name="OS々" />
@@ -1125,6 +1161,7 @@
     <item drawable="piliplus" name="PiliPlus" />
     <item drawable="ping_vpn" name="Ping VPN" />
     <item drawable="pingan_carowner" name="Ping An Car Owner" />
+    <item drawable="pingchuan_beautify" name="Pingchuan Beautify" />
     <item drawable="pinterest" name="Pinterest" />
     <item drawable="pipixia" name="Pipixia" />
     <item drawable="pix_material_pack" name="Pix Material Icon Pack" />
@@ -1143,6 +1180,7 @@
     <item drawable="poe_ai" name="Poe" />
     <item drawable="poison_t_iconpack" name="Poison T Iconpack" />
     <item drawable="polarr" name="Polarr" />
+    <item drawable="pony_emulator" name="Pony Emulator" />
     <item drawable="poppin_iconpack" name="Poppin Icon Pack" />
     <item drawable="potato" name="Potato Chat" />
     <item drawable="power_clean" name="Power Clean" />
@@ -1159,6 +1197,7 @@
     <item drawable="pubgm" name="PUBG MOBILE" />
     <item drawable="pudding_ocr" name="Pudding Ocr" />
     <item drawable="pui_demo" name="PUI Demo" />
+    <item drawable="punishing_gray_raven" name="Punishing: Gray Raven" />
     <item drawable="pure_breeze_pack" name="Pure Breeze Pack" />
     <item drawable="pure_grid_iconpack" name="Pure Grid Iconpack" />
     <item drawable="pure_mosaic" name="Pure Mosaic" />
@@ -1169,6 +1208,7 @@
     <item drawable="pvz" name="Plants vs. Zombies" />
     <item drawable="pvz_2" name="Pvz 2" />
     <item drawable="pvz_3" name="Plants vs. Zombies 3" />
+    <item drawable="pvz_hybrid" name="Plants vs. Zombies Hybrid" />
     <item drawable="pydroid3" name="Pydroid 3" />
     <item drawable="qbittorrent_remote" name="qBittorrent Remote" />
     <item drawable="qcloud" name="Qcloud" />
@@ -1205,6 +1245,7 @@
     <item drawable="qqzc" name="Qqzc" />
     <item drawable="qr_barcode_scanner" name="Qr Barcode Scanner" />
     <item drawable="qtq_iconpack" name="Qtq Iconpack" />
+    <item drawable="quanneng_player" name="Quanneng Player" />
     <item drawable="quark" name="Quark" />
     <item drawable="quark_clouddrive" name="Quark Clouddrive" />
     <item drawable="quark_scanking" name="Quark Scan King" />
@@ -1223,6 +1264,7 @@
     <item drawable="realme_link" name="realme Link" />
     <item drawable="realme_store" name="Realme Store" />
     <item drawable="realmeui7_anime" name="realme UI 7 Anime" />
+    <item drawable="realmeui7_green" name="realme UI 7.0 Icon Pack" />
     <item drawable="reddit" name="Reddit" />
     <item drawable="redhouse_iconpack" name="Redhouse Icon Pack" />
     <item drawable="redraw_e_iconpack" name="Redraw E Iconpack" />
@@ -1330,6 +1372,7 @@
     <item drawable="shenqi_browser" name="Magic Browser" />
     <item drawable="shenzhen_rcb" name="Shenzhen Rural Commercial Bank" />
     <item drawable="shixu_iconpack" name="Shixu Icon Pack" />
+    <item drawable="shixu_pro_pack" name="Shixu Pro" />
     <item drawable="shizuku" name="Shizuku" />
     <item drawable="shortcut_creator" name="Shortcut Creator" />
     <item drawable="shu__zi__ren__min__bi" name="Shu Zi Ren Min Bi" />
@@ -1340,8 +1383,10 @@
     <item drawable="sibionics_cgm" name="SIBIONICS CGM" />
     <item drawable="silenthill_downpour" name="Silent Hill: Downpour" />
     <item drawable="sim_toolkit" name="SIM Toolkit" />
+    <item drawable="sinopec_haoke" name="Sinopec Haoke" />
     <item drawable="sitong_launcher" name="Sitong Launcher" />
     <item drawable="sketchbook" name="Sketchbook" />
+    <item drawable="skyworth_smartcloud" name="Skyworth Smart Cloud" />
     <item drawable="sleep" name="Sleep as Android" />
     <item drawable="smart_launcher" name="Smart Launcher" />
     <item drawable="smart_xiaolian" name="Smart Xiaolian" />
@@ -1390,6 +1435,7 @@
     <item drawable="stash_app" name="Stash" />
     <item drawable="state_grid" name="State Grid" />
     <item drawable="status_c17" name="Status C17" />
+    <item drawable="statusbar_icon_hide" name="Status Bar Icon Hider" />
     <item drawable="steam" name="Steam" />
     <item drawable="steam_lite" name="Steam Lite" />
     <item drawable="steampy" name="SteamPY" />
@@ -1401,6 +1447,7 @@
     <item drawable="storage_isolation" name="Storage Isolation" />
     <item drawable="subnautica" name="Subnautica" />
     <item drawable="substratum" name="Substratum" />
+    <item drawable="subway_surfers" name="Subway Surfers" />
     <item drawable="suishouji" name="Suishouji" />
     <item drawable="sukisu_nova" name="SukiSU Nova" />
     <item drawable="summer_bubbles_pack" name="Summer Bubbles Pack" />
@@ -1487,6 +1534,7 @@
     <item drawable="timeroot" name="TimerRoot" />
     <item drawable="tingyu_blazar" name="TingYu Blazar" />
     <item drawable="tingyu_chibi_pack" name="Tingyu Chibi Pack" />
+    <item drawable="tisan_iconpack" name="TISAN Icon Pack" />
     <item drawable="tmall" name="Tmall" />
     <item drawable="tmgp_cf" name="CrossFire Mobile" />
     <item drawable="toast_fangwu_pack" name="Toast Fangwu Icons" />
@@ -1689,6 +1737,7 @@
     <item drawable="yimu_bill" name="Yimu Bill" />
     <item drawable="ying__xiong__lian__meng__shou__you" name="Ying Xiong Lian Meng Shou You" />
     <item drawable="yingyongbao" name="Yingyongbao" />
+    <item drawable="yinyue_player" name="Yinyue Music" />
     <item drawable="yishangwang" name="Yishangwang" />
     <item drawable="yiyunsou" name="Yiyunsou" />
     <item drawable="yizhifu" name="Yizhifu" />
@@ -1708,10 +1757,12 @@
     <item drawable="yuanshen" name="Yuanshen" />
     <item drawable="yuehong_root" name="Yuehong Root" />
     <item drawable="yuepanel" name="YuePanel" />
+    <item drawable="yueshengshi" name="Yueshengshi" />
     <item drawable="yujian_browser_intl" name="Yujian Browser Intl" />
     <item drawable="yun__zhi__jia" name="Yun Zhi Jia" />
     <item drawable="yunduo_nighttools" name="Yunduo Nighttools" />
     <item drawable="yunxiang_guangyuan" name="Yunxiang Guangyuan" />
+    <item drawable="yunxuetang_xuanxing" name="Xuanxing Cloud Learning" />
     <item drawable="yunyang_module" name="Yunyang" />
     <item drawable="yys" name="Yys" />
     <item drawable="yysls" name="Yysls" />

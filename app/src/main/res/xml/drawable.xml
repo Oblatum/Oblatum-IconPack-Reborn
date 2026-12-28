@@ -896,6 +896,57 @@
 		<item drawable="yefeng_iconpack" />
 		<item drawable="yuanlv_circle" />
 		<item drawable="zhixia_iconpack" />
+		<item drawable="all_video_downloader" />
+		<item drawable="aura_player" />
+		<item drawable="byd" />
+		<item drawable="c16_iconpack" />
+		<item drawable="chaowujie_pack" />
+		<item drawable="cod_mobile" />
+		<item drawable="cosmos_toolbox" />
+		<item drawable="dead_cells" />
+		<item drawable="dongbao_ygzj" />
+		<item drawable="dynamic_spot" />
+		<item drawable="ets100_secondary" />
+		<item drawable="fachege_f1" />
+		<item drawable="fasttap_adb" />
+		<item drawable="flamingo_music" />
+		<item drawable="flyme_jihe" />
+		<item drawable="flyme_qingying" />
+		<item drawable="flyme_toolbox" />
+		<item drawable="folia_app" />
+		<item drawable="fomz" />
+		<item drawable="fontweight_adjust" />
+		<item drawable="forever_iconpack" />
+		<item drawable="global_high_refresh" />
+		<item drawable="hongguo_manju" />
+		<item drawable="honor_luminous" />
+		<item drawable="huafen_large_pack" />
+		<item drawable="jiakao_122" />
+		<item drawable="keke_video" />
+		<item drawable="landrop" />
+		<item drawable="liquid_glass_pack" />
+		<item drawable="liuguang_glass_v2" />
+		<item drawable="localsend" />
+		<item drawable="meizu_wujie_pack" />
+		<item drawable="mino_4k" />
+		<item drawable="next_light_pack" />
+		<item drawable="night_of_the_full_moon" />
+		<item drawable="originos7_dark" />
+		<item drawable="pingchuan_beautify" />
+		<item drawable="pony_emulator" />
+		<item drawable="punishing_gray_raven" />
+		<item drawable="pvz_hybrid" />
+		<item drawable="quanneng_player" />
+		<item drawable="realmeui7_green" />
+		<item drawable="shixu_pro_pack" />
+		<item drawable="sinopec_haoke" />
+		<item drawable="skyworth_smartcloud" />
+		<item drawable="statusbar_icon_hide" />
+		<item drawable="subway_surfers" />
+		<item drawable="tisan_iconpack" />
+		<item drawable="yinyue_player" />
+		<item drawable="yueshengshi" />
+		<item drawable="yunxuetang_xuanxing" />
 		<!-- oblatum autoPack location end -->
 
 	<category title="System Basic" />
@@ -1216,6 +1267,7 @@
 		<item drawable="vivo_photography" />
 		<item drawable="you__xi__zhong__xin" />
 		<item drawable="zhen__xin__wen" />
+		<item drawable="flyme_toolbox" />
 
 	<category title="AI" />
 		<item drawable="beyond_gravity" />
@@ -1537,6 +1589,15 @@
 		<item drawable="leisu_sports" />
 		<item drawable="next_player" />
 		<item drawable="zhibo8" />
+		<item drawable="aura_player" />
+		<item drawable="fachege_f1" />
+		<item drawable="flamingo_music" />
+		<item drawable="fomz" />
+		<item drawable="hongguo_manju" />
+		<item drawable="keke_video" />
+		<item drawable="mino_4k" />
+		<item drawable="quanneng_player" />
+		<item drawable="yinyue_player" />
 
 	<category title="Tools" />
 		<item drawable="a_123__yun__pan" />
@@ -1758,6 +1819,12 @@
 		<item drawable="rar" />
 		<item drawable="top_widgets" />
 		<item drawable="yandex_browser_beta" />
+		<item drawable="all_video_downloader" />
+		<item drawable="cosmos_toolbox" />
+		<item drawable="dongbao_ygzj" />
+		<item drawable="dynamic_spot" />
+		<item drawable="landrop" />
+		<item drawable="localsend" />
 
 	<category title="Geek" />
 		<item drawable="accubattery" />
@@ -1898,7 +1965,6 @@
 		<item drawable="octohide_vpn" />
 		<item drawable="onextbox" />
 		<item drawable="openhub" />
-		<item drawable="os_iconpack" />
 		<item drawable="os_sliders" />
 		<item drawable="ping_vpn" />
 		<item drawable="pkg_inspector" />
@@ -1990,6 +2056,10 @@
 		<item drawable="ziyuanmao" />
 		<item drawable="zygisk_detach" />
 		<item drawable="miuix" />
+		<item drawable="fasttap_adb" />
+		<item drawable="fontweight_adjust" />
+		<item drawable="global_high_refresh" />
+		<item drawable="statusbar_icon_hide" />
 
 	<category title="Life" />
 		<item drawable="a_58__tong__cheng" />
@@ -2212,6 +2282,11 @@
 		<item drawable="zte_smarthome" />
 		<item drawable="zzw" />
 		<item drawable="leoao_fitness" />
+		<item drawable="byd" />
+		<item drawable="jiakao_122" />
+		<item drawable="sinopec_haoke" />
+		<item drawable="skyworth_smartcloud" />
+		<item drawable="yueshengshi" />
 
 	<category title="Finance" />
 		<item drawable="abc" />
@@ -2435,6 +2510,9 @@
 		<item drawable="zhuishu" />
 		<item drawable="zhuishudashen" />
 		<item drawable="zonghengxiaoshuo" />
+		<item drawable="ets100_secondary" />
+		<item drawable="folia_app" />
+		<item drawable="yunxuetang_xuanxing" />
 
 	<category title="Games" />
 		<item drawable="a_4399__you__xi__he" />
@@ -2556,6 +2634,13 @@
 		<item drawable="fgo_fate" />
 		<item drawable="mahjong_soul" />
 		<item drawable="pvz_3" />
+		<item drawable="cod_mobile" />
+		<item drawable="dead_cells" />
+		<item drawable="night_of_the_full_moon" />
+		<item drawable="pony_emulator" />
+		<item drawable="punishing_gray_raven" />
+		<item drawable="pvz_hybrid" />
+		<item drawable="subway_surfers" />
 
 	<category title="Icon Packs" />
 		<item drawable="aijiang_dango" />
@@ -2625,6 +2710,7 @@
 		<item drawable="oneui_temperedglass" />
 		<item drawable="oneyou_themed_icons" />
 		<item drawable="originalwish_iconpack" />
+		<item drawable="os_iconpack" />
 		<item drawable="perfect_icons" />
 		<item drawable="perfect_one_ii" />
 		<item drawable="perfectone_iconpack" />
@@ -2681,6 +2767,22 @@
 		<item drawable="toast_light_pack" />
 		<item drawable="toast_sketch_pack" />
 		<item drawable="toast_skeuo_pack" />
+		<item drawable="c16_iconpack" />
+		<item drawable="chaowujie_pack" />
+		<item drawable="flyme_jihe" />
+		<item drawable="flyme_qingying" />
+		<item drawable="forever_iconpack" />
+		<item drawable="honor_luminous" />
+		<item drawable="huafen_large_pack" />
+		<item drawable="liquid_glass_pack" />
+		<item drawable="liuguang_glass_v2" />
+		<item drawable="meizu_wujie_pack" />
+		<item drawable="next_light_pack" />
+		<item drawable="originos7_dark" />
+		<item drawable="pingchuan_beautify" />
+		<item drawable="realmeui7_green" />
+		<item drawable="shixu_pro_pack" />
+		<item drawable="tisan_iconpack" />
 
 	<category title="All" />
 		<item drawable="a_123__yun__pan" />
@@ -3702,7 +3804,6 @@
 		<item drawable="oppo_weather_alt" />
 		<item drawable="oppopods" />
 		<item drawable="oringe_vr" />
-		<item drawable="os_iconpack" />
 		<item drawable="os_sliders" />
 		<item drawable="outline_wiki" />
 		<item drawable="outlook" />
@@ -4306,5 +4407,40 @@
 		<item drawable="zygisk_detach" />
 		<item drawable="zzw" />
 		<item drawable="zzz_nap" />
+		<item drawable="all_video_downloader" />
+		<item drawable="aura_player" />
+		<item drawable="byd" />
+		<item drawable="cod_mobile" />
+		<item drawable="cosmos_toolbox" />
+		<item drawable="dead_cells" />
+		<item drawable="dongbao_ygzj" />
+		<item drawable="dynamic_spot" />
+		<item drawable="ets100_secondary" />
+		<item drawable="fachege_f1" />
+		<item drawable="fasttap_adb" />
+		<item drawable="flamingo_music" />
+		<item drawable="flyme_toolbox" />
+		<item drawable="folia_app" />
+		<item drawable="fomz" />
+		<item drawable="fontweight_adjust" />
+		<item drawable="global_high_refresh" />
+		<item drawable="hongguo_manju" />
+		<item drawable="jiakao_122" />
+		<item drawable="keke_video" />
+		<item drawable="landrop" />
+		<item drawable="localsend" />
+		<item drawable="mino_4k" />
+		<item drawable="night_of_the_full_moon" />
+		<item drawable="pony_emulator" />
+		<item drawable="punishing_gray_raven" />
+		<item drawable="pvz_hybrid" />
+		<item drawable="quanneng_player" />
+		<item drawable="sinopec_haoke" />
+		<item drawable="skyworth_smartcloud" />
+		<item drawable="statusbar_icon_hide" />
+		<item drawable="subway_surfers" />
+		<item drawable="yinyue_player" />
+		<item drawable="yueshengshi" />
+		<item drawable="yunxuetang_xuanxing" />
 
 </resources>

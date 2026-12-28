@@ -143,13 +143,26 @@ def main(argv: list[str] | None = None) -> int:
         return 2
 
     synced_drawable = sync_drawable_recent(drawable_text, recent_drawables)
+    synced_root = ET.fromstring(synced_drawable)
     all_drawables = sorted(
         {
             el.attrib["drawable"].strip()
-            for el in ET.fromstring(synced_drawable).findall("item")
+            for el in synced_root.findall("item")
             if el.attrib.get("drawable", "").strip()
         }
     )
+    # Enforce zero overlap between All and trailing Icon Packs category
+    cat_items: dict[str, set[str]] = {}
+    cur_cat: str | None = None
+    for el in synced_root:
+        if el.tag == "category":
+            cur_cat = (el.attrib.get("title") or "").strip()
+            cat_items.setdefault(cur_cat, set())
+        elif el.tag == "item" and cur_cat is not None:
+            name = (el.attrib.get("drawable") or "").strip()
+            if name:
+                cat_items[cur_cat].add(name)
+    all_icon_packs_overlap = sorted(cat_items.get("All", set()) & cat_items.get("Icon Packs", set()))
     synced_icon_pack = build_icon_pack_xml(all_drawables)
 
     # Audit appname.xml coverage across all shipped locales (missing files must fail --check)
@@ -181,6 +194,8 @@ def main(argv: list[str] | None = None) -> int:
             dirty.append("res/values/icon_pack.xml")
         if missing_images:
             dirty.append(f"missing changelog webp images: {missing_images[:5]}")
+        if all_icon_packs_overlap:
+            dirty.append(f"All overlaps Icon Packs ({len(all_icon_packs_overlap)}): {all_icon_packs_overlap[:5]}")
         if missing_appname_files:
             dirty.append(f"missing appname files: {missing_appname_files}")
         if dirty or missing_names:

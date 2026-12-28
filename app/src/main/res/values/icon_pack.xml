@@ -46,6 +46,7 @@
         <item>alipay</item>
         <item>aliyun</item>
         <item>aliyun_alink</item>
+        <item>all_video_downloader</item>
         <item>allhistory</item>
         <item>aloha</item>
         <item>alook</item>
@@ -90,6 +91,7 @@
         <item>astrobox</item>
         <item>asus_router</item>
         <item>audiofx</item>
+        <item>aura_player</item>
         <item>aurora_store</item>
         <item>authenticator</item>
         <item>autohome</item>
@@ -174,11 +176,13 @@
         <item>business_calendar</item>
         <item>butter_camera</item>
         <item>buzhibu_felt</item>
+        <item>byd</item>
         <item>byd_dynasty</item>
         <item>byd_flashcharge</item>
         <item>byd_ocean</item>
         <item>byfen_gamebox</item>
         <item>c001apk</item>
+        <item>c16_iconpack</item>
         <item>cainiao</item>
         <item>calculator</item>
         <item>calendar_d31</item>
@@ -205,6 +209,7 @@
         <item>changsha_metro</item>
         <item>changzhou_subway</item>
         <item>chaoniyuan_iconpack</item>
+        <item>chaowujie_pack</item>
         <item>chatbox</item>
         <item>chatgpt</item>
         <item>cheapflights</item>
@@ -252,6 +257,7 @@
         <item>cn_500px</item>
         <item>cn_gov_tax</item>
         <item>cninfo_news</item>
+        <item>cod_mobile</item>
         <item>colmo_smarthome</item>
         <item>coloralive</item>
         <item>colorcapture</item>
@@ -265,6 +271,7 @@
         <item>coremail_lunkr</item>
         <item>cortana</item>
         <item>cos_icon_workshop</item>
+        <item>cosmos_toolbox</item>
         <item>coui_expressive</item>
         <item>coui_plugin_tuner</item>
         <item>crystal_pebble</item>
@@ -292,6 +299,7 @@
         <item>daxue_soutijiang</item>
         <item>daydream</item>
         <item>days_matter</item>
+        <item>dead_cells</item>
         <item>dear_translate</item>
         <item>deepseek</item>
         <item>deli_qutietie</item>
@@ -321,6 +329,7 @@
         <item>dnf_zhushou</item>
         <item>dock_walls</item>
         <item>dolphin</item>
+        <item>dongbao_ygzj</item>
         <item>dongchedi</item>
         <item>donghuabizhi</item>
         <item>dongka_kongjian</item>
@@ -356,6 +365,7 @@
         <item>duoshan</item>
         <item>duxiaoman</item>
         <item>dxy</item>
+        <item>dynamic_spot</item>
         <item>e_fuzhou</item>
         <item>ea_fc_mobile</item>
         <item>earth</item>
@@ -391,6 +401,7 @@
         <item>eswenjian</item>
         <item>etao</item>
         <item>ether_fi</item>
+        <item>ets100_secondary</item>
         <item>eudic_dictionary</item>
         <item>evernote</item>
         <item>excel</item>
@@ -399,6 +410,7 @@
         <item>f___droid</item>
         <item>f__droid</item>
         <item>facebook</item>
+        <item>fachege_f1</item>
         <item>fake_location</item>
         <item>faloo_bookreader</item>
         <item>famijia</item>
@@ -408,6 +420,7 @@
         <item>fanqie_fm</item>
         <item>fanqie_writer</item>
         <item>fasthub</item>
+        <item>fasttap_adb</item>
         <item>faxianjc</item>
         <item>fcmfix_coloros</item>
         <item>feedly</item>
@@ -428,6 +441,7 @@
         <item>firefox_focus</item>
         <item>fit</item>
         <item>fk_coloros</item>
+        <item>flamingo_music</item>
         <item>flare_app</item>
         <item>flash_download</item>
         <item>flash_magnet</item>
@@ -437,10 +451,17 @@
         <item>fluent_icon_pack</item>
         <item>fluffy_panda_pack</item>
         <item>fluid_n_g</item>
+        <item>flyme_jihe</item>
+        <item>flyme_qingying</item>
         <item>flyme_temperedglass</item>
+        <item>flyme_toolbox</item>
         <item>flyme_wujie</item>
+        <item>folia_app</item>
+        <item>fomz</item>
         <item>font_editor</item>
+        <item>fontweight_adjust</item>
         <item>fooview</item>
+        <item>forever_iconpack</item>
         <item>fotolut</item>
         <item>fotor_jiying</item>
         <item>foxit_pdf</item>
@@ -472,6 +493,7 @@
         <item>github</item>
         <item>gkd</item>
         <item>gkd_xap</item>
+        <item>global_high_refresh</item>
         <item>global_icon_pack</item>
         <item>glossy_icon_project</item>
         <item>glow_hdr</item>
@@ -577,8 +599,10 @@
         <item>hometint</item>
         <item>hong_iconpack</item>
         <item>hongguo_duanju</item>
+        <item>hongguo_manju</item>
         <item>hongguo_res</item>
         <item>honkai_starrail</item>
+        <item>honor_luminous</item>
         <item>hook_model</item>
         <item>hookvip</item>
         <item>hoyoget</item>
@@ -586,6 +610,7 @@
         <item>hsbank</item>
         <item>hsbb</item>
         <item>hsrj</item>
+        <item>huafen_large_pack</item>
         <item>huajin_securities</item>
         <item>huantai_toolbox</item>
         <item>huawei_hilink</item>
@@ -669,6 +694,7 @@
         <item>jelly_pudding_pack</item>
         <item>jg12123</item>
         <item>ji__pin__fei__che__ji__jie</item>
+        <item>jiakao_122</item>
         <item>jiakao_baodian</item>
         <item>jian_zhushou</item>
         <item>jianguo_iconpack</item>
@@ -703,6 +729,7 @@
         <item>kazumi</item>
         <item>keep</item>
         <item>keepass_2_android</item>
+        <item>keke_video</item>
         <item>kernel_adiutor</item>
         <item>kernelsu</item>
         <item>key_attestation</item>
@@ -733,6 +760,7 @@
         <item>la_xinfang</item>
         <item>laddervpn</item>
         <item>lanbai_search</item>
+        <item>landrop</item>
         <item>lantern</item>
         <item>lanyun_disk</item>
         <item>lastpass</item>
@@ -759,10 +787,13 @@
         <item>lingguang</item>
         <item>lingjing_theme</item>
         <item>linksys</item>
+        <item>liquid_glass_pack</item>
         <item>liuguang_glass_anime</item>
+        <item>liuguang_glass_v2</item>
         <item>liuguang_helper</item>
         <item>live_cc</item>
         <item>lls</item>
+        <item>localsend</item>
         <item>lofter</item>
         <item>lol_friend</item>
         <item>lovebizhi</item>
@@ -812,6 +843,7 @@
         <item>meiyan_camera</item>
         <item>meiying_flyme</item>
         <item>meiyou</item>
+        <item>meizu_wujie_pack</item>
         <item>memory_zone</item>
         <item>message</item>
         <item>metro</item>
@@ -840,6 +872,7 @@
         <item>mingrifangzhou</item>
         <item>mini_metro</item>
         <item>minimax_code</item>
+        <item>mino_4k</item>
         <item>mint_bookkeeping</item>
         <item>miru</item>
         <item>miui_auto_task</item>
@@ -955,6 +988,7 @@
         <item>netflix</item>
         <item>nevo</item>
         <item>newpipe</item>
+        <item>next_light_pack</item>
         <item>next_player</item>
         <item>nga</item>
         <item>nga_git</item>
@@ -962,6 +996,7 @@
         <item>niagram</item>
         <item>nian_cow_iconpack</item>
         <item>nice</item>
+        <item>night_of_the_full_moon</item>
         <item>nike</item>
         <item>ninepatch_editor</item>
         <item>nintendo_switch_online</item>
@@ -1086,6 +1121,7 @@
         <item>oppo_weather_alt</item>
         <item>oppopods</item>
         <item>originalwish_iconpack</item>
+        <item>originos7_dark</item>
         <item>oringe_vr</item>
         <item>os_iconpack</item>
         <item>os_sliders</item>
@@ -1126,6 +1162,7 @@
         <item>piliplus</item>
         <item>ping_vpn</item>
         <item>pingan_carowner</item>
+        <item>pingchuan_beautify</item>
         <item>pinterest</item>
         <item>pipixia</item>
         <item>pix_material_pack</item>
@@ -1144,6 +1181,7 @@
         <item>poe_ai</item>
         <item>poison_t_iconpack</item>
         <item>polarr</item>
+        <item>pony_emulator</item>
         <item>poppin_iconpack</item>
         <item>potato</item>
         <item>power_clean</item>
@@ -1160,6 +1198,7 @@
         <item>pubgm</item>
         <item>pudding_ocr</item>
         <item>pui_demo</item>
+        <item>punishing_gray_raven</item>
         <item>pure_breeze_pack</item>
         <item>pure_grid_iconpack</item>
         <item>pure_mosaic</item>
@@ -1170,6 +1209,7 @@
         <item>pvz</item>
         <item>pvz_2</item>
         <item>pvz_3</item>
+        <item>pvz_hybrid</item>
         <item>pydroid3</item>
         <item>qbittorrent_remote</item>
         <item>qcloud</item>
@@ -1206,6 +1246,7 @@
         <item>qqzc</item>
         <item>qr_barcode_scanner</item>
         <item>qtq_iconpack</item>
+        <item>quanneng_player</item>
         <item>quark</item>
         <item>quark_clouddrive</item>
         <item>quark_scanking</item>
@@ -1224,6 +1265,7 @@
         <item>realme_link</item>
         <item>realme_store</item>
         <item>realmeui7_anime</item>
+        <item>realmeui7_green</item>
         <item>reddit</item>
         <item>redhouse_iconpack</item>
         <item>redraw_e_iconpack</item>
@@ -1331,6 +1373,7 @@
         <item>shenqi_browser</item>
         <item>shenzhen_rcb</item>
         <item>shixu_iconpack</item>
+        <item>shixu_pro_pack</item>
         <item>shizuku</item>
         <item>shortcut_creator</item>
         <item>shu__zi__ren__min__bi</item>
@@ -1341,8 +1384,10 @@
         <item>sibionics_cgm</item>
         <item>silenthill_downpour</item>
         <item>sim_toolkit</item>
+        <item>sinopec_haoke</item>
         <item>sitong_launcher</item>
         <item>sketchbook</item>
+        <item>skyworth_smartcloud</item>
         <item>sleep</item>
         <item>smart_launcher</item>
         <item>smart_xiaolian</item>
@@ -1391,6 +1436,7 @@
         <item>stash_app</item>
         <item>state_grid</item>
         <item>status_c17</item>
+        <item>statusbar_icon_hide</item>
         <item>steam</item>
         <item>steam_lite</item>
         <item>steampy</item>
@@ -1402,6 +1448,7 @@
         <item>storage_isolation</item>
         <item>subnautica</item>
         <item>substratum</item>
+        <item>subway_surfers</item>
         <item>suishouji</item>
         <item>sukisu_nova</item>
         <item>summer_bubbles_pack</item>
@@ -1488,6 +1535,7 @@
         <item>timeroot</item>
         <item>tingyu_blazar</item>
         <item>tingyu_chibi_pack</item>
+        <item>tisan_iconpack</item>
         <item>tmall</item>
         <item>tmgp_cf</item>
         <item>toast_fangwu_pack</item>
@@ -1690,6 +1738,7 @@
         <item>yimu_bill</item>
         <item>ying__xiong__lian__meng__shou__you</item>
         <item>yingyongbao</item>
+        <item>yinyue_player</item>
         <item>yishangwang</item>
         <item>yiyunsou</item>
         <item>yizhifu</item>
@@ -1709,10 +1758,12 @@
         <item>yuanshen</item>
         <item>yuehong_root</item>
         <item>yuepanel</item>
+        <item>yueshengshi</item>
         <item>yujian_browser_intl</item>
         <item>yun__zhi__jia</item>
         <item>yunduo_nighttools</item>
         <item>yunxiang_guangyuan</item>
+        <item>yunxuetang_xuanxing</item>
         <item>yunyang_module</item>
         <item>yys</item>
         <item>yysls</item>

@@ -9,19 +9,19 @@
         - <icon drawable="..." change="added|updated" /> 关联本版本新增或翻新的图标
         修改此文件后运行 python3 utils/sync_changelog_drawable.py 即可自动同步 drawable.xml 中的最新更新分类。
     -->
-    <version title="v4.0.0-beta1" date="2026-12-27" summary="全新纸质风格、1,746 枚图标与三套界面风格">
+    <version title="v4.0.0-beta1" date="2026-12-28" summary="全新纸质风格、1,797 枚图标与三套界面风格">
         <!-- oblatum autoPack location start -->
-        <image src="changelog/v4_hero_light.webp" darkSrc="changelog/v4_hero_dark.webp" caption="全新纸质与糯米纸分层效果（共 1,746 枚图标）" aspect="16:9" />
         <item text="全新纸质质感：全部图标统一圆角和纸面层次，部分纯色底板加入细腻磨砂" />
-        <item text="更多图标：总数增至 1,746 枚，本次新增和翻新 885 枚" />
-        <image src="changelog/v4_mask_light.webp" darkSrc="changelog/v4_mask_dark.webp" caption="未适配图标的新遮罩效果" aspect="16:9" />
+        <item text="更多图标：总数增至 1,797 枚，本次新增和翻新 936 枚" />
+        <image src="changelog/v4_hero_light.webp" darkSrc="changelog/v4_hero_dark.webp" caption="全新纸质与糯米纸分层效果（共 1,797 枚图标）" aspect="16:9" />
         <item text="未适配图标更协调：重做图标遮罩，加上纸底和纸纹，摆在桌面上更统一" />
-        <image src="changelog/v4_systems_light.webp" darkSrc="changelog/v4_systems_dark.webp" caption="支持切换小米、OPPO、三星、一加、锤子等系统图标" aspect="16:9" />
+        <image src="changelog/v4_mask_light.webp" darkSrc="changelog/v4_mask_dark.webp" caption="未适配图标的新遮罩效果" aspect="16:9" />
         <item text="系统图标切换：支持切换小米、OPPO、三星等品牌风格，新增动态时钟，升级动态日历" />
-        <image src="changelog/v4_styles_light.webp" darkSrc="changelog/v4_styles_dark.webp" caption="内置三套界面：默认糯米纸风格，可切换 HyperOS 和 Material 3" aspect="16:9" />
+        <image src="changelog/v4_systems_light.webp" darkSrc="changelog/v4_systems_dark.webp" caption="支持切换小米、OPPO、三星、一加、锤子等系统图标" aspect="16:9" />
         <item text="三套应用界面：全新默认「糯米纸」风格，也可以在设置里切换 HyperOS 或 Material 3" />
-        <image src="changelog/v4_preview_light.webp" darkSrc="changelog/v4_preview_dark.webp" caption="大图预览：支持倾斜微动、双指缩放和切换预览背景" aspect="16:9" />
+        <image src="changelog/v4_styles_light.webp" darkSrc="changelog/v4_styles_dark.webp" caption="内置三套界面：默认糯米纸风格，可切换 HyperOS 和 Material 3" aspect="16:9" />
         <item text="更好用的浏览与搜索：大图预览支持倾斜和双指缩放，新增本机适配进度，支持中文搜图标" />
+        <image src="changelog/v4_preview_light.webp" darkSrc="changelog/v4_preview_dark.webp" caption="大图预览：支持倾斜微动、双指缩放和切换预览背景" aspect="16:9" />
         <icon drawable="chatgpt" change="added" />
         <icon drawable="google_gemini" change="added" />
         <icon drawable="claude" change="added" />
@@ -908,6 +908,57 @@
         <icon drawable="yuanlv_circle" change="added" />
         <icon drawable="zhixia_iconpack" change="added" />
         <!-- oblatum autoPack location end -->
+        <icon drawable="all_video_downloader" change="added" />
+        <icon drawable="aura_player" change="added" />
+        <icon drawable="byd" change="added" />
+        <icon drawable="c16_iconpack" change="added" />
+        <icon drawable="chaowujie_pack" change="added" />
+        <icon drawable="cod_mobile" change="added" />
+        <icon drawable="cosmos_toolbox" change="added" />
+        <icon drawable="dead_cells" change="added" />
+        <icon drawable="dongbao_ygzj" change="added" />
+        <icon drawable="dynamic_spot" change="added" />
+        <icon drawable="ets100_secondary" change="added" />
+        <icon drawable="fachege_f1" change="added" />
+        <icon drawable="fasttap_adb" change="added" />
+        <icon drawable="flamingo_music" change="added" />
+        <icon drawable="flyme_jihe" change="added" />
+        <icon drawable="flyme_qingying" change="added" />
+        <icon drawable="flyme_toolbox" change="added" />
+        <icon drawable="folia_app" change="added" />
+        <icon drawable="fomz" change="added" />
+        <icon drawable="fontweight_adjust" change="added" />
+        <icon drawable="forever_iconpack" change="added" />
+        <icon drawable="global_high_refresh" change="added" />
+        <icon drawable="hongguo_manju" change="added" />
+        <icon drawable="honor_luminous" change="added" />
+        <icon drawable="huafen_large_pack" change="added" />
+        <icon drawable="jiakao_122" change="added" />
+        <icon drawable="keke_video" change="added" />
+        <icon drawable="landrop" change="added" />
+        <icon drawable="liquid_glass_pack" change="added" />
+        <icon drawable="liuguang_glass_v2" change="added" />
+        <icon drawable="localsend" change="added" />
+        <icon drawable="meizu_wujie_pack" change="added" />
+        <icon drawable="mino_4k" change="added" />
+        <icon drawable="next_light_pack" change="added" />
+        <icon drawable="night_of_the_full_moon" change="added" />
+        <icon drawable="originos7_dark" change="added" />
+        <icon drawable="pingchuan_beautify" change="added" />
+        <icon drawable="pony_emulator" change="added" />
+        <icon drawable="punishing_gray_raven" change="added" />
+        <icon drawable="pvz_hybrid" change="added" />
+        <icon drawable="quanneng_player" change="added" />
+        <icon drawable="realmeui7_green" change="added" />
+        <icon drawable="shixu_pro_pack" change="added" />
+        <icon drawable="sinopec_haoke" change="added" />
+        <icon drawable="skyworth_smartcloud" change="added" />
+        <icon drawable="statusbar_icon_hide" change="added" />
+        <icon drawable="subway_surfers" change="added" />
+        <icon drawable="tisan_iconpack" change="added" />
+        <icon drawable="yinyue_player" change="added" />
+        <icon drawable="yueshengshi" change="added" />
+        <icon drawable="yunxuetang_xuanxing" change="added" />
     </version>
 
     <version title="v3.0.25.8.2" date="2025-08-02" summary="适配和更新 4399游戏盒、虫虫助手、Kazumi、SuperImage 等应用">

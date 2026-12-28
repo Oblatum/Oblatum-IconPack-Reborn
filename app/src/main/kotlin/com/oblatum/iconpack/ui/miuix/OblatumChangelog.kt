@@ -1,6 +1,9 @@
 package com.oblatum.iconpack.ui.miuix
 
 import android.graphics.Bitmap
+import androidx.compose.animation.core.Animatable
+import androidx.compose.animation.core.CubicBezierEasing
+import androidx.compose.animation.core.tween
 import androidx.compose.foundation.Image
 import androidx.compose.foundation.background
 import androidx.compose.foundation.clickable
@@ -11,11 +14,13 @@ import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.PaddingValues
 import androidx.compose.foundation.layout.Row
+import androidx.compose.foundation.layout.Spacer
 import androidx.compose.foundation.layout.WindowInsets
 import androidx.compose.foundation.layout.asPaddingValues
 import androidx.compose.foundation.layout.aspectRatio
 import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.fillMaxWidth
+import androidx.compose.foundation.layout.height
 import androidx.compose.foundation.layout.heightIn
 import androidx.compose.foundation.layout.navigationBars
 import androidx.compose.foundation.layout.padding
@@ -45,6 +50,7 @@ import androidx.compose.ui.graphics.graphicsLayer
 import androidx.compose.ui.input.pointer.pointerInput
 import androidx.compose.ui.layout.ContentScale
 import androidx.compose.ui.platform.LocalContext
+import androidx.compose.ui.platform.LocalDensity
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.text.style.TextAlign
@@ -63,6 +69,7 @@ import dev.jahir.blueprint.data.models.ICON_CATEGORY_RECENT
 import dev.jahir.blueprint.data.models.Icon
 import dev.jahir.frames.R as FramesR
 import kotlinx.coroutines.Dispatchers
+import kotlinx.coroutines.delay
 import kotlinx.coroutines.withContext
 import top.yukonga.miuix.kmp.basic.HorizontalDivider
 import top.yukonga.miuix.kmp.basic.Text
@@ -78,6 +85,7 @@ internal fun MiuixChangelogSheet(
     versions: List<ChangelogRelease>,
     catalogByResId: Map<Int, Icon> = emptyMap(),
     shapeIndex: Int = 0,
+    animationsEnabled: Boolean = true,
     onIconClick: (Icon, String?) -> Unit = { _, _ -> },
     onViewVersionIcons: (ChangelogRelease) -> Unit = {},
     onDismiss: () -> Unit,
@@ -87,9 +95,32 @@ internal fun MiuixChangelogSheet(
     val isPaper = LocalAppStyle.current == AppStyle.OBLATUM_PAPER
     val actionShape = remember { RoundedCornerShape(12.dp) }
     var lightboxMedia by remember { mutableStateOf<Pair<ChangelogImageEntry, Bitmap>?>(null) }
-    LaunchedEffect(show) {
-        if (!show) lightboxMedia = null
+    val gentleEasing = remember { CubicBezierEasing(0.22f, 1f, 0.36f, 1f) }
+    val revealAnim = remember { Animatable(if (show || !animationsEnabled) 1f else 0f) }
+    var lastShow by remember { mutableStateOf(show) }
+    LaunchedEffect(show, animationsEnabled) {
+        val openedNow = show && !lastShow
+        lastShow = show
+        if (!show) {
+            lightboxMedia = null
+            if (animationsEnabled) {
+                delay(360L)
+                revealAnim.snapTo(0f)
+            }
+        } else if (!animationsEnabled) {
+            revealAnim.snapTo(1f)
+        } else if (openedNow) {
+            revealAnim.snapTo(0f)
+            delay(90L)
+            revealAnim.animateTo(
+                targetValue = 1f,
+                animationSpec = tween(durationMillis = 480, easing = gentleEasing),
+            )
+        } else {
+            revealAnim.snapTo(1f)
+        }
     }
+    val slideOffsetPx = with(LocalDensity.current) { 22.dp.toPx() }
 
     HyperOsFullBottomSheet(
         show = show,
@@ -112,6 +143,11 @@ internal fun MiuixChangelogSheet(
         Column(
             modifier = Modifier
                 .fillMaxWidth()
+                .graphicsLayer {
+                    val p = revealAnim.value
+                    alpha = p
+                    translationY = (1f - p) * slideOffsetPx
+                }
                 .verticalScroll(rememberScrollState())
                 .padding(
                     top = sheetPadding.calculateTopPadding() + 8.dp,
@@ -188,20 +224,37 @@ internal fun MiuixChangelogSheet(
                             )
                         }
 
-                        version.blocks.forEach { block ->
-                            when (block) {
-                                is ChangelogContentBlock.TextItem -> {
-                                    ChangelogStructuredTextItem(
-                                        text = block.text,
-                                        isPaper = isPaper,
-                                    )
-                                }
+                        if (version.blocks.isNotEmpty()) {
+                            Column(modifier = Modifier.fillMaxWidth()) {
+                                version.blocks.forEachIndexed { blockIdx, block ->
+                                    if (blockIdx > 0) {
+                                        val prev = version.blocks[blockIdx - 1]
+                                        val gap = when {
+                                            prev is ChangelogContentBlock.TextItem &&
+                                                block is ChangelogContentBlock.Illustration -> 8.dp
+                                            prev is ChangelogContentBlock.Illustration &&
+                                                block is ChangelogContentBlock.TextItem -> 18.dp
+                                            prev is ChangelogContentBlock.Illustration &&
+                                                block is ChangelogContentBlock.Illustration -> 12.dp
+                                            else -> 10.dp
+                                        }
+                                        Spacer(modifier = Modifier.height(gap))
+                                    }
+                                    when (block) {
+                                        is ChangelogContentBlock.TextItem -> {
+                                            ChangelogStructuredTextItem(
+                                                text = block.text,
+                                                isPaper = isPaper,
+                                            )
+                                        }
 
-                                is ChangelogContentBlock.Illustration -> {
-                                    ChangelogIllustrationBlock(
-                                        entry = block.image,
-                                        onClick = { bmp -> lightboxMedia = block.image to bmp },
-                                    )
+                                        is ChangelogContentBlock.Illustration -> {
+                                            ChangelogIllustrationBlock(
+                                                entry = block.image,
+                                                onClick = { bmp -> lightboxMedia = block.image to bmp },
+                                            )
+                                        }
+                                    }
                                 }
                             }
                         }

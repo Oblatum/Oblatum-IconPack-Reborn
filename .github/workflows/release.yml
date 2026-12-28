@@ -27,7 +27,7 @@ jobs:
       - uses: actions/checkout@v4
         with:
           repository: Oblatum/Blueprint
-          ref: ${{ vars.OBLATUM_BLUEPRINT_REF || '717e579b9650635fdf43934d08ae6a7277090f7f' }}
+          ref: ${{ vars.OBLATUM_BLUEPRINT_REF || '5c0fe2e0fc18f457000aa5444037b1567729c36d' }}
           path: Blueprint
           persist-credentials: false
 

@@ -3819,5 +3819,133 @@
 	<item component="ComponentInfo{com.tencent.tmgp.dfm/com.epicgames.ue4.SplashActivity}" drawable="delta_force" />
 	<!-- 植物大战僵尸 3 -->
 	<item component="ComponentInfo{com.tencent.tmgp.plantsvszombies3.mengxing/com.unity3d.player.base.StartUpActivity}" drawable="pvz_3" />
+	<!-- 元气骑士 -->
+	<item component="ComponentInfo{com.ChillyRoom.DungeonShooter/com.chillyroomsdk.sdkbridge.privacy.BasePrivacyActivity}" drawable="soul_knight" />
+	<!-- 开心消消乐 -->
+	<item component="ComponentInfo{com.happyelements.AndroidAnimal/com.happyelements.android.union.UnionMainActivity}" drawable="happyelements" />
+	<!-- 阅读 -->
+	<item component="ComponentInfo{io.legado.app.release/io.legado.app.ui.welcome.Launcher4}" drawable="monkeybook" />
+	<!-- 终端 -->
+	<item component="ComponentInfo{com.android.virtualization.terminal/com.android.virtualization.terminal.LauncherActivity}" drawable="termux" />
+	<!-- Clash -->
+	<item component="ComponentInfo{com.github.kr328.clash.foss/com.github.kr328.clash.MainActivity}" drawable="clash_for_android" />
+	<!-- Flyme10 R角 -->
+	<item component="ComponentInfo{cn.ommiao.iconpack.flyme10.r/cn.ommiao.iconpacktemplate.SplashActivity}" drawable="meiying_flyme" />
+	<!-- Flyme高清 -->
+	<item component="ComponentInfo{com.flyme.iconpack/cn.ommiao.iconpacktemplate.SplashActivity}" drawable="meiying_flyme" />
+	<!-- LA新方DLC -->
+	<item component="ComponentInfo{LAZY4.apk/cn.ommiao.iconpacktemplate.SplashActivity}" drawable="la_xinfang" />
+	<!-- 只音 -->
+	<item component="ComponentInfo{com.zhiyin.music/com.zhiyin.musicplayer.StartActivity}" drawable="zhiyin_box" />
+	<!-- 方韵 小圆角 -->
+	<item component="ComponentInfo{com.ethereal.iconpack/cn.ommiao.iconpacktemplate.SplashActivity}" drawable="fangyun_icons" />
+	<!-- 星火图标包大图标版 -->
+	<item component="ComponentInfo{com.fungus.iconpack.spark.large/cn.ommiao.iconpacker.template.MainActivity}" drawable="xinghuo_iconpack" />
+	<!-- 毛茸茸 Oppo -->
+	<item component="ComponentInfo{com.panpandada.fluffy.oppo/com.panpandada.fluffy.oppo.MainActivity}" drawable="fluffy_panda_pack" />
+	<!-- 浮光微澜 深色特别版 -->
+	<item component="ComponentInfo{studio.quietform.fuguangweilan.dark/studio.quietform.fuguangweilan.dark.MainActivity}" drawable="fuguang_weilan" />
+	<!-- 比亚迪 -->
+	<item component="ComponentInfo{com.byd.aeri.caranywhere/com.byd.aeri.splash.module_splash.activity.SuperLaunchActivity}" drawable="byd" />
+	<!-- Dynamic Spot -->
+	<item component="ComponentInfo{com.jamworks.dynamicspot/com.jamworks.dynamicspot.SettingsHome}" drawable="dynamic_spot" />
+	<!-- E听说中学 -->
+	<item component="ComponentInfo{com.ets100.secondary/com.ets100.secondary.ui.main.SplashScreenActivity}" drawable="ets100_secondary" />
+	<!-- Fomz -->
+	<item component="ComponentInfo{com.imendon.fomz/com.imendon.fomz.main.MainActivity}" drawable="fomz" />
+	<!-- LANDrop -->
+	<item component="ComponentInfo{app.landrop.landrop_flutter/app.landrop.landrop_flutter.MainActivity}" drawable="landrop" />
+	<!-- LocalSend -->
+	<item component="ComponentInfo{org.localsend.localsend_app/org.localsend.localsend_app.MainActivity}" drawable="localsend" />
+	<!-- 工具箱 -->
+	<item component="ComponentInfo{com.meizu.flyme.toolbox/com.meizu.flyme.toolbox.activity.ToolBoxActivity}" drawable="flyme_toolbox" />
+	<!-- 粤省事 -->
+	<item component="ComponentInfo{com.digitalgd.dgyss/com.digitalgd.module.launcher.view.LauncherActivity}" drawable="yueshengshi" />
+	<!-- 中油好客e站 -->
+	<item component="ComponentInfo{com.sunboxsoft.charge.institute/vue.activity.Activity_Welcom}" drawable="sinopec_haoke" />
+	<!-- 红果免费漫剧 -->
+	<item component="ComponentInfo{com.kylin.read/com.dragon.read.pages.splash.SplashActivity}" drawable="hongguo_manju" />
+	<!-- 驾考122 -->
+	<item component="ComponentInfo{com.autobotstech.e_drive/com.trustway.nomtvehicle.activity.StartActivity}" drawable="jiakao_122" />
+	<!-- 创维智慧云 -->
+	<item component="ComponentInfo{com.skyworthdigital.picamera/com.skyworthdigital.picamera.SplashActivity}" drawable="skyworth_smartcloud" />
+	<!-- 宇宙工具箱 -->
+	<item component="ComponentInfo{com.cosmos.tools/com.cosmos.tools.ui.activity.LauncherActivity}" drawable="cosmos_toolbox" />
+	<!-- FastTap 自动点击器ADB版 -->
+	<item component="ComponentInfo{com.autoclicker.automatic.tap/com.autoclicker.clicker.ads.AdLoadingActivity}" drawable="fasttap_adb" />
+	<!-- 发车格 -->
+	<item component="ComponentInfo{com.f1.push.android/com.f1.push.android.SplashActivity}" drawable="fachege_f1" />
+	<!-- 员工之家 -->
+	<item component="ComponentInfo{com.dongbao.ygzj/com.dongbaosoft.ygzj.modules.main.activity.SplashActivity}" drawable="dongbao_ygzj" />
+	<!-- 小马模拟器 -->
+	<item component="ComponentInfo{com.ponyemu.main/com.ponyemu.main.activitys.AdLaunchActivity}" drawable="pony_emulator" />
+	<!-- 绚星云学习 -->
+	<item component="ComponentInfo{com.yxt.phoenix/com.yxt.phoenix.welcome.WelcomeActivity}" drawable="yunxuetang_xuanxing" />
+	<!-- 植物大战僵尸杂交版 -->
+	<item component="ComponentInfo{xvwugame.PlantsVsZombies/com.godot.game.GodotAppLauncher}" drawable="pvz_hybrid" />
+	<!-- 使命召唤手游 -->
+	<item component="ComponentInfo{com.tencent.tmgp.cod/com.codm.library.CODMPrivatePermissionActivity}" drawable="cod_mobile" />
+	<!-- 地铁跑酷 -->
+	<item component="ComponentInfo{com.kiloo.subwaysurf/com.ms.sdk.plugin.explain.ExplainActivity}" drawable="subway_surfers" />
+	<!-- 战双帕弥什 -->
+	<item component="ComponentInfo{com.kurogame.haru.hero/com.haru.herousdk.SplashActivity}" drawable="punishing_gray_raven" />
+	<!-- 月圆之夜 -->
+	<item component="ComponentInfo{com.ztgame.yyzy/com.ztgame.yyzy.AdapterNotchWithChannel}" drawable="night_of_the_full_moon" />
+	<!-- 重生细胞 -->
+	<item component="ComponentInfo{com.bilibili.deadcells.mobile/com.playdigious.deadcells.mobile.DeadCells}" drawable="dead_cells" />
+	<!-- Aura Player -->
+	<item component="ComponentInfo{btm.m.auraplayer/btm.m.auraplayer.MainActivity}" drawable="aura_player" />
+	<!-- Flamingo -->
+	<item component="ComponentInfo{yos.music.player/yos.music.player.MainActivity}" drawable="flamingo_music" />
+	<!-- Folia -->
+	<item component="ComponentInfo{top.izuna.foliamajor/top.izuna.foliamajor.MainActivity}" drawable="folia_app" />
+	<!-- MINO 4K -->
+	<item component="ComponentInfo{com.tool.electric.basic/com.whitelabel.app.MainActivity}" drawable="mino_4k" />
+	<!-- 全能视频下载器 -->
+	<item component="ComponentInfo{videoplayer.videodownloader.downloader/videoplayer.videodownloader.downloader.twelve.activity.SplashActivity}" drawable="all_video_downloader" />
+	<!-- 可可影视 -->
+	<item component="ComponentInfo{com.kkdyC1V260425.T210554/com.salmon.film.main.ui.SplashActivity}" drawable="keke_video" />
+	<!-- 音悦 -->
+	<item component="ComponentInfo{com.xuzly.hy.mc.app/com.xuzly.hy.mc.app.MainActivity}" drawable="yinyue_player" />
+	<!-- 全能播放 -->
+	<item component="ComponentInfo{com.langhuan.tv/com.langhuan.tv.icon.standard}" drawable="quanneng_player" />
+	<!-- 状态栏图标隐藏 -->
+	<item component="ComponentInfo{edu.wong/edu.wong.MainActivity}" drawable="statusbar_icon_hide" />
+	<!-- C16图标包 -->
+	<item component="ComponentInfo{com.panpandada.coloros16/com.panpandada.coloros16.MainActivity}" drawable="c16_iconpack" />
+	<!-- Flyme 几何 -->
+	<item component="ComponentInfo{com.flyme.jihe/com.template.iconpack.MainActivity}" drawable="flyme_jihe" />
+	<!-- Flyme轻影 -->
+	<item component="ComponentInfo{cn.ommiao.iconpack.flyme.qingying/cn.ommiao.iconpacktemplate.SplashActivity}" drawable="flyme_qingying" />
+	<!-- OriginOS7 精美光影深色 -->
+	<item component="ComponentInfo{com.originos.dark/com.template.iconpack.MainActivity}" drawable="originos7_dark" />
+	<!-- ReakmeUI 7 0 -->
+	<item component="ComponentInfo{com.panpandada.realmeui7/com.panpandada.realmeui7.MainActivity}" drawable="realmeui7_green" />
+	<!-- 平川美化 -->
+	<item component="ComponentInfo{com.iosicon.maker/com.iosicon.maker.HomeActivity}" drawable="pingchuan_beautify" />
+	<!-- 新液态玻璃 -->
+	<item component="ComponentInfo{com.panpandada.iosglass.free/com.panpandada.iosglass.free.MainActivity}" drawable="liquid_glass_pack" />
+	<!-- 魅族无界 -->
+	<item component="ComponentInfo{cn.ommiao.iconpack.flyme.infinity/cn.ommiao.iconpacktemplate.SplashActivity}" drawable="meizu_wujie_pack" />
+	<!-- 流光玻璃 -->
+	<item component="ComponentInfo{com.iconpack.liuguangboli/com.template.iconpack.MainActivity}" drawable="liuguang_glass_v2" />
+	<!-- HONOR 溯光 -->
+	<item component="ComponentInfo{com.honor.luminous/com.template.iconpack.MainActivity}" drawable="honor_luminous" />
+	<!-- NEXT 沉浸光感 -->
+	<item component="ComponentInfo{com.next.light/com.template.iconpack.MainActivity}" drawable="next_light_pack" />
+	<!-- TISAN -->
+	<item component="ComponentInfo{com.douerhao.tisan/cn.ommiao.iconpacktemplate.MainActivity}" drawable="tisan_iconpack" />
+	<!-- 全局高刷 -->
+	<item component="ComponentInfo{com.turkcell.bip/qshn.c11.refresh_rate.MainActivity}" drawable="global_high_refresh" />
+	<!-- 字体粗细调节 -->
+	<item component="ComponentInfo{fontweight.adjustment/fontweight.adjustment.MainActivity}" drawable="fontweight_adjust" />
+	<!-- 时序Pro -->
+	<item component="ComponentInfo{com.iconpacker.shixupro/com.template.iconpack.MainActivity}" drawable="shixu_pro_pack" />
+	<!-- 永恒 -->
+	<item component="ComponentInfo{fufufu.Kachung.fufu/cn.ommiao.iconpacktemplate.SplashActivity}" drawable="forever_iconpack" />
+	<!-- 花粉大 -->
+	<item component="ComponentInfo{cn.ommiao.iconpacktemplatj/cn.ommiao.iconpacktemplate.SplashActivity}" drawable="huafen_large_pack" />
+	<!-- 超无界 -->
+	<item component="ComponentInfo{cn.ommiao.iconpack.cwj/cn.ommiao.iconpacktemplate.SplashActivity}" drawable="chaowujie_pack" />
 
 </resources>
