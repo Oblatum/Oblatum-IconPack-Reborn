@@ -25,7 +25,7 @@ jobs:
       - uses: actions/checkout@v4
         with:
           repository: Oblatum/Blueprint
-          ref: ${{ vars.OBLATUM_BLUEPRINT_REF || '5c0fe2e0fc18f457000aa5444037b1567729c36d' }}
+          ref: ${{ vars.OBLATUM_BLUEPRINT_REF || '5cdcddc02cdfa1a2db72714159baabe33a9d5902' }}
           path: Blueprint
           persist-credentials: false
 
@@ -54,5 +54,11 @@ jobs:
       - name: Check mapping and variant planning
         run: |
           python3 -m unittest discover -s scripts/tests
-          ./gradlew -PoblatumPreview=true :app:testDebugUnitTest :Blueprint:library:testDebugUnitTest :app:assembleDebug
-          python3 scripts/icon_variants.py verify --tools "$ANDROID_HOME/build-tools/37.0.0" app/build/outputs/apk/debug/*.apk
+          ./gradlew -PoblatumPreview=true :app:testFullDebugUnitTest :app:testStoreDebugUnitTest :Blueprint:library:testFullDebugUnitTest :Blueprint:library:testStoreDebugUnitTest :app:assembleDebug
+          shopt -s nullglob
+          for apk in app/build/outputs/apk/*/debug/*.apk; do
+            python3 scripts/icon_variants.py verify --tools "$ANDROID_HOME/build-tools/37.0.0" "$apk"
+          done
+          for apk in app/build/outputs/apk/store/debug/*.apk; do
+            python3 scripts/verify_store_apk.py --tools "$ANDROID_HOME/build-tools/37.0.0" "$apk"
+          done

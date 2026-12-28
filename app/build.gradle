@@ -47,6 +47,21 @@ android {
         }
     }
 
+    flavorDimensions += 'channel'
+    productFlavors {
+        full {
+            dimension 'channel'
+            isDefault = true
+            buildConfigField("boolean", "ENABLE_SHORTCUT_SCAN", "true")
+            buildConfigField("boolean", "ENABLE_GOOGLE_BILLING", "true")
+        }
+        store {
+            dimension 'channel'
+            buildConfigField("boolean", "ENABLE_SHORTCUT_SCAN", "false")
+            buildConfigField("boolean", "ENABLE_GOOGLE_BILLING", "false")
+        }
+    }
+
     buildTypes {
         release {
             if (isPreview) signingConfig signingConfigs.debug

@@ -1,0 +1,11 @@
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <!-- Store channel: remove Google Play Billing & Licensing permissions (including transitive merges). -->
+    <uses-permission
+        android:name="com.android.vending.BILLING"
+        tools:node="remove" />
+    <uses-permission
+        android:name="com.android.vending.CHECK_LICENSE"
+        tools:node="remove" />
+</manifest>

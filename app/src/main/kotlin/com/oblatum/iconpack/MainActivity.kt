@@ -129,7 +129,7 @@ class MainActivity : BottomNavigationBlueprintActivity() {
         }
     }
 
-    override val billingEnabled = true
+    override val billingEnabled = BuildConfig.ENABLE_GOOGLE_BILLING
 
     override fun amazonInstallsEnabled(): Boolean = false
     override fun checkLPF(): Boolean = false
@@ -269,7 +269,11 @@ class MainActivity : BottomNavigationBlueprintActivity() {
                                 if (selected) vm.selectApp(app) else vm.deselectApp(app)
                             },
                             onToggleSelectAll = { triggerToggleSelectAll() },
-                            onScanShortcuts = { runHyperOsShortcutScan(allowHiddenMainFallback = false) },
+                            onScanShortcuts = if (BuildConfig.ENABLE_SHORTCUT_SCAN) {
+                                { runHyperOsShortcutScan(allowHiddenMainFallback = false) }
+                            } else {
+                                null
+                            },
                             onSendRequest = { triggerSendIconRequest() },
                             onOpenTemplates = { openTemplatesActivity() },
                             onOpenHelp = {
@@ -338,30 +342,32 @@ class MainActivity : BottomNavigationBlueprintActivity() {
             observeSelectedApps(this@MainActivity) { selected ->
                 updateShell { copy(selectedApps = selected) }
             }
-            observeShortcutScanRunning(this@MainActivity) { running ->
-                val wasScanning = scanningShortcuts
-                scanningShortcuts = running
-                val scanMessage = getString(BlueprintR.string.scanning_shortcuts_dialog)
-                if (running) {
-                    updateShell {
-                        copy(
-                            statusDialog = HyperOsDialogModel(
-                                title = getString(BlueprintR.string.scan_shortcuts),
-                                message = scanMessage,
-                                cancelable = false,
+            if (BuildConfig.ENABLE_SHORTCUT_SCAN) {
+                observeShortcutScanRunning(this@MainActivity) { running ->
+                    val wasScanning = scanningShortcuts
+                    scanningShortcuts = running
+                    val scanMessage = getString(BlueprintR.string.scanning_shortcuts_dialog)
+                    if (running) {
+                        updateShell {
+                            copy(
+                                statusDialog = HyperOsDialogModel(
+                                    title = getString(BlueprintR.string.scan_shortcuts),
+                                    message = scanMessage,
+                                    cancelable = false,
+                                )
                             )
-                        )
+                        }
+                    } else if (wasScanning &&
+                        shellState.statusDialog?.cancelable == false &&
+                        shellState.statusDialog?.message == scanMessage
+                    ) {
+                        updateShell { copy(statusDialog = null) }
                     }
-                } else if (wasScanning &&
-                    shellState.statusDialog?.cancelable == false &&
-                    shellState.statusDialog?.message == scanMessage
-                ) {
-                    updateShell { copy(statusDialog = null) }
                 }
-            }
-            observeShortcutScanSummary(this@MainActivity) { summary ->
-                scanningShortcuts = false
-                handleHyperOsShortcutScanSummary(summary)
+                observeShortcutScanSummary(this@MainActivity) { summary ->
+                    scanningShortcuts = false
+                    handleHyperOsShortcutScanSummary(summary)
+                }
             }
         }
     }
@@ -546,6 +552,7 @@ class MainActivity : BottomNavigationBlueprintActivity() {
     }
 
     private fun runHyperOsShortcutScan(allowHiddenMainFallback: Boolean) {
+        if (!BuildConfig.ENABLE_SHORTCUT_SCAN) return
         val vm = requestsViewModel ?: return
         if (scanningShortcuts || vm.isShortcutScanRunning) return
         vm.scanPinnedShortcuts(

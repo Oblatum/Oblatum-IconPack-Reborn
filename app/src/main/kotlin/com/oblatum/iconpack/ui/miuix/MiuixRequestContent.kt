@@ -70,7 +70,7 @@ internal fun MiuixRequestTabContent(
     listState: LazyListState = rememberLazyListState(),
     onToggleApp: (RequestApp, Boolean) -> Unit,
     onToggleSelectAll: () -> Unit,
-    onScanShortcuts: () -> Unit,
+    onScanShortcuts: (() -> Unit)? = null,
     onExtraChannelClick: (ExtraChannelItem) -> Unit,
 ) {
     val context = LocalContext.current
@@ -164,11 +164,13 @@ internal fun MiuixRequestTabContent(
                         horizontalArrangement = Arrangement.spacedBy(8.dp),
                         verticalAlignment = Alignment.CenterVertically,
                     ) {
-                        RequestActionChip(
-                            label = stringResource(BlueprintR.string.scan_shortcuts),
-                            enabled = true,
-                            onClick = onScanShortcuts,
-                        )
+                        if (onScanShortcuts != null) {
+                            RequestActionChip(
+                                label = stringResource(BlueprintR.string.scan_shortcuts),
+                                enabled = true,
+                                onClick = onScanShortcuts,
+                            )
+                        }
                         RequestActionChip(
                             label = stringResource(
                                 if (allSelected) R.string.hyperos_deselect_all
