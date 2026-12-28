@@ -141,6 +141,9 @@ class MainActivity : BottomNavigationBlueprintActivity() {
     override val useCustomContentShell: Boolean
         get() = useHyperOsShell
 
+    override val allowInstalledAppsScan: Boolean
+        get() = IconUpdates.consent(this)
+
     override val homeFragment: HomeFragment?
         get() = if (useHyperOsShell) null else super.homeFragment
 
@@ -185,8 +188,15 @@ class MainActivity : BottomNavigationBlueprintActivity() {
             privacyPolicyDialog = showPrivacyPolicy(useHyperOs = useHyperOsShell) {
                 privacyPolicyDialog = null
                 getSharedPreferences("privacy", MODE_PRIVATE).edit { putBoolean("agree", true) }
+                refreshInstalledAppsAfterConsent()
                 if (useHyperOsShell) {
-                    updateShell { copy(showSystemStylesEntry = true) }
+                    updateShell {
+                        copy(
+                            showSystemStylesEntry = true,
+                            launchers = Launcher.getSupportedLaunchers(this@MainActivity),
+                            defaultLauncher = currentDefaultLauncher,
+                        )
+                    }
                     refreshActiveIconSystem()
                 }
             }
@@ -218,13 +228,14 @@ class MainActivity : BottomNavigationBlueprintActivity() {
         enableEdgeToEdge()
         onBackPressedDispatcher.addCallback(this, hyperOsBackCallback)
 
+        val consented = IconUpdates.consent(this@MainActivity)
         updateShell {
             copy(
                 selectedTab = initialTab,
-                showSystemStylesEntry = IconUpdates.consent(this@MainActivity),
+                showSystemStylesEntry = consented,
                 iconShapeIndex = blueprintPreferences.iconShape,
-                launchers = Launcher.getSupportedLaunchers(this@MainActivity),
-                defaultLauncher = currentDefaultLauncher,
+                launchers = if (consented) Launcher.getSupportedLaunchers(this@MainActivity) else emptyList(),
+                defaultLauncher = if (consented) currentDefaultLauncher else null,
                 animationsEnabled = preferences.animationsEnabled,
                 fullResPreviews = preferences.shouldLoadFullResPictures,
                 showChangelog = initialShowChangelog,
@@ -545,12 +556,6 @@ class MainActivity : BottomNavigationBlueprintActivity() {
         updateShell { copy(activeSystem = active) }
     }
 
-    override fun onWallpaperPermissionGranted() {
-        if (useHyperOsShell) {
-            refreshHyperOsWallpaperAsync()
-        }
-    }
-
     private fun runHyperOsShortcutScan(allowHiddenMainFallback: Boolean) {
         if (!BuildConfig.ENABLE_SHORTCUT_SCAN) return
         val vm = requestsViewModel ?: return
@@ -790,11 +795,12 @@ class MainActivity : BottomNavigationBlueprintActivity() {
         }
 
         if (useHyperOsShell) {
+            val consented = IconUpdates.consent(this@MainActivity)
             updateShell {
                 copy(
-                    launchers = Launcher.getSupportedLaunchers(this@MainActivity),
-                    defaultLauncher = currentDefaultLauncher,
-                    showSystemStylesEntry = IconUpdates.consent(this@MainActivity),
+                    launchers = if (consented) Launcher.getSupportedLaunchers(this@MainActivity) else emptyList(),
+                    defaultLauncher = if (consented) currentDefaultLauncher else null,
+                    showSystemStylesEntry = consented,
                     iconShapeIndex = blueprintPreferences.iconShape,
                     animationsEnabled = preferences.animationsEnabled,
                     fullResPreviews = preferences.shouldLoadFullResPictures,

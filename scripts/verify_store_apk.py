@@ -12,6 +12,9 @@ from pathlib import Path
 FORBIDDEN_PERMISSIONS = (
     "com.android.vending.BILLING",
     "com.android.vending.CHECK_LICENSE",
+    "android.permission.WRITE_EXTERNAL_STORAGE",
+    "android.permission.READ_EXTERNAL_STORAGE",
+    "android.permission.WRITE_SETTINGS",
 )
 
 FORBIDDEN_DEX_TOKENS = (
