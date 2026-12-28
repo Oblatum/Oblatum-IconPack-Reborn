@@ -38,7 +38,20 @@ jobs:
           cache: gradle
 
       - name: Prepare Android SDK
-        run: sdkmanager 'platforms;android-37.0' 'platforms;android-37.2' 'build-tools;37.0.0'
+        run: |
+          SDK_ROOT="${ANDROID_HOME:-${ANDROID_SDK_ROOT:-/usr/local/lib/android/sdk}}"
+          SDKMANAGER="${SDK_ROOT}/cmdline-tools/latest/bin/sdkmanager"
+          if [ ! -x "$SDKMANAGER" ]; then
+            SDKMANAGER="$(find "${SDK_ROOT}/cmdline-tools" -maxdepth 3 -name sdkmanager \( -type f -o -type l \) -perm /111 2>/dev/null | head -n 1)"
+          fi
+          if [ -z "$SDKMANAGER" ]; then
+            SDKMANAGER="$(command -v sdkmanager)"
+          fi
+          if [ -z "${ANDROID_HOME:-}" ]; then
+            echo "ANDROID_HOME=$SDK_ROOT" >> "$GITHUB_ENV"
+          fi
+          yes | "$SDKMANAGER" --sdk_root="$SDK_ROOT" --licenses >/dev/null || true
+          "$SDKMANAGER" --sdk_root="$SDK_ROOT" 'platforms;android-37.0' 'platforms;android-37.2' 'build-tools;37.0.0'
 
       - name: Assemble branch preview
         if: env.RELEASE_BUILD != 'true'
@@ -61,7 +74,7 @@ jobs:
         run: |
           export OBLATUM_KEYSTORE="$(mktemp "$RUNNER_TEMP/oblatum.XXXXXXXX")"
           trap 'rm -f "$OBLATUM_KEYSTORE"' EXIT
-          printf '%s' "$KEYSTORE_BASE64" | base64 --decode > "$OBLATUM_KEYSTORE"
+          printf '%s' "$KEYSTORE_BASE64" | tr -d '[:space:]' | base64 --decode > "$OBLATUM_KEYSTORE"
           unset KEYSTORE_BASE64
           ./gradlew --no-daemon :app:assembleRelease
 
