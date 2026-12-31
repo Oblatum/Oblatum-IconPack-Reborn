@@ -47,6 +47,7 @@ import androidx.compose.ui.draw.drawWithCache
 import androidx.compose.ui.graphics.Brush
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.graphics.RectangleShape
+import androidx.compose.ui.graphics.graphicsLayer
 import androidx.compose.ui.platform.LocalDensity
 import androidx.compose.ui.platform.LocalWindowInfo
 import androidx.compose.ui.res.stringResource
@@ -432,37 +433,38 @@ private fun SystemPresetCard(
     }
 
     if (isPaper) {
-        // Signature Oblatum stacked laminated accent peek edge animating smoothly on selection
+        // Signature Oblatum stacked laminated accent peek edge animating strictly on GPU
+        // (fixed 5.5.dp top reservation -> zero per-frame LazyColumn relayout!)
+        val motionEnabled = LocalOblatumMotionConfig.current.enabled
         val peekShape = remember { OblatumSquircleShape(16.dp, topOnly = true) }
         val accentFill = if (dark) OblatumPaperPalette.DarkPrimaryFill else colors.primary
         val sandblast = remember(accentFill) { OblatumColorMath.resolveAutoSandblast(accentFill, mix = 0.72) }
         val riceAlpha = remember(accentFill, dark) {
             OblatumColorMath.suggestRicePaperAlpha(accentFill, darkTheme = dark)
         }
-        val peekHeight by animateDpAsState(
-            targetValue = if (selected) 5.5.dp else 0.dp,
-            animationSpec = spring(
-                dampingRatio = Spring.DampingRatioNoBouncy,
-                stiffness = Spring.StiffnessMedium,
-            ),
-            label = "SystemPresetPeekHeight",
-        )
-        val safePeekHeight = peekHeight.coerceAtLeast(0.dp)
-        val peekAlpha by animateFloatAsState(
+        val peekProgress by animateFloatAsState(
             targetValue = if (selected) 1f else 0f,
-            animationSpec = tween(durationMillis = 160),
-            label = "SystemPresetPeekAlpha",
+            animationSpec = if (motionEnabled) {
+                spring(dampingRatio = 0.90f, stiffness = 560f)
+            } else {
+                tween(durationMillis = 0)
+            },
+            label = "SystemPresetPeekProgress",
         )
-        val safePeekAlpha = peekAlpha.coerceIn(0f, 1f)
-        Box(modifier = Modifier.fillMaxWidth().padding(top = safePeekHeight)) {
-            if (safePeekAlpha > 0.01f) {
+        val safeProgress = peekProgress.coerceIn(0f, 1f)
+        val peekMaxDp = 5.5.dp
+        val peekMaxPx = with(LocalDensity.current) { peekMaxDp.toPx() }
+        Box(modifier = Modifier.fillMaxWidth().padding(top = peekMaxDp)) {
+            if (safeProgress > 0.01f) {
                 Box(
                     modifier = Modifier
                         .fillMaxWidth()
                         .padding(horizontal = 18.dp)
                         .height(22.dp)
-                        .offset(y = -safePeekHeight)
-                        .alpha(safePeekAlpha)
+                        .graphicsLayer {
+                            translationY = -peekMaxPx * safeProgress
+                            alpha = safeProgress
+                        }
                         .clip(peekShape)
                         .drawWithCache {
                             val grad = Brush.verticalGradient(listOf(sandblast.baseColor, sandblast.targetColor))

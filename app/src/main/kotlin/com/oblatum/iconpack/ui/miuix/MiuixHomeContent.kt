@@ -5,6 +5,7 @@ import android.widget.ImageView
 import androidx.compose.animation.Crossfade
 import androidx.compose.animation.core.tween
 import androidx.compose.foundation.BorderStroke
+import androidx.compose.foundation.Image
 import androidx.compose.foundation.ScrollState
 import androidx.compose.foundation.background
 import androidx.compose.foundation.border
@@ -32,18 +33,29 @@ import androidx.compose.foundation.shape.CircleShape
 import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.foundation.verticalScroll
 import androidx.compose.runtime.Composable
+import androidx.compose.runtime.getValue
+import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.remember
+import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.clip
 import androidx.compose.ui.draw.clipToBounds
 import androidx.compose.ui.draw.drawWithCache
+import androidx.compose.ui.geometry.Rect
 import androidx.compose.ui.graphics.Brush
 import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.graphics.graphicsLayer
+import androidx.compose.ui.layout.ContentScale
+import androidx.compose.ui.layout.boundsInWindow
+import androidx.compose.ui.layout.onGloballyPositioned
 import androidx.compose.ui.platform.LocalConfiguration
 import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.res.booleanResource
+import androidx.compose.ui.res.painterResource
 import androidx.compose.ui.res.stringResource
+import androidx.compose.ui.semantics.Role
+import androidx.compose.ui.semantics.clearAndSetSemantics
 import androidx.compose.ui.semantics.contentDescription
 import androidx.compose.ui.semantics.semantics
 import androidx.compose.ui.text.font.FontWeight
@@ -53,10 +65,13 @@ import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 import androidx.compose.ui.viewinterop.AndroidView
 import com.oblatum.iconpack.R
+import com.oblatum.iconpack.ui.community.OblatumDonateConfig
 import com.oblatum.iconpack.variants.label
 import dev.jahir.blueprint.R as BlueprintR
 import dev.jahir.blueprint.data.models.AdaptationCoverage
 import dev.jahir.blueprint.data.models.ChangelogRelease
+import dev.jahir.blueprint.data.models.HomeCommunityItem
+import dev.jahir.blueprint.data.models.HomeCommunitySection
 import dev.jahir.blueprint.data.models.ICON_CATEGORY_RECENT
 import dev.jahir.blueprint.data.models.Icon
 import dev.jahir.blueprint.data.models.IconSystem
@@ -67,6 +82,7 @@ import dev.jahir.blueprint.extensions.drawableRes
 import dev.jahir.frames.R as FramesR
 import java.text.NumberFormat
 import top.yukonga.miuix.kmp.basic.HorizontalDivider
+import top.yukonga.miuix.kmp.basic.Icon as MiuixIcon
 import top.yukonga.miuix.kmp.basic.Text
 import top.yukonga.miuix.kmp.icon.MiuixIcons
 import top.yukonga.miuix.kmp.icon.symbol.ChevronForward
@@ -87,13 +103,16 @@ internal fun MiuixHomeContent(
     showSystemStylesEntry: Boolean,
     defaultLauncher: Launcher?,
     installedApplyTarget: Launcher? = null,
+    communitySection: HomeCommunitySection = HomeCommunitySection(),
+    donateConfig: OblatumDonateConfig? = null,
     shapeIndex: Int,
     animationsEnabled: Boolean,
     contentPadding: PaddingValues = PaddingValues(0.dp),
     bottomExtraPadding: Dp,
     scrollState: ScrollState = rememberScrollState(),
+    hiddenSourceIconResId: Int = 0,
     onShufflePreview: () -> Unit,
-    onIconClick: (Icon) -> Unit,
+    onIconClick: (Icon, Rect?) -> Unit,
     onOpenCategory: (IconsCategory) -> Unit,
     onOpenChangelog: () -> Unit,
     onOpenSystemStyles: () -> Unit,
@@ -101,6 +120,8 @@ internal fun MiuixHomeContent(
     onOpenRequest: () -> Unit = {},
     onQuickApply: () -> Unit,
     onApplyLauncher: (Launcher) -> Unit = {},
+    onCommunityItemClick: (HomeCommunityItem) -> Unit = {},
+    onOpenDonate: () -> Unit = {},
 ) {
     val context = LocalContext.current
     val palette = MiuixTheme.colorScheme
@@ -160,7 +181,7 @@ internal fun MiuixHomeContent(
                     shapeIndex = shapeIndex,
                     animationsEnabled = animationsEnabled,
                     onShuffle = onShufflePreview,
-                    onIconClick = onIconClick,
+                    onIconClick = { icon -> onIconClick(icon, null) },
                 )
             }
 
@@ -265,11 +286,16 @@ internal fun MiuixHomeContent(
                                 items = recentIcons,
                                 key = { "${it.resId}_${it.name}" },
                             ) { icon ->
+                                var iconBounds by remember(icon.resId) { mutableStateOf<Rect?>(null) }
                                 Box(
                                     modifier = Modifier
                                         .size(56.dp)
+                                        .onGloballyPositioned { iconBounds = it.boundsInWindow() }
+                                        .graphicsLayer {
+                                            alpha = if (hiddenSourceIconResId == icon.resId) 0f else 1f
+                                        }
                                         .clip(RoundedCornerShape(14.dp))
-                                        .clickable { onIconClick(icon) },
+                                        .clickable { onIconClick(icon, iconBounds) },
                                     contentAlignment = Alignment.Center,
                                 ) {
                                     PackIconImage(
@@ -303,6 +329,275 @@ internal fun MiuixHomeContent(
                         onClick = onOpenChangelog,
                     )
                 }
+            }
+
+            // 5. Official Community section (configurable image + text + URL, 2-col with odd full-span)
+            if (communitySection.isNotEmpty) {
+                HomeCommunityBlock(
+                    section = communitySection,
+                    onItemClick = onCommunityItemClick,
+                )
+            }
+
+            // 6. Support / Donate entry card (opens dual WeChat / Alipay QR sheet)
+            if (donateConfig != null && donateConfig.isAvailable) {
+                HomeDonateEntryCard(
+                    config = donateConfig,
+                    onClick = onOpenDonate,
+                )
+            }
+        }
+    }
+}
+
+@Composable
+private fun HomeCommunityBlock(
+    section: HomeCommunitySection,
+    onItemClick: (HomeCommunityItem) -> Unit,
+) {
+    val palette = MiuixTheme.colorScheme
+    val rows = remember(section.items) { section.items.chunked(2) }
+    Column(
+        modifier = Modifier.fillMaxWidth(),
+        verticalArrangement = Arrangement.spacedBy(10.dp),
+    ) {
+        if (section.title.isNotBlank()) {
+            Text(
+                text = section.title,
+                style = MiuixTheme.textStyles.footnote1,
+                fontWeight = FontWeight.SemiBold,
+                color = palette.onSurfaceVariantSummary,
+                maxLines = 1,
+                overflow = TextOverflow.Ellipsis,
+                modifier = Modifier.padding(start = 6.dp, top = 2.dp),
+            )
+        }
+        rows.forEach { rowItems ->
+            Row(
+                modifier = Modifier.fillMaxWidth(),
+                horizontalArrangement = Arrangement.spacedBy(12.dp),
+            ) {
+                rowItems.forEach { item ->
+                    HomeCommunityTile(
+                        item = item,
+                        onClick = { onItemClick(item) },
+                        modifier = Modifier.weight(1f),
+                    )
+                }
+            }
+        }
+    }
+}
+
+@Composable
+private fun HomeCommunityTile(
+    item: HomeCommunityItem,
+    onClick: () -> Unit,
+    modifier: Modifier = Modifier,
+) {
+    val palette = MiuixTheme.colorScheme
+    val isPaper = LocalAppStyle.current == AppStyle.OBLATUM_PAPER
+    val photoClipShape = remember(isPaper) {
+        if (isPaper) OblatumSquircleShape(10.dp) else RoundedCornerShape(10.dp)
+    }
+    OblatumSurfaceCard(
+        modifier = modifier,
+        cornerRadius = HyperOsTokens.CardCornerRadius,
+        raised = true,
+    ) {
+        Box(
+            modifier = Modifier
+                .fillMaxWidth()
+                .clickable(role = Role.Button, onClick = onClick),
+        ) {
+            Row(
+                modifier = Modifier
+                    .fillMaxWidth()
+                    .padding(start = 12.dp, end = 11.dp, top = 12.dp, bottom = 12.dp),
+                verticalAlignment = Alignment.CenterVertically,
+                horizontalArrangement = Arrangement.spacedBy(9.dp),
+            ) {
+                if (item.imageResId != 0) {
+                    val imgModifier = Modifier
+                        .size(34.dp)
+                        .then(if (item.isPhoto) Modifier.clip(photoClipShape) else Modifier)
+                    AndroidView(
+                        factory = { ctx ->
+                            ImageView(ctx).apply {
+                                scaleType = if (item.isPhoto) {
+                                    ImageView.ScaleType.CENTER_CROP
+                                } else {
+                                    ImageView.ScaleType.FIT_CENTER
+                                }
+                            }
+                        },
+                        modifier = imgModifier,
+                        update = { view ->
+                            val desiredScale = if (item.isPhoto) {
+                                ImageView.ScaleType.CENTER_CROP
+                            } else {
+                                ImageView.ScaleType.FIT_CENTER
+                            }
+                            if (view.scaleType != desiredScale) view.scaleType = desiredScale
+                            if (view.tag != item.imageResId) {
+                                view.tag = item.imageResId
+                                view.setImageResource(item.imageResId)
+                            }
+                        },
+                    )
+                }
+                Column(
+                    modifier = Modifier.weight(1f),
+                    verticalArrangement = Arrangement.spacedBy(2.dp),
+                ) {
+                    Text(
+                        text = item.title,
+                        style = MiuixTheme.textStyles.body2.copy(
+                            fontSize = 13.5.sp,
+                            lineHeight = 17.sp,
+                        ),
+                        fontWeight = FontWeight.SemiBold,
+                        color = palette.onSurface,
+                        maxLines = 1,
+                        overflow = TextOverflow.Ellipsis,
+                        modifier = Modifier.padding(end = 14.dp),
+                    )
+                    if (item.subtitle.isNotBlank()) {
+                        Text(
+                            text = item.subtitle,
+                            style = MiuixTheme.textStyles.footnote2,
+                            color = palette.onSurfaceVariantSummary,
+                            maxLines = 1,
+                            overflow = TextOverflow.Ellipsis,
+                        )
+                    }
+                }
+            }
+            MiuixIcon(
+                painter = painterResource(R.drawable.ic_oblatum_external_link),
+                contentDescription = null,
+                modifier = Modifier
+                    .align(Alignment.TopEnd)
+                    .padding(top = 10.dp, end = 10.dp)
+                    .size(11.dp),
+                tint = palette.onSurfaceVariantSummary.copy(alpha = 0.58f),
+            )
+        }
+    }
+}
+
+@Composable
+private fun HomeDonateEntryCard(
+    config: OblatumDonateConfig,
+    onClick: () -> Unit,
+) {
+    val palette = MiuixTheme.colorScheme
+    val isPaper = LocalAppStyle.current == AppStyle.OBLATUM_PAPER
+    val dark = LocalOblatumDark.current
+    val emblemShape = remember(isPaper) {
+        if (isPaper) OblatumSquircleShape(13.dp) else RoundedCornerShape(13.dp)
+    }
+    val emblemBg = when {
+        isPaper && dark -> Color(0xFF342A1E)
+        isPaper -> Color(0xFFF4EAD9)
+        else -> palette.primaryContainer
+    }
+    val emblemTint = when {
+        isPaper && dark -> Color(0xFFE0A95C)
+        isPaper -> Color(0xFF9A5B13)
+        else -> palette.primary
+    }
+    val badges = remember(config.channels) {
+        config.channels.mapNotNull { ch -> ch.badgeIconResId.takeIf { it != 0 } }.take(2)
+    }
+
+    OblatumSurfaceCard(
+        modifier = Modifier.fillMaxWidth(),
+        cornerRadius = HyperOsTokens.CardCornerRadius,
+        raised = true,
+    ) {
+        Row(
+            modifier = Modifier
+                .fillMaxWidth()
+                .clickable(role = Role.Button, onClick = onClick)
+                .padding(start = 15.dp, end = 14.dp, top = 13.dp, bottom = 13.dp),
+            verticalAlignment = Alignment.CenterVertically,
+            horizontalArrangement = Arrangement.spacedBy(12.dp),
+        ) {
+            Box(
+                modifier = Modifier
+                    .size(40.dp)
+                    .clip(emblemShape)
+                    .background(emblemBg),
+                contentAlignment = Alignment.Center,
+            ) {
+                MiuixIcon(
+                    painter = painterResource(R.drawable.ic_oblatum_coffee),
+                    contentDescription = null,
+                    modifier = Modifier.size(20.dp),
+                    tint = emblemTint,
+                )
+            }
+            Column(
+                modifier = Modifier.weight(1f),
+                verticalArrangement = Arrangement.spacedBy(2.dp),
+            ) {
+                Text(
+                    text = config.cardTitle,
+                    style = MiuixTheme.textStyles.headline1,
+                    fontWeight = FontWeight.SemiBold,
+                    color = palette.onSurface,
+                    maxLines = 1,
+                    overflow = TextOverflow.Ellipsis,
+                )
+                if (config.cardSubtitle.isNotBlank()) {
+                    Text(
+                        text = config.cardSubtitle,
+                        style = MiuixTheme.textStyles.footnote1,
+                        color = palette.onSurfaceVariantSummary,
+                        maxLines = 1,
+                        overflow = TextOverflow.Ellipsis,
+                    )
+                }
+            }
+            if (badges.isNotEmpty()) {
+                Row(
+                    verticalAlignment = Alignment.CenterVertically,
+                    horizontalArrangement = Arrangement.spacedBy(5.dp),
+                ) {
+                    badges.forEach { badgeRes ->
+                        AndroidView(
+                            factory = { ctx ->
+                                ImageView(ctx).apply { scaleType = ImageView.ScaleType.FIT_CENTER }
+                            },
+                            modifier = Modifier.size(21.dp),
+                            update = { view ->
+                                if (view.tag != badgeRes) {
+                                    view.tag = badgeRes
+                                    view.setImageResource(badgeRes)
+                                }
+                            },
+                        )
+                    }
+                }
+            }
+            if (isPaper && config.cardActionLabel.isNotBlank()) {
+                OblatumSurfacePill(
+                    text = config.cardActionLabel,
+                    onClick = onClick,
+                    horizontalPadding = 14.dp,
+                    verticalPadding = 6.dp,
+                    textStyle = MiuixTheme.textStyles.footnote1,
+                    fontWeight = FontWeight.SemiBold,
+                    modifier = Modifier.clearAndSetSemantics {},
+                )
+            } else {
+                Symbol(
+                    symbol = MiuixIcons.Symbol.ChevronForward,
+                    contentDescription = null,
+                    modifier = Modifier.size(15.dp),
+                    tint = palette.onSurfaceVariantSummary,
+                )
             }
         }
     }
@@ -791,3 +1086,4 @@ private fun HomeDesktopHero(
         }
     }
 }
+

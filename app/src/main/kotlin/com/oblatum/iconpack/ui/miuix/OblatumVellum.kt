@@ -18,6 +18,8 @@ import androidx.compose.animation.fadeIn
 import androidx.compose.animation.fadeOut
 import androidx.compose.foundation.background
 import androidx.compose.foundation.clickable
+import androidx.compose.foundation.gestures.awaitEachGesture
+import androidx.compose.foundation.gestures.awaitFirstDown
 import androidx.compose.foundation.interaction.MutableInteractionSource
 import androidx.compose.foundation.interaction.collectIsPressedAsState
 import androidx.compose.foundation.layout.Arrangement
@@ -51,8 +53,10 @@ import androidx.compose.foundation.verticalScroll
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.LaunchedEffect
 import androidx.compose.runtime.getValue
+import androidx.compose.runtime.mutableFloatStateOf
 import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.remember
+import androidx.compose.runtime.rememberCoroutineScope
 import androidx.compose.runtime.rememberUpdatedState
 import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
@@ -79,6 +83,8 @@ import androidx.compose.ui.graphics.drawscope.Stroke
 import androidx.compose.ui.graphics.graphicsLayer
 import androidx.compose.ui.graphics.vector.ImageVector
 import androidx.compose.ui.hapticfeedback.HapticFeedbackType
+import androidx.compose.ui.input.pointer.pointerInput
+import androidx.compose.ui.input.pointer.positionChange
 import androidx.compose.ui.layout.Layout
 import androidx.compose.ui.layout.boundsInWindow
 import androidx.compose.ui.layout.onGloballyPositioned
@@ -106,6 +112,11 @@ import androidx.compose.ui.unit.LayoutDirection
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.roundToIntRect
 import androidx.compose.ui.unit.sp
+import kotlin.math.abs
+import kotlin.math.roundToInt
+import kotlinx.coroutines.Job
+import kotlinx.coroutines.delay
+import kotlinx.coroutines.launch
 import top.yukonga.miuix.kmp.basic.BasicComponent
 import top.yukonga.miuix.kmp.basic.Card
 import top.yukonga.miuix.kmp.basic.CardColors
@@ -167,7 +178,7 @@ internal class OblatumSquircleShape(
  * Builds the exact contour Path (matching Miuix's G2 squircle or true circular pill) inset cleanly
  * by [insetPx] so edge lighting follows the clipped boundary with zero circular-vs-squircle gap.
  */
-private fun buildOblatumPath(
+internal fun buildOblatumPath(
     width: Float,
     height: Float,
     cornerRadiusPx: Float,
@@ -224,7 +235,7 @@ private fun buildOblatumPath(
  * soft overhead top breath -> clean zero-glare sides -> feather-thin bottom die-cut paper core.
  * Strictly zero circular-vs-squircle artifacts and zero wireframe box look.
  */
-private fun DrawScope.drawCutPaperEdge(
+internal fun DrawScope.drawCutPaperEdge(
     path: Path,
     cornerRadiusPx: Float,
     topColor: Color,
@@ -1984,37 +1995,52 @@ internal fun OblatumVellumTopAppBar(
     actions: @Composable RowScope.() -> Unit = {},
     bottomContent: @Composable () -> Unit = {},
 ) {
+    val motionEnabled = LocalOblatumMotionConfig.current.enabled
     val presence by animateFloatAsState(
         targetValue = if (isContentScrolled) 1f else 0f,
-        animationSpec = tween(durationMillis = 200),
+        animationSpec = if (motionEnabled) tween(durationMillis = 180) else OblatumMotionSpecs.Instant,
         label = "OblatumTopBarVellumPresence",
     )
 
-    TopAppBar(
-        title = title,
-        modifier = Modifier.oblatumVellumSurface(
-            backdrop = backdrop,
-            shape = RectangleShape,
-            cornerRadius = 0.dp,
-            isCircleOrPill = false,
-            topOnly = true,
-            progressive = true,
-            presence = presence,
-            drawContour = false,
-        ),
-        expandable = !compact,
-        color = Color.Transparent,
-        navigationIcon = navigationIcon,
-        actions = actions,
-        scrollBehavior = scrollBehavior,
-        bottomContent = bottomContent,
-    )
+    // Keep progressive backdrop static (presence = 1f) and fade strictly on GPU alpha ->
+    // ZERO per-frame 3-pass AndroidRenderEffect rebuilds during scroll start!
+    Box(modifier = Modifier.fillMaxWidth()) {
+        if (presence > 0.005f) {
+            Box(
+                modifier = Modifier
+                    .matchParentSize()
+                    .graphicsLayer { alpha = presence }
+                    .oblatumVellumSurface(
+                        backdrop = backdrop,
+                        shape = RectangleShape,
+                        cornerRadius = 0.dp,
+                        isCircleOrPill = false,
+                        topOnly = true,
+                        progressive = true,
+                        presence = 1f,
+                        drawContour = false,
+                    ),
+            )
+        }
+        TopAppBar(
+            title = title,
+            expandable = !compact,
+            color = Color.Transparent,
+            navigationIcon = navigationIcon,
+            actions = actions,
+            scrollBehavior = scrollBehavior,
+            bottomContent = bottomContent,
+        )
+    }
 }
 
 /**
- * Floating Translucent Rice Paper Dock (`<ob-dock material="rice">` parity):
- * Matte 360° organic-pulp translucent Xuan tray underneath, with a spring-gliding solid raised
- * cotton cardstock pill riding cleanly on top ("糯米纸在下，实体卡纸在上").
+ * Floating Translucent Rice Paper Dock (`<ob-dock material="rice">` parity) with Law-2
+ * `IDLE -> PENDING_TAP -> SCRUBBING` material lift:
+ * - Tap (`< 130ms` & `<= 6dp`): ZERO lift, crisp solid cotton glide on GPU `graphicsLayer`
+ * - Horizontal drag (`> 6dp`) or hold (`>= 130ms`): capsule detaches ABOVE the tab labels and
+ *   transitions into a pure zero-backdrop translucent Xuan fiber sheet (`pulpMaskShader`, <0.15ms,
+ *   API 24-37 unified, zero 3rd `drawBackdrop`) so tab icons & labels remain softly readable through paper.
  */
 @Composable
 internal fun OblatumVellumDock(
@@ -2025,6 +2051,10 @@ internal fun OblatumVellumDock(
     modifier: Modifier = Modifier,
 ) {
     val dark = LocalOblatumDark.current
+    val motionEnabled = LocalOblatumMotionConfig.current.enabled
+    val density = LocalDensity.current
+    val haptic = LocalHapticFeedback.current
+    val scope = rememberCoroutineScope()
     val selectedIndex = tabs.indexOf(selectedTab).coerceAtLeast(0)
     val baseInk = if (dark) Color.White else Color.Black
     val selectedTint = baseInk
@@ -2034,6 +2064,36 @@ internal fun OblatumVellumDock(
     val pillTopHi = if (dark) Color(0x1EE0E6F2) else Color(0xE0FFFFFF)
     val pillBottomCore = if (dark) OblatumPaperPalette.DarkSurfaceCore else OblatumPaperPalette.LightSurfaceCore
     val pillShadow = if (dark) OblatumPaperPalette.DarkVellumShadow else Color(0x1811161E)
+
+    val liftedFill = if (dark) Color(0x8A21242C) else Color(0x7AFBF9F4)
+    val liftedEdge = if (dark) Color(0x38CEDAF0) else Color(0xE0FFFFFF)
+    val liftedCore = if (dark) Color(0xC706090E) else Color(0x9EA8A092)
+    val pulpBrush = remember(density.density) {
+        ShaderBrush(OblatumPaperTextures.pulpMaskShader(PulpDensity.FINE, density.density))
+    }
+
+    val posAnim = remember { Animatable(selectedIndex.toFloat()) }
+    val liftAnim = remember { Animatable(0f) }
+    val skewAnim = remember { Animatable(0f) }
+    var isScrubbing by remember { mutableStateOf(false) }
+    val dragPosState = remember { androidx.compose.runtime.mutableFloatStateOf(selectedIndex.toFloat()) }
+    val dragSkewState = remember { androidx.compose.runtime.mutableFloatStateOf(0f) }
+
+    val latestTabs by rememberUpdatedState(tabs)
+    val latestSelectedIndex by rememberUpdatedState(selectedIndex)
+    val latestOnSelectTab by rememberUpdatedState(onSelectTab)
+    val latestMotionEnabled by rememberUpdatedState(motionEnabled)
+
+    LaunchedEffect(selectedIndex, motionEnabled) {
+        if (!isScrubbing) {
+            dragPosState.floatValue = selectedIndex.toFloat()
+            if (motionEnabled) {
+                posAnim.animateTo(selectedIndex.toFloat(), OblatumMotionSpecs.TapCrisp)
+            } else {
+                posAnim.snapTo(selectedIndex.toFloat())
+            }
+        }
+    }
 
     Box(
         modifier = modifier
@@ -2052,91 +2112,250 @@ internal fun OblatumVellumDock(
         BoxWithConstraints(modifier = Modifier.fillMaxSize()) {
             val count = tabs.size.coerceAtLeast(1)
             val slotWidth = maxWidth / count
-            val indicatorOffset by animateDpAsState(
-                targetValue = slotWidth * selectedIndex,
-                animationSpec = spring(dampingRatio = 0.78f, stiffness = 420f),
-                label = "OblatumDockPillOffset",
-            )
+            val slotWidthPx = with(density) { slotWidth.toPx() }.coerceAtLeast(1f)
+            val slopPx = with(density) { 6.dp.toPx() }
+            val liftYPx = with(density) { 3.dp.toPx() }
 
-            // Raised solid cotton cardstock active capsule ("实体卡纸在上")
             Box(
                 modifier = Modifier
-                    .offset(x = indicatorOffset)
-                    .width(slotWidth)
-                    .fillMaxHeight()
-                    .shadow(
-                        elevation = 3.dp,
-                        shape = CircleShape,
-                        clip = false,
-                        ambientColor = pillShadow,
-                        spotColor = pillShadow,
-                    )
-                    .clip(CircleShape)
-                    .background(pillFill)
-                    .drawWithCache {
-                        val strokePx = 0.75.dp.toPx()
-                        val pillRadiusPx = size.height * 0.5f
-                        val edgePath = buildOblatumPath(
-                            width = size.width,
-                            height = size.height,
-                            cornerRadiusPx = pillRadiusPx,
-                            isCircleOrPill = true,
-                            insetPx = strokePx * 0.5f,
-                        )
-                        onDrawWithContent {
-                            drawContent()
-                            drawCutPaperEdge(
-                                path = edgePath,
-                                cornerRadiusPx = pillRadiusPx,
-                                topColor = pillTopHi,
-                                sideColor = Color.Transparent,
-                                bottomColor = pillBottomCore,
-                                strokeWidthPx = strokePx,
-                            )
+                    .fillMaxSize()
+                    .pointerInput(count, slotWidthPx) {
+                        awaitEachGesture {
+                            val down = awaitFirstDown(requireUnconsumed = false)
+                            val startX = down.position.x
+                            val hitIdx = (startX / slotWidthPx).toInt().coerceIn(0, count - 1)
+                            var scrubbing = false
+                            var lastX = startX
+                            var lastT = down.uptimeMillis
+                            var velX = 0f
+                            var lastHoverTab = latestSelectedIndex
+
+                            var holdJob: Job? = if (latestMotionEnabled) {
+                                scope.launch {
+                                    delay(130L)
+                                    dragPosState.floatValue = posAnim.value
+                                    dragSkewState.floatValue = 0f
+                                    scrubbing = true
+                                    isScrubbing = true
+                                    haptic.performHapticFeedback(HapticFeedbackType.TextHandleMove)
+                                    liftAnim.animateTo(1f, OblatumMotionSpecs.XuanLift)
+                                }
+                            } else {
+                                null
+                            }
+
+                            try {
+                                while (true) {
+                                    val event = awaitPointerEvent()
+                                    val change = event.changes.firstOrNull { it.id == down.id } ?: break
+                                    if (!change.pressed) {
+                                        holdJob?.cancel()
+                                        if (scrubbing) {
+                                            val curPos = dragPosState.floatValue
+                                            val curSkew = dragSkewState.floatValue
+                                            val finalIdx = (change.position.x / slotWidthPx)
+                                                .toInt()
+                                                .coerceIn(0, count - 1)
+                                            val velSlots = (velX / slotWidthPx).coerceIn(-10f, 10f)
+                                            scope.launch {
+                                                posAnim.snapTo(curPos)
+                                                skewAnim.snapTo(curSkew)
+                                                isScrubbing = false
+                                                launch { liftAnim.animateTo(0f, OblatumMotionSpecs.XuanLift) }
+                                                launch { skewAnim.animateTo(0f, OblatumMotionSpecs.XuanLift) }
+                                                posAnim.animateTo(
+                                                    finalIdx.toFloat(),
+                                                    OblatumMotionSpecs.TapCrisp,
+                                                    initialVelocity = velSlots,
+                                                )
+                                            }
+                                            latestTabs.getOrNull(finalIdx)?.let { latestOnSelectTab(it) }
+                                        } else {
+                                            // Pure crisp TAP: zero lift, zero translucency flicker!
+                                            haptic.performHapticFeedback(HapticFeedbackType.TextHandleMove)
+                                            latestTabs.getOrNull(hitIdx)?.let { latestOnSelectTab(it) }
+                                        }
+                                        break
+                                    }
+
+                                    val dx = change.position.x - startX
+                                    if (!scrubbing && latestMotionEnabled && abs(dx) > slopPx) {
+                                        holdJob?.cancel()
+                                        dragPosState.floatValue = posAnim.value
+                                        dragSkewState.floatValue = 0f
+                                        scrubbing = true
+                                        isScrubbing = true
+                                        haptic.performHapticFeedback(HapticFeedbackType.TextHandleMove)
+                                        scope.launch { liftAnim.animateTo(1f, OblatumMotionSpecs.XuanLift) }
+                                    }
+
+                                    if (scrubbing) {
+                                        change.consume()
+                                        val now = change.uptimeMillis
+                                        val dt = ((now - lastT) / 1000f).coerceAtLeast(0.004f)
+                                        velX = 0.65f * velX + 0.35f * ((change.position.x - lastX) / dt)
+                                        lastX = change.position.x
+                                        lastT = now
+
+                                        var rawSlot = (change.position.x / slotWidthPx) - 0.5f
+                                        if (rawSlot < 0f) rawSlot = (rawSlot * 0.25f).coerceAtLeast(-0.08f)
+                                        val maxSlot = (count - 1).toFloat()
+                                        if (rawSlot > maxSlot) {
+                                            rawSlot = maxSlot + ((rawSlot - maxSlot) * 0.25f).coerceAtMost(0.08f)
+                                        }
+                                        dragPosState.floatValue = rawSlot
+                                        dragSkewState.floatValue = (velX * 0.0012f).coerceIn(-2.2f, 2.2f)
+                                        val nearest = rawSlot.roundToInt().coerceIn(0, count - 1)
+                                        if (nearest != lastHoverTab) {
+                                            lastHoverTab = nearest
+                                            haptic.performHapticFeedback(HapticFeedbackType.TextHandleMove)
+                                            latestTabs.getOrNull(nearest)?.let { latestOnSelectTab(it) }
+                                        }
+                                    }
+                                }
+                            } finally {
+                                holdJob?.cancel()
+                                if (scrubbing && isScrubbing) {
+                                    val curPos = dragPosState.floatValue
+                                    val curSkew = dragSkewState.floatValue
+                                    scope.launch {
+                                        posAnim.snapTo(curPos)
+                                        skewAnim.snapTo(curSkew)
+                                        isScrubbing = false
+                                        launch { liftAnim.animateTo(0f, OblatumMotionSpecs.XuanLift) }
+                                        launch { skewAnim.animateTo(0f, OblatumMotionSpecs.XuanLift) }
+                                        posAnim.animateTo(latestSelectedIndex.toFloat(), OblatumMotionSpecs.TapCrisp)
+                                    }
+                                }
+                            }
                         }
                     },
-            )
-
-            Row(
-                modifier = Modifier.fillMaxSize(),
-                verticalAlignment = Alignment.CenterVertically,
             ) {
-                tabs.forEachIndexed { index, tab ->
-                    val selected = index == selectedIndex
-                    val tint = if (selected) selectedTint else unselectedTint
-                    val label = stringResource(tab.labelRes)
-                    val interaction = remember { MutableInteractionSource() }
-                    Column(
+                // Layer 1 (Rest): Raised solid cotton cardstock active capsule riding purely on GPU!
+                Box(
+                    modifier = Modifier
+                        .graphicsLayer {
+                            val livePos = if (isScrubbing) dragPosState.floatValue else posAnim.value
+                            translationX = livePos * slotWidthPx
+                            val l = if (motionEnabled) liftAnim.value else 0f
+                            alpha = (1f - l * 1.45f).coerceIn(0f, 1f)
+                        }
+                        .width(slotWidth)
+                        .fillMaxHeight()
+                        .shadow(
+                            elevation = 3.dp,
+                            shape = CircleShape,
+                            clip = false,
+                            ambientColor = pillShadow,
+                            spotColor = pillShadow,
+                        )
+                        .clip(CircleShape)
+                        .background(pillFill)
+                        .drawWithCache {
+                            val strokePx = 0.75.dp.toPx()
+                            val pillRadiusPx = size.height * 0.5f
+                            val edgePath = buildOblatumPath(
+                                width = size.width,
+                                height = size.height,
+                                cornerRadiusPx = pillRadiusPx,
+                                isCircleOrPill = true,
+                                insetPx = strokePx * 0.5f,
+                            )
+                            onDrawWithContent {
+                                drawContent()
+                                drawCutPaperEdge(
+                                    path = edgePath,
+                                    cornerRadiusPx = pillRadiusPx,
+                                    topColor = pillTopHi,
+                                    sideColor = Color.Transparent,
+                                    bottomColor = pillBottomCore,
+                                    strokeWidthPx = strokePx,
+                                )
+                            }
+                        },
+                )
+
+                // Layer 2 (Middle): Tab icons & labels (readable THROUGH the lifted Xuan sheet during scrub!)
+                Row(
+                    modifier = Modifier.fillMaxSize(),
+                    verticalAlignment = Alignment.CenterVertically,
+                ) {
+                    tabs.forEachIndexed { index, tab ->
+                        val selected = index == selectedIndex
+                        val tint = if (selected) selectedTint else unselectedTint
+                        val label = stringResource(tab.labelRes)
+                        Column(
+                            modifier = Modifier
+                                .weight(1f)
+                                .fillMaxHeight()
+                                .clip(CircleShape)
+                                .semantics {
+                                    role = Role.Tab
+                                },
+                            horizontalAlignment = Alignment.CenterHorizontally,
+                            verticalArrangement = Arrangement.Center,
+                        ) {
+                            MiuixIcon(
+                                imageVector = ImageVector.vectorResource(tab.iconRes),
+                                contentDescription = label,
+                                modifier = Modifier.size(22.dp),
+                                tint = tint,
+                            )
+                            Text(
+                                text = label,
+                                fontSize = 10.5.sp,
+                                fontWeight = if (selected) FontWeight.SemiBold else FontWeight.Medium,
+                                color = tint,
+                                maxLines = 1,
+                                overflow = TextOverflow.Ellipsis,
+                                modifier = Modifier.padding(top = 2.dp),
+                            )
+                        }
+                    }
+                }
+
+                // Layer 3 (Top, ONLY visible during drag/hold): Zero-backdrop translucent Xuan fiber sheet!
+                if (motionEnabled) {
+                    Box(
                         modifier = Modifier
-                            .weight(1f)
+                            .graphicsLayer {
+                                val l = liftAnim.value.coerceIn(0f, 1f)
+                                val livePos = if (isScrubbing) dragPosState.floatValue else posAnim.value
+                                val liveSkew = if (isScrubbing) dragSkewState.floatValue else skewAnim.value
+                                translationX = livePos * slotWidthPx
+                                translationY = -l * liftYPx
+                                rotationZ = liveSkew * l
+                                scaleX = 1f + l * 0.085f
+                                scaleY = 1f + l * 0.13f
+                                alpha = (l * 1.25f).coerceIn(0f, 1f)
+                            }
+                            .width(slotWidth)
                             .fillMaxHeight()
                             .clip(CircleShape)
-                            .selectable(
-                                selected = selected,
-                                interactionSource = interaction,
-                                indication = null,
-                                role = Role.Tab,
-                                onClick = { onSelectTab(tab) },
-                            ),
-                        horizontalAlignment = Alignment.CenterHorizontally,
-                        verticalArrangement = Arrangement.Center,
-                    ) {
-                        MiuixIcon(
-                            imageVector = ImageVector.vectorResource(tab.iconRes),
-                            contentDescription = label,
-                            modifier = Modifier.size(22.dp),
-                            tint = tint,
-                        )
-                        Text(
-                            text = label,
-                            fontSize = 10.5.sp,
-                            fontWeight = if (selected) FontWeight.SemiBold else FontWeight.Medium,
-                            color = tint,
-                            maxLines = 1,
-                            overflow = TextOverflow.Ellipsis,
-                            modifier = Modifier.padding(top = 2.dp),
-                        )
-                    }
+                            .drawWithCache {
+                                val strokePx = 1.25.dp.toPx()
+                                val rPx = size.height * 0.5f
+                                val edgePath = buildOblatumPath(
+                                    width = size.width,
+                                    height = size.height,
+                                    cornerRadiusPx = rPx,
+                                    isCircleOrPill = true,
+                                    insetPx = strokePx * 0.5f,
+                                )
+                                onDrawBehind {
+                                    drawRect(color = liftedFill)
+                                    drawRect(brush = pulpBrush, alpha = if (dark) 0.14f else 0.20f)
+                                    drawCutPaperEdge(
+                                        path = edgePath,
+                                        cornerRadiusPx = rPx,
+                                        topColor = liftedEdge,
+                                        sideColor = liftedEdge.copy(alpha = if (dark) 0.12f else 0.45f),
+                                        bottomColor = liftedCore,
+                                        strokeWidthPx = strokePx,
+                                    )
+                                }
+                            },
+                    )
                 }
             }
         }
@@ -2254,38 +2473,45 @@ internal fun OblatumSwitch(
     interactionSource: MutableInteractionSource = remember { MutableInteractionSource() },
 ) {
     val dark = LocalOblatumDark.current
-    val density = LocalDensity.current.density
+    val motionEnabled = LocalOblatumMotionConfig.current.enabled
+    val density = LocalDensity.current
     val haptic = LocalHapticFeedback.current
+    val scope = rememberCoroutineScope()
     val pressed by interactionSource.collectIsPressedAsState()
 
     val trackWidth = 50.dp
     val trackHeight = 28.dp
     val thumbInset = 3.dp
     val baseThumbSize = trackHeight - thumbInset * 2 // 22.dp
-    val thumbWidth by animateDpAsState(
-        targetValue = if (pressed && enabled) baseThumbSize + 3.dp else baseThumbSize,
-        animationSpec = tween(durationMillis = 120),
-        label = "OblatumSwitchThumbWidth",
-    )
-    val maxOffset = trackWidth - thumbInset * 2 - thumbWidth
-    val thumbOffset by animateDpAsState(
-        targetValue = if (checked) maxOffset else 0.dp,
-        animationSpec = spring(dampingRatio = 0.74f, stiffness = 460f),
-        label = "OblatumSwitchThumbOffset",
-    )
+    val travelPx = with(density) { (trackWidth - thumbInset * 2 - baseThumbSize).toPx() }.coerceAtLeast(1f)
+    val slopPx = with(density) { 5.dp.toPx() }
+
+    val posAnim = remember { Animatable(if (checked) 1f else 0f) }
+    val liftAnim = remember { Animatable(0f) }
+    var isScrubbing by remember { mutableStateOf(false) }
+    val dragPosState = remember { androidx.compose.runtime.mutableFloatStateOf(if (checked) 1f else 0f) }
+
+    val latestChecked by rememberUpdatedState(checked)
+    val latestOnCheckedChange by rememberUpdatedState(onCheckedChange)
+    val latestEnabled by rememberUpdatedState(enabled)
+    val latestMotionEnabled by rememberUpdatedState(motionEnabled)
+
+    LaunchedEffect(checked, motionEnabled) {
+        if (!isScrubbing) {
+            val target = if (checked) 1f else 0f
+            dragPosState.floatValue = target
+            if (motionEnabled) {
+                posAnim.animateTo(target, OblatumMotionSpecs.TapCrisp)
+            } else {
+                posAnim.snapTo(target)
+            }
+        }
+    }
 
     val onTrackColor = if (dark) OblatumPaperPalette.DarkAccentFill else OblatumPaperPalette.LightAccentFill
     val offTrackColor = if (dark) OblatumPaperPalette.DarkControlTrackOff else OblatumPaperPalette.LightControlTrackOff
-    val trackColor by animateColorAsState(
-        targetValue = if (checked) onTrackColor else offTrackColor,
-        animationSpec = tween(durationMillis = 200),
-        label = "OblatumSwitchTrackColor",
-    )
-    val ricePresence by animateFloatAsState(
-        targetValue = if (checked) 1f else 0f,
-        animationSpec = spring(dampingRatio = Spring.DampingRatioNoBouncy, stiffness = 420f),
-        label = "OblatumSwitchRicePresence",
-    )
+    val livePos = (if (isScrubbing) dragPosState.floatValue else posAnim.value).coerceIn(0f, 1f)
+    val trackColor = androidx.compose.ui.graphics.lerp(offTrackColor, onTrackColor, livePos)
     val riceAlpha = remember(onTrackColor, dark) {
         OblatumColorMath.suggestRicePaperAlpha(onTrackColor, darkTheme = dark)
     }
@@ -2294,7 +2520,7 @@ internal fun OblatumSwitch(
     val thumbTopHi = if (dark) Color(0x52FFFFFF) else Color(0xEBFFFFFF)
     val thumbBottomCore = if (dark) Color(0x3804060A) else Color(0x1A11161E)
     val thumbShadow = if (dark) Color(0x5904060A) else Color(0x2E11161E)
-    val faceGrainBrush = remember(density) { ShaderBrush(OblatumPaperTextures.faceGrainShader(density)) }
+    val faceGrainBrush = remember(density.density) { ShaderBrush(OblatumPaperTextures.faceGrainShader(density.density)) }
 
     Box(
         modifier = modifier
@@ -2308,12 +2534,10 @@ internal fun OblatumSwitch(
                 )
                 val innerInsetPx = 3.dp.toPx()
                 onDrawBehind {
-                    // 1. Recessed capsule track (soft top inner shadow, zero wireframe outline)
                     drawRect(color = trackColor)
                     drawRect(brush = trackInsetTopShadow)
 
-                    // 2. Gold-Standard-v2 concentric laminated #FFFFFF rice-paper lining when ON
-                    val safeRice = ricePresence.coerceIn(0f, 1f)
+                    val safeRice = livePos
                     if (safeRice > 0.01f && size.width > innerInsetPx * 2f && size.height > innerInsetPx * 2f) {
                         val insetScale = 1f - (1f - safeRice) * 0.06f
                         val innerW = (size.width - innerInsetPx * 2f) * insetScale
@@ -2330,18 +2554,81 @@ internal fun OblatumSwitch(
                 }
             }
             .then(
-                if (onCheckedChange != null) {
-                    Modifier.toggleable(
-                        value = checked,
-                        enabled = enabled,
-                        interactionSource = interactionSource,
-                        indication = null,
-                        role = Role.Switch,
-                        onValueChange = { next ->
-                            haptic.performHapticFeedback(HapticFeedbackType.TextHandleMove)
-                            onCheckedChange(next)
-                        },
-                    )
+                if (onCheckedChange != null && enabled) {
+                    Modifier
+                        .semantics {
+                            role = Role.Switch
+                            toggleableState = ToggleableState(checked)
+                        }
+                        .pointerInput(travelPx) {
+                            awaitEachGesture {
+                                val down = awaitFirstDown(requireUnconsumed = false)
+                                val startX = down.position.x
+                                val startPos = posAnim.value
+                                var scrubbing = false
+                                var holdJob: Job? = if (latestMotionEnabled) {
+                                    scope.launch {
+                                        delay(130L)
+                                        dragPosState.floatValue = startPos
+                                        scrubbing = true
+                                        isScrubbing = true
+                                        haptic.performHapticFeedback(HapticFeedbackType.TextHandleMove)
+                                        liftAnim.animateTo(1f, OblatumMotionSpecs.XuanLift)
+                                    }
+                                } else {
+                                    null
+                                }
+                                try {
+                                    while (true) {
+                                        val event = awaitPointerEvent()
+                                        val change = event.changes.firstOrNull { it.id == down.id } ?: break
+                                        if (!change.pressed) {
+                                            holdJob?.cancel()
+                                            val curPos = if (scrubbing) dragPosState.floatValue else posAnim.value
+                                            val next = if (scrubbing) curPos >= 0.5f else !latestChecked
+                                            scope.launch {
+                                                if (scrubbing) posAnim.snapTo(curPos)
+                                                isScrubbing = false
+                                                launch { liftAnim.animateTo(0f, OblatumMotionSpecs.XuanLift) }
+                                                posAnim.animateTo(
+                                                    if (next) 1f else 0f,
+                                                    if (latestMotionEnabled) OblatumMotionSpecs.TapCrisp else OblatumMotionSpecs.Instant,
+                                                )
+                                            }
+                                            haptic.performHapticFeedback(HapticFeedbackType.TextHandleMove)
+                                            if (latestEnabled) latestOnCheckedChange?.invoke(next)
+                                            break
+                                        }
+                                        val dx = change.position.x - startX
+                                        if (!scrubbing && latestMotionEnabled && abs(dx) > slopPx) {
+                                            holdJob?.cancel()
+                                            dragPosState.floatValue = startPos
+                                            scrubbing = true
+                                            isScrubbing = true
+                                            scope.launch { liftAnim.animateTo(1f, OblatumMotionSpecs.XuanLift) }
+                                        }
+                                        if (scrubbing) {
+                                            change.consume()
+                                            dragPosState.floatValue = (startPos + dx / travelPx).coerceIn(0f, 1f)
+                                        }
+                                    }
+                                } finally {
+                                    holdJob?.cancel()
+                                    if (scrubbing && isScrubbing) {
+                                        val curPos = dragPosState.floatValue
+                                        scope.launch {
+                                            posAnim.snapTo(curPos)
+                                            isScrubbing = false
+                                            launch { liftAnim.animateTo(0f, OblatumMotionSpecs.XuanLift) }
+                                            posAnim.animateTo(
+                                                if (latestChecked) 1f else 0f,
+                                                OblatumMotionSpecs.TapCrisp,
+                                            )
+                                        }
+                                    }
+                                }
+                            }
+                        }
                 } else {
                     Modifier.semantics {
                         role = Role.Switch
@@ -2353,11 +2640,17 @@ internal fun OblatumSwitch(
             .padding(thumbInset),
         contentAlignment = Alignment.CenterStart,
     ) {
-        // Raised die-cut cotton snap button riding above the laminated rice-paper track
+        // Pure GPU-transformed snap thumb: solid cotton on tap, translucent Xuan lens on scrub/hold!
         Box(
             modifier = Modifier
-                .offset(x = thumbOffset)
-                .size(width = thumbWidth, height = baseThumbSize)
+                .graphicsLayer {
+                    val l = if (motionEnabled) liftAnim.value.coerceIn(0f, 1f) else 0f
+                    translationX = livePos * travelPx
+                    val pressSquishX = if (pressed && enabled && l < 0.1f) 1.10f else 1f
+                    scaleX = pressSquishX + l * 0.24f
+                    scaleY = 1f + l * 0.24f
+                }
+                .size(baseThumbSize)
                 .shadow(
                     elevation = if (pressed && enabled) 1.5.dp else 3.dp,
                     shape = CircleShape,
@@ -2366,7 +2659,6 @@ internal fun OblatumSwitch(
                     spotColor = thumbShadow,
                 )
                 .clip(CircleShape)
-                .background(thumbColor)
                 .drawWithCache {
                     val grainInset = 2.dp.toPx()
                     val strokePx = 0.75.dp.toPx()
@@ -2379,6 +2671,8 @@ internal fun OblatumSwitch(
                         insetPx = strokePx * 0.5f,
                     )
                     onDrawBehind {
+                        val l = if (motionEnabled) liftAnim.value.coerceIn(0f, 1f) else 0f
+                        drawRect(color = thumbColor.copy(alpha = (1f - l * 0.54f).coerceIn(0.42f, 1f)))
                         if (size.height > grainInset * 2f) {
                             drawRect(
                                 brush = faceGrainBrush,
@@ -2390,10 +2684,10 @@ internal fun OblatumSwitch(
                         drawCutPaperEdge(
                             path = thumbEdgePath,
                             cornerRadiusPx = thumbRadiusPx,
-                            topColor = thumbTopHi,
-                            sideColor = Color.Transparent,
+                            topColor = if (l > 0.25f) Color.White.copy(alpha = 0.92f) else thumbTopHi,
+                            sideColor = if (l > 0.25f) Color.White.copy(alpha = 0.65f) else Color.Transparent,
                             bottomColor = thumbBottomCore,
-                            strokeWidthPx = strokePx,
+                            strokeWidthPx = if (l > 0.25f) 1.25.dp.toPx() else strokePx,
                         )
                     }
                 },
@@ -2558,14 +2852,28 @@ internal fun OblatumSelectionMark(
     onClick: (() -> Unit)? = null,
 ) {
     val dark = LocalOblatumDark.current
+    val motionEnabled = LocalOblatumMotionConfig.current.enabled
     val colors = MiuixTheme.colorScheme
     val interactionSource = remember { MutableInteractionSource() }
     val pressed by interactionSource.collectIsPressedAsState()
-    val scale by animateFloatAsState(
-        targetValue = if (pressed && onClick != null) 0.90f else 1f,
-        animationSpec = spring(dampingRatio = 0.72f, stiffness = Spring.StiffnessMedium),
+    val stampAnim = remember { Animatable(1f) }
+    var lastSelected by remember { mutableStateOf(selected) }
+    LaunchedEffect(selected, motionEnabled) {
+        val newlySelected = selected && !lastSelected
+        lastSelected = selected
+        if (newlySelected && motionEnabled) {
+            stampAnim.snapTo(0.80f)
+            stampAnim.animateTo(1f, OblatumMotionSpecs.TapCrisp)
+        } else {
+            stampAnim.snapTo(1f)
+        }
+    }
+    val pressScale by animateFloatAsState(
+        targetValue = if (pressed && onClick != null && motionEnabled) 0.90f else 1f,
+        animationSpec = if (motionEnabled) OblatumMotionSpecs.TapCrisp else OblatumMotionSpecs.Instant,
         label = "OblatumSealPress",
     )
+    val scale = pressScale * stampAnim.value
     val baseFill = if (dark) OblatumPaperPalette.DarkPrimaryFill else colors.primary
     val sandblast = remember(baseFill) { OblatumColorMath.resolveAutoSandblast(baseFill, mix = 0.72) }
     val riceAlpha = remember(baseFill, dark) {

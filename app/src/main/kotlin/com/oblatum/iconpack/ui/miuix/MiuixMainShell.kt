@@ -31,8 +31,10 @@ import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.clip
+import androidx.compose.ui.geometry.Rect
 import androidx.compose.ui.layout.boundsInWindow
 import androidx.compose.ui.layout.onGloballyPositioned
+import androidx.compose.ui.platform.LocalConfiguration
 import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.platform.LocalDensity
 import androidx.compose.ui.platform.LocalWindowInfo
@@ -45,10 +47,15 @@ import androidx.compose.ui.unit.IntRect
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.roundToIntRect
 import com.oblatum.iconpack.R
+import com.oblatum.iconpack.ui.community.OblatumDonateConfig
+import com.oblatum.iconpack.ui.community.loadOblatumCommunitySection
+import com.oblatum.iconpack.ui.community.loadOblatumDonateConfig
 import dev.jahir.blueprint.R as BlueprintR
 import dev.jahir.blueprint.data.models.AdaptationCoverage
 import dev.jahir.blueprint.data.models.ChangelogRelease
 import dev.jahir.blueprint.data.models.ExtraChannelItem
+import dev.jahir.blueprint.data.models.HomeCommunityItem
+import dev.jahir.blueprint.data.models.HomeCommunitySection
 import dev.jahir.blueprint.data.models.ICON_CATEGORY_RECENT
 import dev.jahir.blueprint.data.models.Icon
 import dev.jahir.blueprint.data.models.IconSystem
@@ -129,8 +136,11 @@ internal fun MiuixMainShell(
     onDismissStatusDialog: () -> Unit,
 ) {
     val context = LocalContext.current
-    val changelogVersions = remember(context) { context.loadChangelogReleases(R.xml.changelog) }
+    val configuration = LocalConfiguration.current
+    val changelogVersions = remember(context, configuration) { context.loadChangelogReleases(R.xml.changelog) }
     val latestChangelog = changelogVersions.firstOrNull()
+    val homeCommunitySection = remember(context, configuration) { context.loadOblatumCommunitySection() }
+    val homeDonateConfig = remember(context, configuration) { context.loadOblatumDonateConfig() }
     val catalogByResId = remember(state.categories) {
         buildMap {
             state.categories.forEach { cat ->
@@ -141,6 +151,7 @@ internal fun MiuixMainShell(
     var previewedIcon by remember { mutableStateOf<Pair<Icon, String?>?>(null) }
     var previewSession by remember { mutableIntStateOf(0) }
     var showShapePicker by remember { mutableStateOf(false) }
+    var showDonateSheet by rememberSaveable { mutableStateOf(false) }
     var pendingNoticeChannel by remember { mutableStateOf<ExtraChannelItem?>(null) }
     var launcherDialog by remember { mutableStateOf<Launcher?>(null) }
     var selectedIconsCategory by rememberSaveable { mutableStateOf<String?>(null) }
@@ -158,7 +169,7 @@ internal fun MiuixMainShell(
     val applyListState = rememberLazyListState()
     val requestListState = rememberLazyListState()
 
-    val openIconPreview: (Icon, String?) -> Unit = { icon, cat ->
+    val openIconPreview: (Icon, String?, Rect?) -> Unit = { icon, cat, _ ->
         previewSession++
         previewedIcon = icon to cat
     }
@@ -179,6 +190,7 @@ internal fun MiuixMainShell(
             wallpaper = state.wallpaper,
             shapeIndex = state.iconShapeIndex,
             animationsEnabled = state.animationsEnabled,
+            flightState = null,
             onDismiss = { previewedIcon = null },
         )
 
@@ -190,7 +202,7 @@ internal fun MiuixMainShell(
             animationsEnabled = state.animationsEnabled,
             onIconClick = { icon, cat ->
                 onDismissChangelog()
-                openIconPreview(icon, cat)
+                openIconPreview(icon, cat, null)
             },
             onViewVersionIcons = { release ->
                 onDismissChangelog()
@@ -211,6 +223,12 @@ internal fun MiuixMainShell(
                 onSelectIconShape(index)
             },
             onDismiss = { showShapePicker = false },
+        )
+
+        MiuixDonateSheet(
+            show = showDonateSheet,
+            config = homeDonateConfig,
+            onDismiss = { showDonateSheet = false },
         )
 
         val missingLauncher = launcherDialog
@@ -276,6 +294,8 @@ internal fun MiuixMainShell(
         state = state,
         changelogReleases = changelogVersions,
         latestChangelog = latestChangelog,
+        homeCommunitySection = homeCommunitySection,
+        homeDonateConfig = homeDonateConfig,
         selectedChangelogVersion = selectedChangelogVersion,
         onSelectChangelogVersion = { selectedChangelogVersion = it },
         homeScrollState = homeScrollState,
@@ -325,6 +345,7 @@ internal fun MiuixMainShell(
                 onOpenSystemStyles = onOpenSystemStyles,
                 onOpenShapePicker = { showShapePicker = true },
                 onIconClick = openIconPreview,
+                hiddenSourceIconResId = 0,
                 onLauncherClick = { launcher, installed ->
                     if (installed && launcher.isActuallySupported) onApplyLauncher(launcher)
                     else launcherDialog = launcher
@@ -340,6 +361,12 @@ internal fun MiuixMainShell(
                 onOpenAbout = onOpenAbout,
         onOpenSettings = onOpenSettings,
         onExtraChannelClick = handleExtraChannel,
+        onCommunityItemClick = { item ->
+            if (item.url.isNotBlank()) context.openLink(item.url)
+        },
+        onOpenDonate = {
+            if (homeDonateConfig.isAvailable) showDonateSheet = true
+        },
         dialogs = dialogsHost,
     )
 }
@@ -349,6 +376,8 @@ private fun MiuixTopLevelScaffold(
     state: MiuixMainShellState,
     changelogReleases: List<ChangelogRelease>,
     latestChangelog: ChangelogRelease?,
+    homeCommunitySection: HomeCommunitySection,
+    homeDonateConfig: OblatumDonateConfig,
     selectedChangelogVersion: String?,
     onSelectChangelogVersion: (String) -> Unit,
     homeScrollState: ScrollState,
@@ -375,7 +404,8 @@ private fun MiuixTopLevelScaffold(
     onShufflePreview: () -> Unit,
     onOpenSystemStyles: () -> Unit,
     onOpenShapePicker: () -> Unit,
-    onIconClick: (Icon, String?) -> Unit,
+    onIconClick: (Icon, String?, Rect?) -> Unit,
+    hiddenSourceIconResId: Int = 0,
     onLauncherClick: (Launcher, Boolean) -> Unit,
     onQuickApply: () -> Unit,
     onToggleRequestApp: (RequestApp, Boolean) -> Unit,
@@ -388,6 +418,8 @@ private fun MiuixTopLevelScaffold(
     onOpenAbout: () -> Unit,
     onOpenSettings: () -> Unit,
     onExtraChannelClick: (ExtraChannelItem) -> Unit,
+    onCommunityItemClick: (HomeCommunityItem) -> Unit,
+    onOpenDonate: () -> Unit,
     dialogs: @Composable () -> Unit,
 ) {
     val colors = MiuixTheme.colorScheme
@@ -661,13 +693,16 @@ private fun MiuixTopLevelScaffold(
                     showSystemStylesEntry = state.showSystemStylesEntry,
                     defaultLauncher = state.defaultLauncher,
                     installedApplyTarget = singleInstalledTarget,
+                    communitySection = homeCommunitySection,
+                    donateConfig = homeDonateConfig,
                     shapeIndex = state.iconShapeIndex,
                     animationsEnabled = state.animationsEnabled,
                     contentPadding = innerPadding,
                     bottomExtraPadding = 0.dp,
                     scrollState = homeScrollState,
+                    hiddenSourceIconResId = hiddenSourceIconResId,
                     onShufflePreview = onShufflePreview,
-                    onIconClick = { icon -> onIconClick(icon, null) },
+                    onIconClick = { icon, bounds -> onIconClick(icon, null, bounds) },
                     onOpenCategory = { category -> onJumpToIconsCategory(category.title) },
                     onOpenChangelog = onOpenChangelog,
                     onOpenSystemStyles = onOpenSystemStyles,
@@ -675,6 +710,8 @@ private fun MiuixTopLevelScaffold(
                     onOpenRequest = { onSelectTab(HyperOsTab.REQUEST) },
                     onQuickApply = onQuickApply,
                     onApplyLauncher = { launcher -> onLauncherClick(launcher, true) },
+                    onCommunityItemClick = onCommunityItemClick,
+                    onOpenDonate = onOpenDonate,
                 )
             }
 
@@ -698,6 +735,7 @@ private fun MiuixTopLevelScaffold(
                     bottomExtraPadding = 0.dp,
                     gridState = iconsGridState,
                     chipListState = iconsChipListState,
+                    hiddenSourceIconResId = hiddenSourceIconResId,
                     onOpenSystemStyles = onOpenSystemStyles,
                     onOpenChangelog = onOpenChangelog,
                     onIconClick = onIconClick,

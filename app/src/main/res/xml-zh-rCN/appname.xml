@@ -1,11 +1,19 @@
 <?xml version="1.0" encoding="utf-8"?>
-<resources>
+<appnames>
     <item drawable="a_123__yun__pan" name="123云盘" />
     <item drawable="a_139__you__xiang" name="139邮箱" />
+    <item drawable="a_189_mail" name="189邮箱" />
     <item drawable="a_1password" name="1Password" />
+    <item drawable="a_360_browser" name="360浏览器" />
+    <item drawable="a_360_dashcam" name="360行车助手" />
+    <item drawable="a_360_wenku" name="360文库" />
+    <item drawable="a_3dm_game" name="3DM游戏" />
     <item drawable="a_4399__you__xi__he" name="4399游戏盒" />
+    <item drawable="a_4x_player" name="4X播放器" />
     <item drawable="a_50yin" name="50音起源" />
     <item drawable="a_58__tong__cheng" name="58同城" />
+    <item drawable="a_5eplay" name="5EPlay" />
+    <item drawable="a_70mai" name="70迈" />
     <item drawable="a_95fen" name="95分" />
     <item drawable="a__li__yun__pan" name="阿里云盘" />
     <item drawable="abbey" name="Abbey 音乐播放器" />
@@ -23,22 +31,32 @@
     <item drawable="adobe_lrmobile" name="Adobe Lightroom" />
     <item drawable="adobe_scan" name="Adobe Scan" />
     <item drawable="adobe_xd" name="Adobe XD" />
+    <item drawable="aemulator_plus" name="AEmulator Plus" />
     <item drawable="aether_lsposed" name="Aether 正式版" />
+    <item drawable="afbn" name="AFBN" />
     <item drawable="afdian" name="爱发电" />
     <item drawable="afterpay" name="Afterpay" />
     <item drawable="agc_gcam_v14" name="AGC 谷歌相机 v14" />
     <item drawable="agc_gcam_v5" name="AGC 谷歌相机 v5" />
+    <item drawable="age_anime" name="AGE动漫" />
     <item drawable="ai__wan__ji__gong__ju__xiang" name="爱玩机工具箱" />
+    <item drawable="ai_shandong" name="爱山东" />
+    <item drawable="aida64" name="AIDA64" />
     <item drawable="aide" name="AIDE" />
     <item drawable="aihuishou" name="爱回收" />
     <item drawable="aijiang_dango" name="团子图标包爱酱" />
     <item drawable="aijiang_handdrawn" name="爱酱手绘图标包" />
     <item drawable="aijiasu" name="爱加速" />
+    <item drawable="aima_mobility" name="爱玛出行" />
     <item drawable="ainanning" name="爱南宁" />
+    <item drawable="aion_auto" name="埃安" />
     <item drawable="aios_3d_iconpack" name="立体aios图标" />
+    <item drawable="air_look" name="AIR Look" />
     <item drawable="airbattery" name="AirBattery" />
     <item drawable="airdroid" name="AirDroid" />
     <item drawable="airfrozen" name="AirFrozen" />
+    <item drawable="aitiaotiao" name="艾跳跳" />
+    <item drawable="alger_music" name="AlgerMusicPlayer" />
     <item drawable="ali_smartdail" name="阿里小号" />
     <item drawable="alibaba" name="阿里巴巴" />
     <item drawable="aliexpress" name="速卖通 AliExpress" />
@@ -82,13 +100,16 @@
     <item drawable="app_qq" name="应用宝" />
     <item drawable="app_tracker" name="App Tracker" />
     <item drawable="apple_music" name="Apple Music" />
+    <item drawable="applist_detector" name="应用列表检测器" />
     <item drawable="appopsx" name="AppOpsX" />
     <item drawable="aqjypt" name="安全教育平台" />
     <item drawable="arcaea" name="Arcaea" />
     <item drawable="artwork_provider" name="动态封面 Provider" />
+    <item drawable="ashell_you" name="AShell You" />
     <item drawable="asphalt9" name="狂野飙车 9" />
     <item drawable="astrobox" name="AstroBox" />
     <item drawable="asus_router" name="华硕路由器" />
+    <item drawable="audio_edit_box" name="音频编辑工具箱" />
     <item drawable="audiofx" name="AudioFX 音效" />
     <item drawable="aura_player" name="Aura Player" />
     <item drawable="aurora_store" name="Aurora Store" />
@@ -99,6 +120,9 @@
     <item drawable="b612" name="B612咔叽" />
     <item drawable="b612_jimeng" name="Faceu激萌" />
     <item drawable="babel_browser" name="Babel浏览器" />
+    <item drawable="babybus" name="宝宝巴士" />
+    <item drawable="babybus_rhymes" name="宝宝巴士儿歌" />
+    <item drawable="babytree_pregnancy" name="宝宝树孕育" />
     <item drawable="baicizhan" name="百词斩" />
     <item drawable="baidu" name="百度" />
     <item drawable="baidu_browser" name="百度浏览器" />
@@ -113,38 +137,55 @@
     <item drawable="baidu_tuiguang" name="百度营销" />
     <item drawable="baiguoyuan" name="百果园" />
     <item drawable="baimiao" name="白描" />
+    <item drawable="bakasu" name="BakaSU" />
+    <item drawable="bandbbs_pro" name="米坛社区 Pro" />
     <item drawable="bangumi" name="Bangumi" />
     <item drawable="bank_jiangsu" name="江苏银行" />
+    <item drawable="bank_of_beijing" name="北京银行" />
     <item drawable="bank_pingan" name="平安口袋银行" />
     <item drawable="bankcomm" name="交通银行" />
     <item drawable="banyuetan" name="半月谈" />
+    <item drawable="baobaoji" name="宝宝记" />
+    <item drawable="baohuo" name="爆火" />
     <item drawable="bar_iconpack" name="Bar 图标包" />
     <item drawable="baseus" name="倍思" />
     <item drawable="battery_guru" name="Battery Guru" />
+    <item drawable="battery_recorder" name="BatteryRecorder" />
     <item drawable="bcut" name="必剪" />
+    <item drawable="bdfun" name="BdFun" />
     <item drawable="behance" name="Behance" />
+    <item drawable="beijing_yikatong" name="北京一卡通" />
+    <item drawable="beike" name="贝壳" />
     <item drawable="belong" name="Belong" />
     <item drawable="benghuai3" name="崩坏3" />
     <item drawable="beoplay" name="Beoplay" />
+    <item drawable="better_miui_express" name="BetterMiuiExpress" />
     <item drawable="beyond_gravity" name="引力之外" />
+    <item drawable="bianyuan_video" name="边缘视频" />
     <item drawable="bifrostv" name="BifrostV" />
     <item drawable="bilibili" name="哔哩哔哩" />
     <item drawable="bilibili_blue" name="哔哩哔哩概念" />
     <item drawable="bilibili_cn" name="哔哩哔哩 (Play 版)" />
     <item drawable="bilibili_comic" name="哔哩哔哩漫画" />
     <item drawable="bilibili_link" name="哔哩哔哩直播姬" />
+    <item drawable="bilimiao" name="Bilimiao" />
     <item drawable="bilipai" name="BiliPai" />
     <item drawable="binfen_jelly" name="缤纷果冻" />
     <item drawable="bing_dict" name="微软必应词典" />
     <item drawable="bitwarden" name="Bitwarden" />
     <item drawable="biubiu_jiasuqi" name="BiuBiu加速器" />
+    <item drawable="bizhi_lanhe" name="壁纸蓝盒" />
+    <item drawable="bjrcb_bank" name="北京农商银行" />
     <item drawable="blackhouse" name="小黑屋" />
     <item drawable="blackmagic_camera" name="Blackmagic Camera" />
     <item drawable="blockads" name="BlockAds" />
+    <item drawable="blocker" name="Blocker" />
+    <item drawable="blood_pressure_log" name="血压记录" />
     <item drawable="blue_archive" name="蔚蓝档案" />
     <item drawable="bluecoins" name="Bluecoins 记账" />
     <item drawable="blued" name="Blued" />
     <item drawable="blued_int" name="Blued 国际版" />
+    <item drawable="blued_x" name="Blued X" />
     <item drawable="bluemail" name="BlueMail 邮箱" />
     <item drawable="bluesky" name="Bluesky" />
     <item drawable="blurone" name="Blurone" />
@@ -157,8 +198,10 @@
     <item drawable="book_douban" name="豆瓣阅读" />
     <item drawable="book_jj" name="晋江小说阅读" />
     <item drawable="bookshelf" name="BookShelf" />
+    <item drawable="bose" name="Bose" />
     <item drawable="bose_connect" name="Bose Connect" />
     <item drawable="bosszhipin" name="BOSS直聘" />
+    <item drawable="boundo" name="Boundo" />
     <item drawable="brave__liu__lan__qi" name="Brave 浏览器" />
     <item drawable="breeno_next" name="小布 Next 报名" />
     <item drawable="breeno_voice" name="小布助手" />
@@ -166,6 +209,7 @@
     <item drawable="brother_mobile_connect" name="Brother Mobile Connect" />
     <item drawable="browser" name="浏览器" />
     <item drawable="bsz" name="苏州银行" />
+    <item drawable="bt_panel" name="宝塔面板" />
     <item drawable="btkanba_player" name="完美视频大全" />
     <item drawable="bubblegum" name="Bubblegum 图标包" />
     <item drawable="bubeidanci" name="不背单词" />
@@ -182,12 +226,18 @@
     <item drawable="byfen_gamebox" name="百分网游戏盒子" />
     <item drawable="c001apk" name="C001apk" />
     <item drawable="c16_iconpack" name="C16图标包" />
+    <item drawable="cad_king" name="CAD看图王" />
+    <item drawable="cad_quickview" name="CAD快速看图" />
+    <item drawable="cailianpress" name="财联社" />
     <item drawable="cainiao" name="菜鸟（菜鸟裹裹）" />
+    <item drawable="caiyun_weather" name="彩云天气" />
     <item drawable="calculator" name="计算器" />
     <item drawable="calendar_d31" name="通用日历 · 31日" />
     <item drawable="calendar_dynamic" name="日历" />
     <item drawable="camera" name="相机" />
     <item drawable="camscanner" name="扫描全能王" />
+    <item drawable="canghai_tv" name="沧海TV" />
+    <item drawable="canta" name="Canta" />
     <item drawable="canva" name="Canva可画" />
     <item drawable="caocao_driver" name="曹操司机" />
     <item drawable="captivemgr" name="CaptiveMgr 感叹号消除" />
@@ -196,27 +246,42 @@
     <item drawable="card_emulator_pro" name="NFC卡模拟" />
     <item drawable="cardboard" name="Cardboard" />
     <item drawable="cardboard_camera" name="Cardboard 相机" />
+    <item drawable="carrot_fantasy_4" name="保卫萝卜4" />
+    <item drawable="casio_watches" name="CASIO WATCHES" />
+    <item drawable="cbhb_bank" name="渤海银行" />
     <item drawable="ccb" name="中国建设银行" />
+    <item drawable="ccb_life" name="建行生活" />
     <item drawable="ccleaner" name="CCleaner" />
     <item drawable="cctv_news" name="央视新闻" />
     <item drawable="cdb_student_loan" name="国家助学贷款" />
     <item drawable="cebbank" name="光大银行" />
     <item drawable="cece" name="测测星座" />
+    <item drawable="cellular_pro" name="Cellular Pro" />
     <item drawable="cesuwang" name="测速网" />
+    <item drawable="cfmoto" name="CFMOTO" />
     <item drawable="cgb_bank" name="广发银行" />
     <item drawable="chanding_kongjian" name="禅定空间" />
+    <item drawable="changan_uni" name="引力域" />
+    <item drawable="changsha_bank" name="长沙银行" />
     <item drawable="changsha_metro" name="长沙地铁" />
+    <item drawable="changxiang_video" name="畅享影音" />
     <item drawable="changzhou_subway" name="常州地铁" />
     <item drawable="chaoniyuan_iconpack" name="超拟圆 图标包" />
     <item drawable="chaowujie_pack" name="超无界" />
     <item drawable="chatbox" name="Chatbox" />
     <item drawable="chatgpt" name="ChatGPT" />
+    <item drawable="chatterfly_ime" name="Chatterfly" />
     <item drawable="cheapflights" name="Cheapflights 机票" />
     <item drawable="chelaile" name="车来了-精准实时公交" />
+    <item drawable="chery_qq" name="奇瑞QQ" />
+    <item drawable="china_12333" name="掌上12333" />
     <item drawable="china_broadnet" name="中国广电" />
+    <item drawable="china_customs" name="掌上海关" />
     <item drawable="china_daily" name="中国日报 China Daily" />
     <item drawable="china_eastern" name="东方航空" />
+    <item drawable="china_sports_lottery" name="中国体育彩票" />
     <item drawable="china_tax" name="电子税务局" />
+    <item drawable="china_weather_cma" name="中国气象" />
     <item drawable="chinalife_ebz" name="中国人寿寿险" />
     <item drawable="chinamobile" name="中国移动浙江" />
     <item drawable="chinatelecom" name="中国电信" />
@@ -230,10 +295,13 @@
     <item drawable="chrome_dev" name="Chrome Dev" />
     <item drawable="chromium" name="Chromium" />
     <item drawable="chsi_xuexin" name="学信网" />
+    <item drawable="chuangong_zhijia" name="川工之家" />
     <item drawable="chunqiu_native_check" name="春秋 Native Check" />
     <item drawable="chushou" name="触手直播" />
     <item drawable="cibaoku" name="磁宝库" />
     <item drawable="cict_vision" name="信科视界" />
+    <item drawable="citic_bank" name="中信银行" />
+    <item drawable="citic_securities" name="中信证券" />
     <item drawable="cjzc" name="和平精英" />
     <item drawable="clash_for_android" name="Clash for Android" />
     <item drawable="clash_meta_for_android" name="Clash Meta For Android" />
@@ -246,12 +314,16 @@
     <item drawable="cldq_magnet" name="磁力大全" />
     <item drawable="cliff" name="藏书馆" />
     <item drawable="clock" name="时钟" />
+    <item drawable="cloud_pet" name="云宠智能" />
     <item drawable="cloudx" name="CloudX" />
     <item drawable="cmb" name="招商银行" />
     <item drawable="cmb_xft" name="掌上薪福通" />
     <item drawable="cmbc" name="民生银行手机银行" />
     <item drawable="cmcc_aihome" name="移动爱家" />
+    <item drawable="cmcc_hebao" name="移动钱包" />
+    <item drawable="cmcc_kanjiabao" name="移动看家宝" />
     <item drawable="cmcc_mcloud" name="和彩云网盘" />
+    <item drawable="cmcc_smartschool" name="中移智慧校园" />
     <item drawable="cms_securities" name="招商证券" />
     <item drawable="cn_500px" name="500px中国版" />
     <item drawable="cn_gov_tax" name="个人所得税" />
@@ -259,9 +331,11 @@
     <item drawable="cod_mobile" name="使命召唤手游" />
     <item drawable="colmo_smarthome" name="COLMO" />
     <item drawable="coloralive" name="ColorAlive" />
+    <item drawable="colorblendr" name="ColorBlendr" />
     <item drawable="colorcapture" name="色采" />
     <item drawable="colorful_widget" name="Colorful Widget" />
     <item drawable="coloros_enhance" name="ColorOS 增强" />
+    <item drawable="coloros_font_injector" name="ColorOS 字体注入器" />
     <item drawable="coloros_mod" name="ColorOS Mod" />
     <item drawable="commbank" name="CommBank" />
     <item drawable="contacts" name="联系人" />
@@ -273,46 +347,68 @@
     <item drawable="cosmos_toolbox" name="宇宙工具箱" />
     <item drawable="coui_expressive" name="COE" />
     <item drawable="coui_plugin_tuner" name="COUI Plugin Tuner" />
+    <item drawable="cqrcb_bank" name="重庆农商行" />
+    <item drawable="craftecho_icons" name="CraftEcho Icons" />
+    <item drawable="crossdesk" name="CrossDesk" />
     <item drawable="crystal_pebble" name="炫彩黑" />
     <item drawable="csdn" name="CSDN" />
+    <item drawable="csg_palmhall" name="南网在线" />
+    <item drawable="ctfile_disk" name="城通网盘" />
     <item drawable="ctrip" name="携程企业商旅" />
     <item drawable="ctrl_plus" name="Ctrl +" />
     <item drawable="cube_iconpack" name="Cube 图标包" />
     <item drawable="curtayn_cube" name="Curtayn Cube" />
     <item drawable="curtayn_duo" name="Curtayn Duo" />
     <item drawable="cute_lifebuoy_pack" name="Cute图标包" />
+    <item drawable="cuto_wallpaper" name="Cuto壁纸" />
     <item drawable="cytus_ii" name="音乐世界 Cytus II" />
     <item drawable="cz_file_manager" name="超卓文件管理器" />
     <item drawable="cz_texteditor" name="超卓文本编辑器" />
     <item drawable="d115" name="115 网盘" />
+    <item drawable="daan_laile" name="答案来了" />
+    <item drawable="daishu_read_lite" name="袋鼠阅读极速版" />
     <item drawable="damai" name="大麦" />
     <item drawable="damon_ps2" name="呆萌 PS2 模拟器" />
     <item drawable="dancing_line" name="跳舞的线" />
     <item drawable="dandelion" name="贝锐蒲公英" />
+    <item drawable="dangbei_home" name="当贝家" />
+    <item drawable="dangdang_flashcheck" name="当当闪存测试" />
     <item drawable="daodai" name="倒带" />
     <item drawable="daojucheng" name="掌上道聚城" />
     <item drawable="daomeng_space" name="到梦空间" />
+    <item drawable="dashixiong_tv" name="大师兄影视" />
     <item drawable="data_monitor" name="网路流量计+分析工具" />
     <item drawable="databackup" name="数据备份" />
     <item drawable="datong_dict" name="大同词典" />
+    <item drawable="dawn_heroes" name="曙光英雄" />
     <item drawable="daxue_soutijiang" name="大学搜题酱" />
     <item drawable="daydream" name="Daydream" />
     <item drawable="days_matter" name="倒数日" />
+    <item drawable="ddpai" name="盯盯拍" />
     <item drawable="dead_cells" name="重生细胞" />
     <item drawable="dear_translate" name="有道翻译官" />
+    <item drawable="decibel_tool" name="分贝工具" />
+    <item drawable="deepal_auto" name="深蓝汽车" />
     <item drawable="deepseek" name="DeepSeek" />
+    <item drawable="deli_e" name="得力e" />
     <item drawable="deli_qutietie" name="得力趣贴贴" />
     <item drawable="delta_force" name="三角洲行动" />
+    <item drawable="dessmann_smart" name="德施曼智能" />
     <item drawable="dev_tools_trinea" name="开发助手" />
     <item drawable="devcheck" name="DevCheck" />
+    <item drawable="dhizuku" name="Dhizuku" />
     <item drawable="di__wu__ren__ge" name="第五人格" />
     <item drawable="dian__zi__you__jian" name="锤子邮件" />
     <item drawable="dianbiao" name="电表" />
     <item drawable="diangong_exam" name="电工考试" />
     <item drawable="dianping" name="大众点评" />
+    <item drawable="dianzhang_zhipin" name="店长直聘" />
+    <item drawable="dida_driver" name="嘀嗒车主" />
     <item drawable="dida_music" name="DiDa音乐下载" />
+    <item drawable="dida_travel" name="嘀嗒出行" />
     <item drawable="didi" name="滴滴出行" />
     <item drawable="didi_driver" name="滴滴车主" />
+    <item drawable="didi_enterprise" name="滴滴企业版" />
     <item drawable="digit" name="数字尾巴" />
     <item drawable="dikong" name="迪控" />
     <item drawable="ding__dong__fm__dian__tai" name="叮咚FM电台" />
@@ -322,27 +418,35 @@
     <item drawable="discord" name="Discord" />
     <item drawable="diting_app" name="谛听" />
     <item drawable="diyidan" name="第一弹" />
+    <item drawable="dji_fly" name="DJI Fly" />
     <item drawable="dji_lightcut" name="畅片" />
     <item drawable="dji_mimo" name="DJI Mimo" />
+    <item drawable="dlmf_word" name="Word文档" />
     <item drawable="dmzj" name="动漫之家" />
     <item drawable="dnf_zhushou" name="DNF助手" />
     <item drawable="dock_walls" name="Dock壁纸" />
+    <item drawable="doka_camera" name="Doka相机" />
     <item drawable="dolphin" name="Dolphin" />
+    <item drawable="dolphin_emu" name="Dolphin 模拟器" />
     <item drawable="dongbao_ygzj" name="员工之家" />
     <item drawable="dongchedi" name="懂车帝" />
+    <item drawable="dongfeng_nissan" name="东风日产" />
     <item drawable="donghuabizhi" name="记得动画壁纸" />
     <item drawable="dongka_kongjian" name="动卡空间" />
+    <item drawable="dongman_gongheguo" name="动漫共和国" />
     <item drawable="dongqiudi" name="懂球帝" />
     <item drawable="dont_starve" name="饥困荒野" />
     <item drawable="dou__sheng__sheng" name="抖省省" />
     <item drawable="douban" name="豆瓣" />
     <item drawable="doubao" name="豆包" />
+    <item drawable="doubao_aixue" name="豆包爱学" />
     <item drawable="doubao_ime" name="豆包输入法" />
     <item drawable="doudian" name="抖店" />
     <item drawable="douyin" name="抖音" />
     <item drawable="douyin_alt" name="抖音 Alt" />
     <item drawable="douyin_jingxuan" name="抖音精选" />
     <item drawable="douyin_lite" name="抖音极速版" />
+    <item drawable="douyin_livepro" name="抖音直播伴侣" />
     <item drawable="douyin_mall" name="抖音商城" />
     <item drawable="douyutv" name="斗鱼" />
     <item drawable="download" name="下载" />
@@ -356,15 +460,20 @@
     <item drawable="duckduckgo" name="DuckDuckGo 浏览器" />
     <item drawable="duia" name="对啊课堂" />
     <item drawable="duitang" name="堆糖" />
+    <item drawable="dujia_ai" name="度加AI" />
     <item drawable="dujia_news" name="读嘉" />
     <item drawable="duoduo_jinbao" name="多多进宝" />
     <item drawable="duoduo_tv" name="多多影视" />
     <item drawable="duokan_reader" name="多看阅读" />
     <item drawable="duolingo" name="多邻国｜高效学英语" />
     <item drawable="duoshan" name="多闪" />
+    <item drawable="dushe_movie" name="91毒舌电影" />
     <item drawable="duxiaoman" name="度小满金融" />
     <item drawable="dxy" name="丁香医生" />
+    <item drawable="dxy_mama" name="丁香妈妈" />
+    <item drawable="dxy_med_helper" name="用药助手" />
     <item drawable="dynamic_spot" name="Dynamic Spot" />
+    <item drawable="dyoo" name="Dyoo" />
     <item drawable="e_fuzhou" name="E 福州" />
     <item drawable="ea_fc_mobile" name="FC 足球世界" />
     <item drawable="earth" name="Google 地球" />
@@ -372,9 +481,14 @@
     <item drawable="eastmoney" name="东方财富" />
     <item drawable="easy_download" name="便捷下载" />
     <item drawable="easy_share" name="互传" />
+    <item drawable="easybox" name="EasyBox" />
+    <item drawable="ecasc" name="ECASC" />
     <item drawable="ecloud" name="天翼云盘" />
     <item drawable="ecovacs_home" name="ECOVACS HOME" />
+    <item drawable="edifier_connect" name="EDIFIER Connect" />
+    <item drawable="edrawmax" name="万兴图示" />
     <item drawable="edxposed_manager" name="EdXposed Manager" />
+    <item drawable="eggy_party" name="蛋仔派对" />
     <item drawable="eh_viewer" name="EhViewer" />
     <item drawable="ehai_car" name="一嗨租车" />
     <item drawable="ehuiban" name="鄂汇办" />
@@ -413,19 +527,26 @@
     <item drawable="fake_location" name="Fake Location" />
     <item drawable="faloo_bookreader" name="飞卢小说" />
     <item drawable="famijia" name="Fa米家" />
+    <item drawable="family_album_usa" name="走遍美国英语" />
     <item drawable="fan__qie__mian__fei__xiao__shuo" name="番茄免费小说" />
+    <item drawable="fanchen_themes" name="凡尘主题库" />
     <item drawable="fangxun_iconpack" name="方寻图标包" />
     <item drawable="fangyun_icons" name="方韵大圆角" />
     <item drawable="fanqie_fm" name="番茄畅听" />
     <item drawable="fanqie_writer" name="番茄作家助手" />
+    <item drawable="fastcode_lite" name="取件快码 精简版" />
     <item drawable="fasthub" name="FastHub for GitHub" />
     <item drawable="fasttap_adb" name="FastTap 自动点击器" />
+    <item drawable="faw_vw" name="一汽大众" />
     <item drawable="faxianjc" name="发现精彩" />
     <item drawable="fcmfix_coloros" name="FCMFix ColorOS" />
     <item drawable="feedly" name="Feedly 阅读器" />
+    <item drawable="feimao_manager" name="飞猫管家" />
     <item drawable="feishu" name="飞书" />
     <item drawable="feizhu" name="飞猪旅行" />
+    <item drawable="fenbi" name="粉笔" />
     <item drawable="feng__chao" name="丰巢" />
+    <item drawable="fengniao_crowdsource" name="蜂鸟众包" />
     <item drawable="fengshou_hulian" name="丰收互联" />
     <item drawable="fengwei_camera" name="风味相机接入版" />
     <item drawable="fenqile" name="分期乐" />
@@ -436,6 +557,7 @@
     <item drawable="files" name="文件管理" />
     <item drawable="files_go" name="文件极客" />
     <item drawable="filmix_lut" name="Filmix LUT" />
+    <item drawable="filterbox_notif" name="通知滤盒" />
     <item drawable="firefox" name="Firefox 火狐浏览器" />
     <item drawable="firefox_focus" name="Firefox Focus" />
     <item drawable="fit" name="Google 健身" />
@@ -447,7 +569,9 @@
     <item drawable="flatco_iconpack" name="Flatco图标包" />
     <item drawable="flclash" name="FlClash" />
     <item drawable="flipboard" name="Flipboard 红板报" />
+    <item drawable="floating_clock" name="悬浮时钟" />
     <item drawable="fluent_icon_pack" name="Fluent 图标包" />
+    <item drawable="fluffy_free_pack" name="毛茸茸 免费版" />
     <item drawable="fluffy_panda_pack" name="毛茸茸" />
     <item drawable="fluid_n_g" name="Fluid Navigation Gestures" />
     <item drawable="flyme_jihe" name="Flyme 几何" />
@@ -457,6 +581,7 @@
     <item drawable="flyme_wujie" name="flyme无界" />
     <item drawable="folia_app" name="Folia" />
     <item drawable="fomz" name="Fomz" />
+    <item drawable="font2mtz" name="Font2MTZ" />
     <item drawable="font_editor" name="字体编辑器" />
     <item drawable="fontweight_adjust" name="字体粗细调节" />
     <item drawable="fooview" name="FV 悬浮球" />
@@ -465,24 +590,34 @@
     <item drawable="fotor_jiying" name="极影相机" />
     <item drawable="foxit_pdf" name="福昕PDF阅读器" />
     <item drawable="frdic" name="法语助手" />
+    <item drawable="free_dock" name="自由Dock" />
+    <item drawable="freedium" name="Freedium" />
     <item drawable="freeshift" name="FreeShift" />
     <item drawable="frosted_glass_0203" name="磨砂玻璃0203" />
     <item drawable="frosted_iconpack" name="Frosted 图标包" />
     <item drawable="frosted_mm" name="Frosted MM 图标包" />
     <item drawable="fruit_ninja" name="水果忍者" />
     <item drawable="fsbi" name="Flat Style Bar Indicators" />
+    <item drawable="fuck_for_vip" name="Fuck For VIP" />
     <item drawable="fuguang_weilan" name="浮光微澜" />
+    <item drawable="fujifilm_print_utility" name="富士打印助手" />
+    <item drawable="fund_e_account" name="基金E账户" />
     <item drawable="fusion_app" name="Fusion App" />
     <item drawable="fusion_updater" name="FusionUpdater" />
     <item drawable="gallery" name="图库" />
     <item drawable="game_sdorica" name="万象物语 sdorica" />
     <item drawable="game_space" name="游戏空间" />
     <item drawable="gamehub_egggame" name="盖世游戏" />
+    <item drawable="gankuaiban" name="甘快办" />
     <item drawable="gaode_maps" name="高德地图" />
+    <item drawable="gaoding_watermark" name="高定水印" />
+    <item drawable="gaotie_guanjia" name="高铁管家" />
     <item drawable="gboard" name="Gboard" />
+    <item drawable="gc_tune" name="GC Tune" />
     <item drawable="gdnx_bank" name="广东农信" />
     <item drawable="ge__chuang__gong__zuo__tai" name="格窗工作台" />
     <item drawable="geek360" name="360卫士极客版" />
+    <item drawable="geektime" name="极客时间" />
     <item drawable="gei__wei__lai__xie__feng__xin" name="给未来写封信" />
     <item drawable="generali_china" name="掌上中意" />
     <item drawable="geometric_weather" name="几何天气" />
@@ -494,13 +629,16 @@
     <item drawable="gkd_xap" name="GKD XAP" />
     <item drawable="global_high_refresh" name="全局高刷" />
     <item drawable="global_icon_pack" name="全局图标包" />
+    <item drawable="global_speedtest" name="全球网测" />
     <item drawable="glossy_icon_project" name="Glossy Icon Project" />
     <item drawable="glow_hdr" name="Glow HDR" />
     <item drawable="glyph_notify" name="Glyph" />
     <item drawable="gmail" name="Gmail" />
+    <item drawable="go_installer" name="Go安装器" />
     <item drawable="gogogo" name="影梭" />
     <item drawable="gohosts" name="Go Hosts" />
     <item drawable="gongan_ywtb" name="公安一网通办" />
+    <item drawable="gongkao_leida" name="公考雷达" />
     <item drawable="good_guardians" name="Good Guardians" />
     <item drawable="good_lock" name="Good Lock" />
     <item drawable="google" name="Google 搜索" />
@@ -517,6 +655,7 @@
     <item drawable="google_home" name="Google Home" />
     <item drawable="google_maps" name="Google 地图" />
     <item drawable="google_message" name="短信" />
+    <item drawable="google_notebooklm" name="NotebookLM" />
     <item drawable="google_one" name="Google One" />
     <item drawable="google_opinion_rewards" name="问卷调查" />
     <item drawable="google_pay" name="Google 钱包" />
@@ -539,36 +678,52 @@
     <item drawable="googleplay" name="Play 商店" />
     <item drawable="gopeed" name="Gopeed" />
     <item drawable="gotokeep" name="Keep 健身" />
+    <item drawable="gov_service_cn" name="国家政务服务平台" />
     <item drawable="grab" name="Grab" />
     <item drawable="grace_settings" name="Grace 设置" />
     <item drawable="gree_plus" name="格力" />
     <item drawable="greenify" name="Greenify绿色守护" />
     <item drawable="grok" name="Grok" />
+    <item drawable="grok_bot" name="Grok Bot" />
     <item drawable="gta_sa" name="圣安地列斯" />
     <item drawable="guang__huan__zhu__shou" name="光环助手" />
+    <item drawable="guangxi_hrss" name="广西人社" />
     <item drawable="guangxinongxin" name="广西农信" />
     <item drawable="guangya_cloud" name="光鸭云盘" />
     <item drawable="guanzhi_meiriyiwen" name="观止" />
+    <item drawable="guazi" name="瓜子二手车" />
     <item drawable="guga_community" name="咕嘎社区" />
     <item drawable="guitartuna" name="GuitarTuna" />
     <item drawable="guizhou_rcb" name="黔农云" />
     <item drawable="gumtree" name="Gumtree" />
     <item drawable="guo__jia__wang__luo__shen__fen__ren__zheng" name="国家网络身份认证" />
     <item drawable="guojiang_video" name="果酱视频" />
+    <item drawable="guojitong" name="国机通" />
+    <item drawable="guomen_police" name="国门公安" />
     <item drawable="guotie_jixun" name="国铁吉讯" />
+    <item drawable="gwm_auto" name="长城汽车" />
+    <item drawable="h3c_magic" name="H3C魔术家" />
     <item drawable="habits" name="循环习惯记录" />
     <item drawable="haier_smarthome" name="海尔智家" />
     <item drawable="hail_freezer" name="雹" />
     <item drawable="hainan_airlines" name="海南航空" />
+    <item drawable="haixue_academy" name="嗨学课堂" />
     <item drawable="haka_comic" name="HaKa Comic" />
+    <item drawable="halotv_assistant" name="HaloTV 手机助手" />
     <item drawable="han1meviewer" name="Han1meViewer" />
     <item drawable="hangouts" name="环聊" />
+    <item drawable="hangzhou_metro" name="杭州地铁" />
     <item drawable="hanju_tv" name="韩剧TV" />
+    <item drawable="hankou_bank" name="汉口银行" />
     <item drawable="hanks_notes" name="蜜蜂便签" />
     <item drawable="hao__you__kuai__bao" name="好游快爆" />
+    <item drawable="hao_deng" name="Hao Deng" />
     <item drawable="haoce" name="好策" />
+    <item drawable="haodf_online" name="好大夫在线" />
     <item drawable="haoka_172" name="172 号卡" />
     <item drawable="haoyi_app" name="号易" />
+    <item drawable="haoyisheng" name="好医生" />
+    <item drawable="happ_proxy" name="Happ" />
     <item drawable="happyelements" name="开心消消乐" />
     <item drawable="harmonyos6_icons" name="鸿蒙 6 光感图标包" />
     <item drawable="harmonyos_next_3d" name="next立体版" />
@@ -581,6 +736,8 @@
     <item drawable="hellobike" name="哈啰" />
     <item drawable="hellobike_hitch" name="哈啰顺风车" />
     <item drawable="hema" name="盒马" />
+    <item drawable="hema_theater" name="河马剧场" />
+    <item drawable="hengji_note" name="衡记" />
     <item drawable="hentaipark" name="HentaiPark" />
     <item drawable="heping_yingdi" name="和平营地" />
     <item drawable="hermit" name="Hermit 轻应用" />
@@ -589,19 +746,33 @@
     <item drawable="heytap_headset" name="欢律" />
     <item drawable="hghub" name="HGhub" />
     <item drawable="hiby_music" name="海贝音乐" />
+    <item drawable="hide_my_applist" name="隐藏应用列表" />
+    <item drawable="hifox" name="HiFox" />
     <item drawable="hiker" name="海阔" />
     <item drawable="hikvision_dashcam" name="海康慧眼" />
+    <item drawable="hikvision_yunmou" name="云眸社区" />
     <item drawable="hima_auto" name="鸿蒙智行" />
     <item drawable="hisense_aijia" name="海信爱家" />
     <item drawable="hma_oss" name="HMA OSS" />
     <item drawable="holi_weather" name="Holi天气" />
+    <item drawable="home_workout" name="私人健身教练" />
     <item drawable="hometint" name="HomeTint" />
+    <item drawable="hometweaks" name="HomeTweaks" />
     <item drawable="hong_iconpack" name="洪图标包" />
     <item drawable="hongguo_duanju" name="红果免费短剧" />
     <item drawable="hongguo_manju" name="红果免费漫剧" />
     <item drawable="hongguo_res" name="红果资源" />
     <item drawable="honkai_starrail" name="崩坏 星穹铁道" />
+    <item drawable="honor_ai_space" name="荣耀智慧空间" />
+    <item drawable="honor_carlink" name="荣耀车联" />
+    <item drawable="honor_docs" name="荣耀文档" />
+    <item drawable="honor_find_device" name="查找设备（荣耀）" />
+    <item drawable="honor_health" name="荣耀运动健康" />
     <item drawable="honor_luminous" name="HONOR 溯光" />
+    <item drawable="honor_minor_mode" name="未成年人模式（荣耀）" />
+    <item drawable="honor_remote_assist" name="远程协助（荣耀）" />
+    <item drawable="honor_updater" name="软件更新（荣耀）" />
+    <item drawable="honor_vmall" name="荣耀商城" />
     <item drawable="hook_model" name="应用变量" />
     <item drawable="hookvip" name="HookVip" />
     <item drawable="hoyoget" name="HoYoGet" />
@@ -609,34 +780,55 @@
     <item drawable="hsbank" name="徽商银行" />
     <item drawable="hsbb" name="花生地铁" />
     <item drawable="hsrj" name="花生日记" />
+    <item drawable="huabanlv" name="花伴侣" />
+    <item drawable="huabao_zhitou" name="华宝智投" />
     <item drawable="huafen_large_pack" name="花粉大" />
     <item drawable="huajin_securities" name="华金优理财" />
     <item drawable="huantai_toolbox" name="欢太工具箱" />
+    <item drawable="huashijie_pro" name="画世界Pro" />
     <item drawable="huawei_hilink" name="华为 HiLink" />
+    <item drawable="huawei_ilearning" name="iLearning" />
+    <item drawable="huawei_itravel" name="慧通差旅" />
+    <item drawable="huawei_research" name="华为创新研究" />
     <item drawable="huawei_smarthome" name="智能家居" />
+    <item drawable="huawei_wear_guard" name="智能关怀" />
+    <item drawable="huawei_xinsheng" name="心声社区" />
     <item drawable="huaxiaozhu_driver" name="花小猪司机端" />
     <item drawable="huaxiaozhu_rider" name="花小猪打车" />
+    <item drawable="huayi_cme" name="掌上华医" />
+    <item drawable="huayi_med_edu" name="医教管理" />
     <item drawable="huazhu" name="华住会" />
+    <item drawable="hubei_bank" name="湖北银行" />
     <item drawable="huihuaweijian" name="会话微件" />
     <item drawable="huluxia" name="葫芦侠" />
     <item drawable="hungrypanda" name="熊猫外卖" />
     <item drawable="hunhepan" name="混合盘" />
+    <item drawable="huolala" name="货拉拉" />
+    <item drawable="huolong_manju" name="火龙免费漫剧" />
     <item drawable="hupu" name="虎扑" />
     <item drawable="hupu_shihuo" name="识货" />
     <item drawable="huya_plus" name="虎牙 Plus" />
     <item drawable="huyazhibo" name="虎牙直播" />
+    <item drawable="hyper_first" name="澎湃First" />
+    <item drawable="hyper_mtz" name="HyperMTZ" />
     <item drawable="hyper_privacy_guard" name="Hyper 隐私卫士" />
     <item drawable="hyper_themetool" name="主题工具箱" />
+    <item drawable="hyper_toolbox" name="澎湃工具箱" />
     <item drawable="hyperbar" name="HyperBar 灵动条" />
     <item drawable="hyperbreak_dev" name="HyperBreak" />
     <item drawable="hyperceiler" name="HyperCeiler" />
     <item drawable="hyperchanger" name="HyperChanger" />
+    <item drawable="hyperclipfix" name="HyperClipFix" />
+    <item drawable="hyperhalo" name="HyperHalo" />
     <item drawable="hyperintervals" name="HyperIntervals" />
     <item drawable="hyperisland" name="HyperIsland 超级岛" />
+    <item drawable="hyperlight" name="HyperLight" />
     <item drawable="hyperos_anime_pack" name="HyperOS 二次元图标包" />
+    <item drawable="hypertheme" name="HyperTheme" />
     <item drawable="hyxd" name="荒野行动" />
     <item drawable="i_nuaa" name="I南航" />
     <item drawable="i_reader" name="掌阅" />
+    <item drawable="i_shenzhen" name="i深圳" />
     <item drawable="iamachair" name="IamAChair" />
     <item drawable="icbc" name="中国工商银行" />
     <item drawable="icbc_elife" name="工银e生活" />
@@ -647,18 +839,23 @@
     <item drawable="icon_editor" name="IconEditor" />
     <item drawable="icon_packer" name="Icon Packer" />
     <item drawable="iconpack_creator" name="做你的图标包" />
+    <item drawable="iconpack_studio" name="图标包工坊" />
     <item drawable="idm_plus" name="IDM" />
     <item drawable="idroid" name="IDroid" />
     <item drawable="ifanr" name="爱范儿" />
+    <item drawable="iflyrec" name="讯飞听见" />
     <item drawable="ifont" name="爱字体" />
     <item drawable="ifttt" name="IFTTT" />
     <item drawable="iherb" name="iHerb 中国" />
     <item drawable="ikan_video" name="爱看" />
+    <item drawable="ikang_health" name="爱康约体检查报告" />
     <item drawable="ikuuuvpn" name="IKuuuVPN" />
     <item drawable="im_motors" name="IM 智己" />
     <item drawable="image_compare" name="照片比较" />
     <item drawable="image_toolbox" name="Image Toolbox" />
     <item drawable="imeihua" name="爱美化" />
+    <item drawable="immersive_translate" name="沉浸式翻译" />
+    <item drawable="imou_lecheng" name="乐橙" />
     <item drawable="implosion" name="聚爆 Implosion" />
     <item drawable="imzhiqiang_time" name="时光提醒" />
     <item drawable="in_jiashan" name="in嘉善" />
@@ -667,6 +864,7 @@
     <item drawable="ingress" name="Ingress Prime" />
     <item drawable="ingress_prime" name="Ingress Prime" />
     <item drawable="ink_jade_dragon" name="墨玉龙纹" />
+    <item drawable="inshot_editor" name="InShot 视频编辑" />
     <item drawable="instagram" name="Instagram" />
     <item drawable="installerx_revived" name="InstallerX Revived" />
     <item drawable="integrity_checker" name="Play Integrity API Checker" />
@@ -675,6 +873,7 @@
     <item drawable="ios27_dark" name="iOS 27 暗色图标包" />
     <item drawable="ios27_glass_v2" name="iOS 27 玻璃重绘" />
     <item drawable="ios_c16" name="iOS C16 图标包" />
+    <item drawable="iptv_player" name="IPTV" />
     <item drawable="iqiyi" name="爱奇艺VIP版" />
     <item drawable="irenshi" name="I 人事" />
     <item drawable="iscreen" name="我的桌面 iScreen" />
@@ -686,6 +885,7 @@
     <item drawable="javdb" name="JavDB" />
     <item drawable="jd" name="京东" />
     <item drawable="jd_car" name="京东养车" />
+    <item drawable="jd_health" name="京东健康" />
     <item drawable="jd_jinrong" name="京东金融" />
     <item drawable="jd_joyai" name="京东 AI 购" />
     <item drawable="jd_lite" name="京东特价版" />
@@ -695,14 +895,18 @@
     <item drawable="ji__pin__fei__che__ji__jie" name="极品飞车 集结" />
     <item drawable="jiakao_122" name="驾考122" />
     <item drawable="jiakao_baodian" name="驾考宝典" />
+    <item drawable="jiakao_baodian_moto" name="驾考宝典摩托车" />
     <item drawable="jian_zhushou" name="简助手" />
     <item drawable="jianguo_iconpack" name="坚果" />
+    <item drawable="jiangxi_rural_bank" name="江西农商" />
+    <item drawable="jiankang_gansu" name="健康甘肃" />
     <item drawable="jianxun" name="简讯" />
     <item drawable="jianying" name="剪映" />
     <item drawable="jiaoyicat" name="交易猫" />
     <item drawable="jiaoyimao" name="交易猫" />
     <item drawable="jiaxing_bank" name="嘉兴银行" />
     <item drawable="jie__ya__suo__quan__neng__wang" name="解压缩全能王" />
+    <item drawable="jieya_helper" name="解压小能手" />
     <item drawable="jike" name="即刻" />
     <item drawable="jimeng_ai" name="即梦 AI" />
     <item drawable="jin__chan__chan__zhi__zhan" name="金铲铲之战" />
@@ -711,11 +915,18 @@
     <item drawable="jing__fen" name="京粉" />
     <item drawable="jingjie_adblock" name="净界" />
     <item drawable="jingjie_iconpack" name="镜界图标包" />
+    <item drawable="jingzhun_speed" name="精准测速" />
+    <item drawable="jining_bank" name="济宁银行" />
+    <item drawable="jinjiang_hotels" name="锦江荟" />
+    <item drawable="jinshitong" name="金事通" />
     <item drawable="jisu_browser" name="360极速浏览器" />
+    <item drawable="jiumi" name="揪咪" />
     <item drawable="jiwu_box" name="记物" />
+    <item drawable="jj_doudizhu" name="JJ斗地主" />
     <item drawable="jmail" name="极邮" />
     <item drawable="jmcomic3" name="JMComic3" />
     <item drawable="jmcomicx" name="JMComicX" />
+    <item drawable="jojo_read" name="叫叫" />
     <item drawable="jump" name="Jump" />
     <item drawable="k_9__mail" name="K-9 Mail" />
     <item drawable="ka_music" name="Ka Music" />
@@ -724,8 +935,10 @@
     <item drawable="kakaotalk" name="KakaoTalk" />
     <item drawable="kan_xiuzhou" name="看秀洲" />
     <item drawable="kaochong" name="考虫" />
+    <item drawable="kaopuren" name="靠谱人" />
     <item drawable="kaoshibao" name="考试宝" />
     <item drawable="kazumi" name="Kazumi" />
+    <item drawable="kb_video_factory" name="KB视频工厂" />
     <item drawable="keep" name="Keep 记事" />
     <item drawable="keepass_2_android" name="Keepass2Android" />
     <item drawable="keke_video" name="可可影视" />
@@ -736,20 +949,30 @@
     <item drawable="kikoflu" name="KikoFlu" />
     <item drawable="kimi_ai" name="Kimi" />
     <item drawable="kindle" name="Kindle阅读" />
+    <item drawable="kingsoft_koa" name="金山KOA" />
     <item drawable="kitchen_stories" name="厨房故事" />
+    <item drawable="kito_browser" name="可拓浏览器" />
     <item drawable="kiwi_browser" name="Kiwi 浏览器" />
+    <item drawable="kmplayer_plus" name="KMPlayer Plus" />
     <item drawable="kmroot" name="KMRoot" />
     <item drawable="knowspace" name="知识星球" />
+    <item drawable="komi_store" name="Komi Store" />
     <item drawable="komikku" name="Komikku" />
     <item drawable="kotatsu" name="Kotatsu" />
     <item drawable="kototoro" name="Kototoro" />
+    <item drawable="ktvme" name="KTVme" />
     <item drawable="kuaidi100" name="快递 100" />
     <item drawable="kuaidui_ai" name="快对 AI" />
     <item drawable="kuaifaka" name="快发卡" />
+    <item drawable="kuaikan_comic" name="快看漫画" />
     <item drawable="kuaishou" name="快手" />
     <item drawable="kuaishou_nebula" name="快手极速版" />
+    <item drawable="kuaiya_vpn" name="快鸭" />
+    <item drawable="kuaiya_zapya" name="快牙" />
     <item drawable="kugou_lite" name="酷狗概念版" />
+    <item drawable="kugou_live" name="酷狗直播" />
     <item drawable="kugou_music" name="酷狗音乐" />
+    <item drawable="kuro_bbs" name="库街区" />
     <item drawable="kuwo_music" name="酷我音乐" />
     <item drawable="kysc_fatcat" name="开源证券肥猫" />
     <item drawable="la_chuxing" name="LA初形" />
@@ -758,10 +981,17 @@
     <item drawable="la_qingyuan" name="LA轻圆" />
     <item drawable="la_xinfang" name="LA新方" />
     <item drawable="laddervpn" name="LadderVPN" />
+    <item drawable="laifen" name="徕芬" />
+    <item drawable="laishang_bank" name="莱商手机银行" />
     <item drawable="lanbai_search" name="蓝白搜索" />
     <item drawable="landrop" name="LANDrop" />
+    <item drawable="lanjiemao" name="拦截猫" />
     <item drawable="lantern" name="蓝灯 Lantern" />
+    <item drawable="lanxin_toolbox" name="蓝心工具箱" />
+    <item drawable="lanyun_accel" name="蓝云加速" />
     <item drawable="lanyun_disk" name="蓝云" />
+    <item drawable="lanzhou_bank" name="兰州银行" />
+    <item drawable="last_z" name="Last Z" />
     <item drawable="lastpass" name="LastPass 密码管理" />
     <item drawable="lawnchair" name="Lawnchair 桌面" />
     <item drawable="lawnicons" name="Lawnicons 图标包" />
@@ -769,12 +999,16 @@
     <item drawable="leafpic" name="LeafPic 图库" />
     <item drawable="leapmotor" name="零跑" />
     <item drawable="lebo_cast" name="乐播投屏" />
+    <item drawable="leica_fusion" name="莱卡融合" />
     <item drawable="leica_lux_cn" name="徕卡 LUX" />
+    <item drawable="leica_moment" name="徕卡一瞬" />
     <item drawable="leisu_sports" name="雷速体育" />
     <item drawable="lenovo_smartpan" name="联想家庭存储" />
     <item drawable="lens_launcher" name="Lens Launcher" />
     <item drawable="leoao_fitness" name="乐刻运动" />
     <item drawable="li__tiao__tiao" name="李跳跳" />
+    <item drawable="li_auto" name="理想汽车" />
+    <item drawable="lianjia" name="链家" />
     <item drawable="libchecker" name="LibChecker" />
     <item drawable="liepin" name="猎聘" />
     <item drawable="light_beauty" name="轻颜相机" />
@@ -785,24 +1019,38 @@
     <item drawable="linewebtoon" name="WEBTOON" />
     <item drawable="lingguang" name="灵光" />
     <item drawable="lingjing_theme" name="灵境" />
+    <item drawable="lingxin_work" name="翎信" />
     <item drawable="linksys" name="Linksys" />
+    <item drawable="liquid_glass_dock" name="液态玻璃dock编辑器" />
     <item drawable="liquid_glass_pack" name="新液态玻璃" />
+    <item drawable="liquiddock4" name="LiquidDock4" />
+    <item drawable="liquidtab" name="LiquidTab" />
     <item drawable="liuguang_glass_anime" name="流光玻璃 二次元" />
     <item drawable="liuguang_glass_v2" name="流光玻璃" />
     <item drawable="liuguang_helper" name="流光助手" />
+    <item drawable="liuzhou_files" name="流舟文件" />
     <item drawable="live_cc" name="CC直播" />
     <item drawable="lls" name="四川电信" />
     <item drawable="localsend" name="LocalSend" />
     <item drawable="lofter" name="网易LOFTER" />
     <item drawable="lol_friend" name="Riot Mobile 拳头助手" />
+    <item drawable="lossless_music" name="无损音乐" />
     <item drawable="lovebizhi" name="爱壁纸 桌面锁屏" />
     <item drawable="lovely_iconpack" name="Lovely 小可爱图标包" />
+    <item drawable="lsposed" name="LSPosed" />
     <item drawable="lsr_themefeedback" name="lsr主题反馈" />
+    <item drawable="luanqibazao" name="乱七八糟" />
     <item drawable="luckin_coffee" name="瑞幸咖啡" />
+    <item drawable="luckytool" name="LuckyTool" />
     <item drawable="ludashi" name="鲁大师安卓版" />
+    <item drawable="lumix_lab" name="LUMIX Lab" />
+    <item drawable="lumix_sync" name="LUMIX Sync" />
     <item drawable="luo__ke__wang__guo__shi__jie" name="洛克王国 世界" />
+    <item drawable="luoyin_music" name="落音" />
     <item drawable="lushi" name="炉石传说" />
     <item drawable="lv__fa__shi__ying__di" name="旅法师营地" />
+    <item drawable="lvcha_vpn" name="绿茶VPN" />
+    <item drawable="lx_music" name="LX Music" />
     <item drawable="lxqw" name="旅行青蛙" />
     <item drawable="ma__yi__a__fu" name="蚂蚁阿福" />
     <item drawable="mada_travel" name="马达出行" />
@@ -822,23 +1070,31 @@
     <item drawable="mango_tv" name="芒果 TV" />
     <item drawable="manhuaren" name="漫画人" />
     <item drawable="manus_ai" name="Manus" />
+    <item drawable="manwa3" name="Manwa3" />
     <item drawable="manwa4" name="漫蛙 Manwa4" />
     <item drawable="manyou" name="全球上网" />
     <item drawable="maomao_oppo" name="猫猫oppo" />
     <item drawable="maoyan" name="猫眼" />
     <item drawable="maoyan_pro" name="猫眼专业版" />
     <item drawable="maple_detect" name="Maple检测" />
+    <item drawable="marco_movie" name="Marco Movie" />
     <item drawable="math_formulas" name="数学公式大全" />
+    <item drawable="mca_minzhengtong" name="民政通" />
     <item drawable="mcdonalds" name="麦当劳" />
     <item drawable="md3_icon_forge" name="MD3IconForge" />
+    <item drawable="medical_ebook" name="医学电子书包" />
+    <item drawable="medium_reader" name="Medium" />
     <item drawable="meeye" name="Meeye 图标包" />
     <item drawable="mega" name="MEGA" />
+    <item drawable="mehood" name="迷住Me Hood" />
     <item drawable="mei__tuan__you__xuan" name="美团优选" />
     <item drawable="meili_xiuxing" name="美丽修行" />
+    <item drawable="meiliao_beauty" name="美聊美颜" />
     <item drawable="meilox" name="MeiloX" />
     <item drawable="meitu" name="美图秀秀" />
     <item drawable="meitu_wink" name="Wink" />
     <item drawable="meituan" name="美团-美好生活小帮手" />
+    <item drawable="meituan_crowdsource" name="美团众包" />
     <item drawable="meiyan_camera" name="美颜相机" />
     <item drawable="meiying_flyme" name="魅影" />
     <item drawable="meiyou" name="美柚" />
@@ -847,10 +1103,13 @@
     <item drawable="message" name="短信" />
     <item drawable="metro" name="Metro大都会" />
     <item drawable="mhxy_zxqy" name="梦幻西游 再续前缘" />
+    <item drawable="mhxzx_game" name="梦幻新诛仙" />
     <item drawable="mi_control_center" name="Mi Control Center" />
+    <item drawable="mi_health_research" name="小米健康研究" />
     <item drawable="mi_home" name="米家" />
     <item drawable="mi_router" name="小米路由器" />
     <item drawable="miaomiaozhe" name="喵喵折" />
+    <item drawable="miband_bridge" name="小米手环桥接" />
     <item drawable="microg_re" name="MicroG Services" />
     <item drawable="microsoft_365_copilot" name="Microsoft 365 Copilot" />
     <item drawable="microsoft_authenticator" name="Microsoft Authenticator" />
@@ -870,10 +1129,16 @@
     <item drawable="ming__chao" name="鸣潮" />
     <item drawable="mingrifangzhou" name="明日方舟" />
     <item drawable="mini_metro" name="迷你地铁" />
+    <item drawable="minimal_resume" name="极简简历" />
     <item drawable="minimax_code" name="MiniMax Code" />
     <item drawable="mino_4k" name="MINO 4K" />
+    <item drawable="mino_app" name="MINO" />
     <item drawable="mint_bookkeeping" name="薄荷记账" />
+    <item drawable="minzhengtong" name="闽政通" />
     <item drawable="miru" name="Miru" />
+    <item drawable="missevan_fm" name="猫耳FM" />
+    <item drawable="mitu_watch" name="米兔" />
+    <item drawable="miui_app_vault" name="负一屏" />
     <item drawable="miui_auto_task" name="自动任务" />
     <item drawable="miui_bbs" name="小米社区" />
     <item drawable="miui_browser" name="小米浏览器" />
@@ -883,6 +1148,7 @@
     <item drawable="miui_clock" name="小米时钟" />
     <item drawable="miui_compass" name="小米指南针" />
     <item drawable="miui_contacts" name="小米通讯录" />
+    <item drawable="miui_creation" name="小米创作" />
     <item drawable="miui_downloads" name="小米下载管理" />
     <item drawable="miui_fileexplorer" name="小米文件管理" />
     <item drawable="miui_gallery" name="小米相册" />
@@ -893,8 +1159,10 @@
     <item drawable="miui_health" name="健康" />
     <item drawable="miui_market" name="应用商店" />
     <item drawable="miui_miservice" name="小米服务与反馈" />
+    <item drawable="miui_mitime" name="小米通话" />
     <item drawable="miui_music" name="小米音乐" />
     <item drawable="miui_note" name="小米笔记" />
+    <item drawable="miui_passwords" name="小米密码" />
     <item drawable="miui_phone" name="小米电话" />
     <item drawable="miui_recorder" name="小米录音机" />
     <item drawable="miui_remote" name="万能遥控" />
@@ -912,6 +1180,7 @@
     <item drawable="miui_xiao_ai" name="小爱同学" />
     <item drawable="miuix" name="Miuix" />
     <item drawable="mix_explorer" name="MiXplorer 文件管理" />
+    <item drawable="mixue" name="蜜雪冰城" />
     <item drawable="mjweather" name="墨迹天气" />
     <item drawable="mjweather_light" name="墨迹天气极速版" />
     <item drawable="mobai" name="摩拜单车" />
@@ -929,19 +1198,23 @@
     <item drawable="momogram" name="MomoGram" />
     <item drawable="monet_icons" name="Monet Icons" />
     <item drawable="monet_lines_iconpack" name="莫奈线条" />
+    <item drawable="monetsu" name="MonetSU" />
     <item drawable="monkeybook" name="阅读" />
     <item drawable="monument" name="纪念碑谷" />
     <item drawable="monument2" name="纪念碑谷2" />
+    <item drawable="mooda" name="MOODA" />
     <item drawable="moonlight" name="Moonlight" />
     <item drawable="moonreader" name="静读天下" />
     <item drawable="morphe" name="Morphe" />
     <item drawable="mosoteach" name="蓝墨云班课" />
+    <item drawable="motorfans" name="摩托范" />
     <item drawable="mova_home" name="MOVAhome" />
     <item drawable="move_to_miui" name="小米换机" />
     <item drawable="mr_translator" name="腾讯翻译君" />
     <item drawable="mtglq" name="MT管理器" />
     <item drawable="mtgp_lol" name="掌上英雄联盟" />
     <item drawable="mtwm" name="美团外卖-美食水果优惠订餐" />
+    <item drawable="multi_system_toolbox" name="多系统工具箱" />
     <item drawable="multitts" name="MultiTTS" />
     <item drawable="muran_iconpack" name="muran图标包" />
     <item drawable="muse_app" name="Muse" />
@@ -952,13 +1225,17 @@
     <item drawable="musicfree" name="MusicFree" />
     <item drawable="musicfx" name="音效" />
     <item drawable="mx_player" name="MX Player" />
+    <item drawable="my_diary" name="My Diary" />
+    <item drawable="my_honor" name="我的荣耀" />
     <item drawable="my_nanjing" name="我的南京" />
     <item drawable="my_realme" name="我的 Realme" />
     <item drawable="my_weather_cat" name="我的天气" />
     <item drawable="mybank" name="网商银行" />
+    <item drawable="mydv_tv" name="MyDV" />
     <item drawable="mygov" name="myGov" />
     <item drawable="mysagov" name="mySA GOV" />
     <item drawable="nab_bank" name="NAB" />
+    <item drawable="nagram" name="Nagram" />
     <item drawable="nagram_xf" name="Nagram X" />
     <item drawable="nami_ai" name="纳米 AI" />
     <item drawable="nan__fang__hang__kong" name="南方航空" />
@@ -966,29 +1243,37 @@
     <item drawable="nanguayingshi" name="南瓜影视" />
     <item drawable="nanning_guidaojiaotong" name="南宁轨道交通" />
     <item drawable="nano_iconpack_tools" name="IconPackTools" />
+    <item drawable="naruto_mobile" name="火影忍者" />
     <item drawable="national_antifraud" name="国家反诈中心" />
     <item drawable="national_medical_insurance" name="国家医保服务平台" />
     <item drawable="nba2k_allstar" name="美职篮全明星" />
     <item drawable="nba2k_helper" name="NBA 2K 助手" />
     <item drawable="nba_strongest" name="最强美职篮" />
     <item drawable="nearme_game_center" name="OPPO 游戏中心" />
+    <item drawable="nekobox" name="NekoBox" />
     <item drawable="nekogram" name="Nekogram" />
     <item drawable="neon_clock_iconpack" name="霓虹图标" />
+    <item drawable="neoplayer" name="NeoPlayer" />
     <item drawable="neriplayer" name="音理音理" />
+    <item drawable="netac_istorage" name="朗科存储管家" />
     <item drawable="netcare" name="华为 NetCare" />
     <item drawable="netease_cartoonreader" name="网易漫画" />
     <item drawable="netease_cloudgame" name="网易云游戏" />
     <item drawable="netease_cloudmusic" name="网易云音乐" />
     <item drawable="netease_filmly" name="网易爆米花" />
+    <item drawable="netease_mail" name="网易邮箱" />
     <item drawable="netease_moba" name="决战！平安京" />
     <item drawable="netease_news" name="网易新闻（官方）" />
     <item drawable="netease_uu" name="UU加速器" />
     <item drawable="netease_uuremote" name="UU远程" />
     <item drawable="netflix" name="Netflix" />
+    <item drawable="neverness_to_everness" name="异环" />
     <item drawable="nevo" name="女娲石" />
+    <item drawable="newbox" name="NewBox" />
     <item drawable="newpipe" name="NewPipe" />
     <item drawable="next_light_pack" name="NEXT 沉浸光感" />
     <item drawable="next_player" name="Next Player" />
+    <item drawable="nfc_tool" name="NFCTool" />
     <item drawable="nga" name="NGA玩家社区" />
     <item drawable="nga_git" name="NGA 玩家社区 (开源版)" />
     <item drawable="niagara_launcher" name="Niagara Launcher" />
@@ -997,11 +1282,14 @@
     <item drawable="nice" name="nice" />
     <item drawable="night_of_the_full_moon" name="月圆之夜" />
     <item drawable="nike" name="Nike 耐克" />
+    <item drawable="ninebot" name="九号出行" />
     <item drawable="ninepatch_editor" name="碘酒编辑器" />
     <item drawable="nintendo_switch_online" name="Nintendo Switch Online" />
     <item drawable="nishuihan" name="逆水寒" />
+    <item drawable="niuniu_video" name="牛牛视频" />
     <item drawable="niwodangnian" name="你我当年" />
     <item drawable="no_mans_sky" name="无人深空" />
+    <item drawable="noactive" name="NoActive" />
     <item drawable="nokia_speedtest5g" name="Speedtest5g" />
     <item drawable="nord_vpn" name="NordVPN" />
     <item drawable="nothing_adaptive_icons" name="Nothing 图标包" />
@@ -1009,14 +1297,20 @@
     <item drawable="notion" name="Notion" />
     <item drawable="novalauncher" name="Nova 启动器" />
     <item drawable="novasetting" name="Nova 设置" />
+    <item drawable="novel_hook" name="小说Hook模块" />
     <item drawable="novelmanager" name="书掌柜-小说阅读追书神器" />
+    <item drawable="nowcoder" name="牛客" />
     <item drawable="np_manager" name="NP 管理器" />
     <item drawable="ntfy" name="ntfy" />
     <item drawable="nubia_theme_studio" name="主题工坊" />
+    <item drawable="nutstore" name="坚果云" />
+    <item drawable="obsidian_md" name="Obsidian" />
     <item drawable="octohide_vpn" name="Octohide VPN" />
     <item drawable="office_365_admin" name="Microsoft 365 Admin" />
     <item drawable="office_lens" name="Office Lens" />
     <item drawable="ofo" name="ofo 共享单车" />
+    <item drawable="ofont" name="OFont" />
+    <item drawable="oi_share" name="OI Share" />
     <item drawable="okpassword_days" name="重要日子" />
     <item drawable="okta" name="Okta Mobile" />
     <item drawable="oldroll" name="OldRoll" />
@@ -1042,6 +1336,7 @@
     <item drawable="oolong_client" name="Oolong" />
     <item drawable="open2share" name="Open2share" />
     <item drawable="open_backrooms" name="后室 Open The Backrooms" />
+    <item drawable="open_netcafe" name="我要开网吧" />
     <item drawable="openhub" name="OpenHub for GitHub" />
     <item drawable="opera" name="Opera 浏览器" />
     <item drawable="oplayer_pro" name="播放器OPlayer" />
@@ -1052,6 +1347,7 @@
     <item drawable="oppo_app_store" name="OPPO 软件商店" />
     <item drawable="oppo_app_store_alt" name="OPPO 软件商店 Alt" />
     <item drawable="oppo_bookstore" name="书城" />
+    <item drawable="oppo_breeno_keyboard" name="小布输入法" />
     <item drawable="oppo_breeno_memory" name="小布记忆" />
     <item drawable="oppo_breeno_shortcuts" name="小布指令" />
     <item drawable="oppo_browser" name="OPPO 浏览器" />
@@ -1114,26 +1410,39 @@
     <item drawable="oppo_tips" name="使用技巧" />
     <item drawable="oppo_translate" name="OPPO 翻译" />
     <item drawable="oppo_translate_alt" name="OPPO 翻译 Alt" />
+    <item drawable="oppo_tv_assistant" name="OPPO 电视助手" />
     <item drawable="oppo_video" name="OPPO 视频" />
     <item drawable="oppo_wallet" name="钱包" />
     <item drawable="oppo_weather" name="OPPO 天气" />
     <item drawable="oppo_weather_alt" name="OPPO 天气 Alt" />
     <item drawable="oppopods" name="OPPOPods" />
+    <item drawable="orange_statusbar" name="橘子状态栏" />
     <item drawable="originalwish_iconpack" name="OriginalWish 图标包" />
+    <item drawable="originos7_classic_pack" name="OriginOS 7 经典" />
     <item drawable="originos7_dark" name="OriginOS 7 精美光影深色" />
+    <item drawable="originos_theme_tool" name="主题工具" />
     <item drawable="oringe_vr" name="橙子VR" />
+    <item drawable="orvia" name="ORVIA" />
+    <item drawable="orvibo_home" name="智家365" />
     <item drawable="os_iconpack" name="OS图标" />
     <item drawable="os_sliders" name="OS々" />
+    <item drawable="ouchn_app" name="I国开" />
     <item drawable="outline_wiki" name="Outline 知识库" />
     <item drawable="outlook" name="Outlook" />
+    <item drawable="ovital_map" name="奥维互动地图" />
     <item drawable="package_installer" name="应用安装器" />
+    <item drawable="package_viewer" name="包名查看器" />
+    <item drawable="paijitang" name="拍机堂" />
     <item drawable="panda_mobile" name="Panda Mobile" />
+    <item drawable="panda_theme_tool" name="胖哒主题工具" />
     <item drawable="pandatv" name="熊猫直播" />
     <item drawable="paopao_ime" name="泡泡输入法" />
     <item drawable="papago_focus" name="PAPAGO焦点" />
     <item drawable="payback3" name="复仇3" />
     <item drawable="paypal" name="PayPal" />
     <item drawable="pdd" name="拼多多" />
+    <item drawable="pdf_converter" name="PDF转换" />
+    <item drawable="pdfgear" name="PDFgear" />
     <item drawable="peak_brain" name="Peak 智客" />
     <item drawable="peini" name="陪你" />
     <item drawable="people_watch" name="视界" />
@@ -1142,9 +1451,11 @@
     <item drawable="perfect_one_ii" name="补全计划 One II" />
     <item drawable="perfect_viewer" name="Perfect Viewer" />
     <item drawable="perfect_world_esports" name="完美世界电竞" />
+    <item drawable="perfectone_beta_pack" name="补全计划 One Beta" />
     <item drawable="perfectone_iconpack" name="补全计划One" />
     <item drawable="phoenix_ai_english" name="凤凰 AI 英语" />
     <item drawable="phone" name="电话" />
+    <item drawable="phone_probe" name="Phone Probe" />
     <item drawable="phonograph" name="Phonograph" />
     <item drawable="photo_all_film" name="PhotoAll 胶片" />
     <item drawable="photoeditor" name="照片编辑器" />
@@ -1158,9 +1469,13 @@
     <item drawable="picc_insurance" name="中国人保" />
     <item drawable="picsart" name="Picsart 美易" />
     <item drawable="picture_renamer" name="重命名与整理" />
+    <item drawable="picturethis" name="形色国际版" />
+    <item drawable="picwish" name="佐糖" />
+    <item drawable="pikpak" name="PikPak" />
     <item drawable="piliplus" name="PiliPlus" />
     <item drawable="ping_vpn" name="Ping VPN" />
     <item drawable="pingan_carowner" name="平安好车主" />
+    <item drawable="pingan_securities" name="平安证券" />
     <item drawable="pingchuan_beautify" name="平川美化" />
     <item drawable="pinterest" name="Pinterest" />
     <item drawable="pipixia" name="皮皮虾" />
@@ -1173,6 +1488,7 @@
     <item drawable="pixivhelperlite" name="P站助手Lite" />
     <item drawable="pkg_inspector" name="包名查看" />
     <item drawable="pkg_names_viewer" name="Package Names Viewer" />
+    <item drawable="plant_parent" name="Plant Parent" />
     <item drawable="playstation" name="PlayStation App" />
     <item drawable="plenty_weather" name="Plenty 天气" />
     <item drawable="plus" name="Plus Messenger" />
@@ -1180,14 +1496,18 @@
     <item drawable="poe_ai" name="Poe" />
     <item drawable="poison_t_iconpack" name="毒药图标" />
     <item drawable="polarr" name="泼辣修图" />
+    <item drawable="police_uncle" name="警察叔叔" />
     <item drawable="pony_emulator" name="小马模拟器" />
     <item drawable="poppin_iconpack" name="Poppin 图标包" />
     <item drawable="potato" name="Potato Chat" />
     <item drawable="power_clean" name="Power Clean" />
+    <item drawable="power_dumper" name="功率计" />
+    <item drawable="power_exempt" name="耗电透视" />
     <item drawable="poweramp" name="Poweramp" />
     <item drawable="powerpoint" name="Microsoft PowerPoint" />
     <item drawable="ppiicc" name="图片拼接PPIICC" />
     <item drawable="ppsspp" name="PPSSPP 模拟器" />
+    <item drawable="proccd" name="ProCCD复古CCD相机" />
     <item drawable="protonmail" name="Proton Mail" />
     <item drawable="proximity_sensor" name="距离传感器" />
     <item drawable="psbc" name="邮储银行" />
@@ -1209,6 +1529,7 @@
     <item drawable="pvz_2" name="植物大战僵尸2" />
     <item drawable="pvz_3" name="植物大战僵尸 3" />
     <item drawable="pvz_hybrid" name="植物大战僵尸杂交版" />
+    <item drawable="pvz_war_of_card" name="植物大战僵尸卡牌战争" />
     <item drawable="pydroid3" name="Pydroid 3" />
     <item drawable="qbittorrent_remote" name="qBittorrent Remote" />
     <item drawable="qcloud" name="微云" />
@@ -1219,6 +1540,7 @@
     <item drawable="qiandao_echo" name="千岛" />
     <item drawable="qianji" name="钱迹-记账小能手" />
     <item drawable="qianshou" name="牵手" />
+    <item drawable="qiaoan_smart" name="乔安智联" />
     <item drawable="qimao_novel" name="七猫免费小说" />
     <item drawable="qimiao_installer" name="奇妙安装程序" />
     <item drawable="qimiao_search" name="奇妙搜索" />
@@ -1228,10 +1550,14 @@
     <item drawable="qingdao_metro" name="青岛地铁" />
     <item drawable="qingni_iconpack" name="氢拟物" />
     <item drawable="qingniwu_penguin" name="轻拟物" />
+    <item drawable="qingting_music" name="青听音乐" />
     <item drawable="qingtingyingyu" name="轻听英语" />
+    <item drawable="qingxing_video" name="青星视频" />
     <item drawable="qingzhi_liuguang" name="轻质流光图标" />
+    <item drawable="qinlin_edoor" name="亲邻开门" />
     <item drawable="qishui_music" name="汽水音乐" />
     <item drawable="qishui_wallpaper" name="汽水壁纸" />
+    <item drawable="qiumishuo" name="球迷说" />
     <item drawable="qpay" name="Qpay" />
     <item drawable="qq" name="QQ" />
     <item drawable="qq_ac" name="腾讯动漫" />
@@ -1239,8 +1565,10 @@
     <item drawable="qq_inputs" name="QQ输入法" />
     <item drawable="qq_jp" name="QQ 日本版" />
     <item drawable="qq_music_local_player" name="轻听" />
+    <item drawable="qq_reader" name="QQ阅读" />
     <item drawable="qqmail" name="QQ邮箱" />
     <item drawable="qqmusic" name="QQ音乐" />
+    <item drawable="qqmusic_lite" name="QQ音乐简洁版" />
     <item drawable="qqtoken" name="QQ安全中心" />
     <item drawable="qqzc" name="QQ众测" />
     <item drawable="qr_barcode_scanner" name="QR二维码&amp;条形码扫描仪" />
@@ -1250,14 +1578,18 @@
     <item drawable="quark_clouddrive" name="夸克网盘" />
     <item drawable="quark_scanking" name="夸克扫描王" />
     <item drawable="quehua_icons" name="雀华立体版" />
+    <item drawable="quetta_browser" name="Quetta" />
     <item drawable="quick_pic" name="快图浏览" />
     <item drawable="quickedit" name="QuickEdit 文本编辑器" />
     <item drawable="qunar" name="去哪儿旅行-酒店.火车" />
     <item drawable="qzone" name="QQ空间" />
     <item drawable="r_installer" name="R-安装组件" />
     <item drawable="radio" name="收音机" />
+    <item drawable="radiohub" name="RadioHub" />
     <item drawable="radioinfo" name="RadioInfo" />
     <item drawable="rar" name="RAR" />
+    <item drawable="rc_tool" name="RC TOOL" />
+    <item drawable="readpad_whiteboard" name="白板" />
     <item drawable="readvibe" name="ReadVibe" />
     <item drawable="ready_iconpack" name="Ready 图标包" />
     <item drawable="realme_community" name="真我社区" />
@@ -1269,8 +1601,10 @@
     <item drawable="redhouse_iconpack" name="红房子图标包" />
     <item drawable="redraw_e_iconpack" name="重绘" />
     <item drawable="reex_player" name="Reex" />
+    <item drawable="rektec_serviceone" name="瑞云服务云" />
     <item drawable="relens" name="ReLens 大光圈相机" />
     <item drawable="remitly" name="Remitly" />
+    <item drawable="renrentong_space" name="人人通空间" />
     <item drawable="ret_1_3_iconpack" name="Ret 1.3 图标包" />
     <item drawable="ret_iconpack" name="Ret 图标包" />
     <item drawable="retro_music" name="Retro Music" />
@@ -1285,9 +1619,15 @@
     <item drawable="roundcorner" name="小圆角" />
     <item drawable="rrtv" name="人人视频" />
     <item drawable="rtmart_fresh" name="大润发优鲜" />
+    <item drawable="ruler_measure" name="直尺测量仪" />
     <item drawable="ruoshui_toolbox" name="网盘搜索" />
+    <item drawable="ruru_detector" name="Ruru" />
     <item drawable="ruying_swatch_pack" name="如影" />
+    <item drawable="safety_risk_monitor" name="安全风险监督平台" />
+    <item drawable="saic_vw" name="上汽大众" />
     <item drawable="sakuracat" name="SakuraCat 樱花猫" />
+    <item drawable="salt_audio_analyzer" name="椒盐音频分析" />
+    <item drawable="salt_note" name="椒盐笔记" />
     <item drawable="salt_player" name="椒盐音乐" />
     <item drawable="sam_helper" name="Sam Helper" />
     <item drawable="sams_club" name="山姆会员商店" />
@@ -1299,7 +1639,9 @@
     <item drawable="samsung_camera" name="三星相机" />
     <item drawable="samsung_camera_assistant" name="相机助手" />
     <item drawable="samsung_clock" name="三星时钟" />
+    <item drawable="samsung_cloud" name="三星云" />
     <item drawable="samsung_contacts" name="三星联系人" />
+    <item drawable="samsung_device_care" name="智能管理器" />
     <item drawable="samsung_display_assistant" name="Display Assistant" />
     <item drawable="samsung_email" name="三星电子邮件" />
     <item drawable="samsung_files" name="三星我的文件" />
@@ -1340,6 +1682,7 @@
     <item drawable="samsung_tips" name="玩机助手" />
     <item drawable="samsung_wearable" name="三星智能穿戴" />
     <item drawable="samsung_weather" name="三星天气" />
+    <item drawable="saobei" name="扫呗" />
     <item drawable="scene" name="Scene" />
     <item drawable="sd_nongxin_bank" name="山东农信" />
     <item drawable="sdcleaner" name="存储空间清理" />
@@ -1353,49 +1696,92 @@
     <item drawable="seekbooks" name="搜书大师" />
     <item drawable="sense2_iconpack" name="Sense图标包2" />
     <item drawable="sense_icon_pack" name="Sense 图标包" />
+    <item drawable="sesame_ag" name="芝麻粒 AG" />
+    <item drawable="sesame_m" name="芝麻粒 M" />
     <item drawable="settings" name="设置" />
     <item drawable="sf_express" name="顺丰速运" />
     <item drawable="sgcc_echarge" name="e充电" />
     <item drawable="shadowrocket_v2cross" name="Shadowrocket" />
+    <item drawable="shaft_pixiv" name="Shaft" />
     <item drawable="shanbay_listen" name="扇贝听力口语" />
     <item drawable="shanbay_news" name="扇贝阅读" />
     <item drawable="shanbei_words" name="扇贝单词" />
     <item drawable="shanghai_parking" name="上海停车" />
     <item drawable="shansong" name="闪送" />
+    <item drawable="shansong_rider" name="闪送员" />
     <item drawable="share" name="Share" />
     <item drawable="sharepoint" name="Microsoft SharePoint" />
     <item drawable="shark_theater" name="鲨鱼剧场" />
     <item drawable="shazam" name="Shazam 听歌识曲" />
+    <item drawable="sheepskip" name="羊跳跳" />
     <item drawable="shellpro_screenshot" name="带壳截图Pro" />
     <item drawable="shengxia_baimiao" name="盛夏白描" />
     <item drawable="shengxia_dopamine" name="盛夏多巴胺" />
+    <item drawable="shenqi_apps" name="神奇应用" />
     <item drawable="shenqi_browser" name="神奇浏览器" />
     <item drawable="shenzhen_rcb" name="深圳农商银行" />
+    <item drawable="shiqi_iconpack" name="时七图标包" />
     <item drawable="shixu_iconpack" name="时序 图标包" />
     <item drawable="shixu_pro_pack" name="时序Pro" />
     <item drawable="shizuku" name="Shizuku" />
+    <item drawable="shizuku_runner" name="ShizukuRunner" />
     <item drawable="shortcut_creator" name="创建快捷方式" />
+    <item drawable="shortx" name="ShortX" />
     <item drawable="shu__zi__ren__min__bi" name="数字人民币" />
     <item drawable="shuimitao_video" name="水蜜桃" />
     <item drawable="shuiyinbao" name="水印宝" />
     <item drawable="shuluo_shield" name="数络密盾" />
     <item drawable="shuttle" name="Shuttle+ 音乐播放器" />
     <item drawable="sibionics_cgm" name="硅基动感" />
+    <item drawable="sichuan_rural_bank" name="四川农信" />
     <item drawable="silenthill_downpour" name="寂静岭：暴雨" />
     <item drawable="sim_toolkit" name="SIM 卡工具" />
+    <item drawable="simplehookr" name="SimpleHookR" />
+    <item drawable="sina_mail" name="新浪邮箱" />
     <item drawable="sinopec_haoke" name="中油好客e站" />
     <item drawable="sitong_launcher" name="思同桌面" />
+    <item drawable="sjcam_zone" name="SJCAM Zone" />
     <item drawable="sketchbook" name="Sketchbook" />
     <item drawable="skyworth_smartcloud" name="创维智慧云" />
+    <item drawable="slam_dunk_game" name="灌篮高手" />
     <item drawable="sleep" name="Sleep as Android" />
+    <item drawable="slidebox" name="Slidebox" />
     <item drawable="smart_launcher" name="Smart Launcher" />
     <item drawable="smart_xiaolian" name="智慧笑联" />
+    <item drawable="smartedu_cn" name="智慧中小学" />
+    <item drawable="smartisan_app_store" name="锤子应用商店" />
+    <item drawable="smartisan_bigbang" name="大爆炸" />
+    <item drawable="smartisan_browser" name="锤子浏览器" />
+    <item drawable="smartisan_calculator" name="锤子计算器" />
+    <item drawable="smartisan_calendar" name="锤子日历" />
+    <item drawable="smartisan_camera" name="锤子相机" />
+    <item drawable="smartisan_clock" name="锤子时钟" />
+    <item drawable="smartisan_cloud" name="欢喜云服务" />
+    <item drawable="smartisan_cloud_agent" name="欢喜云服务工具" />
+    <item drawable="smartisan_compass" name="锤子指南针" />
+    <item drawable="smartisan_gallery" name="锤子相册" />
+    <item drawable="smartisan_handshaker" name="HandShaker" />
     <item drawable="smartisan_icon_hub" name="Smartisan Icon" />
     <item drawable="smartisan_idearpills" name="闪念胶囊" />
+    <item drawable="smartisan_ime" name="Smartisan 输入法" />
+    <item drawable="smartisan_infinite_screen" name="无限屏" />
+    <item drawable="smartisan_launcher" name="锤子桌面" />
+    <item drawable="smartisan_message" name="锤子短信" />
+    <item drawable="smartisan_music" name="锤子音乐" />
     <item drawable="smartisan_notes" name="锤子便签" />
+    <item drawable="smartisan_onestep" name="一步" />
     <item drawable="smartisan_os_pack" name="Smartisan OS 图标包" />
+    <item drawable="smartisan_phone" name="锤子电话" />
+    <item drawable="smartisan_remote_assist" name="锤子远程协助" />
     <item drawable="smartisan_ribbon_pack" name="锤子图标包" />
+    <item drawable="smartisan_screen_recorder" name="锤子屏幕录像" />
+    <item drawable="smartisan_search" name="锤子搜索" />
+    <item drawable="smartisan_security" name="锤子手机管理" />
+    <item drawable="smartisan_settings" name="锤子设置" />
+    <item drawable="smartisan_sound_recorder" name="锤子录音机" />
     <item drawable="smartisan_store" name="锤子商城" />
+    <item drawable="smartisan_updater" name="Smartisan 更新" />
+    <item drawable="smartisan_weather" name="锤子天气" />
     <item drawable="smartisan_with_md" name="锤扁图标包" />
     <item drawable="smzdm" name="什么值得买" />
     <item drawable="snailread" name="网易蜗牛读书" />
@@ -1409,6 +1795,7 @@
     <item drawable="solid_explorer" name="Solid Explorer" />
     <item drawable="somagnet_search" name="搜磁器" />
     <item drawable="sonify_music" name="Sonify 音乐" />
+    <item drawable="sonoscape_feishu" name="开立飞书" />
     <item drawable="sony_creators_app" name="Creators' App" />
     <item drawable="sony_headphones" name="耳机管理" />
     <item drawable="sony_support" name="支持" />
@@ -1420,6 +1807,7 @@
     <item drawable="sound_recorder" name="录音机" />
     <item drawable="soundcloud" name="SoundCloud" />
     <item drawable="spark_large_iconpack" name="星火图标包大图标版" />
+    <item drawable="sparkle_tools" name="Sparkle" />
     <item drawable="spdb_bank" name="浦发银行" />
     <item drawable="spdbccc" name="浦大喜奔" />
     <item drawable="speedtest" name="Speedtest" />
@@ -1448,6 +1836,8 @@
     <item drawable="subnautica" name="深海迷航" />
     <item drawable="substratum" name="Substratum 主题引擎" />
     <item drawable="subway_surfers" name="地铁跑酷" />
+    <item drawable="suining_bank" name="遂宁银行" />
+    <item drawable="suishen_tingshu" name="随身听书" />
     <item drawable="suishouji" name="随手记" />
     <item drawable="sukisu_nova" name="SukiSU Nova" />
     <item drawable="summer_bubbles_pack" name="夏日气泡" />
@@ -1467,6 +1857,7 @@
     <item drawable="surface" name="Surface" />
     <item drawable="swift_backup" name="Swift Backup" />
     <item drawable="swiftkey" name="微软 SwiftKey 输入法" />
+    <item drawable="swipegate" name="SwipeGate" />
     <item drawable="syncthing_fork" name="Syncthing Fork" />
     <item drawable="syncthing_fork_debug" name="Syncthing Fork (调试版)" />
     <item drawable="sz_citizencard" name="智慧苏州" />
@@ -1474,9 +1865,12 @@
     <item drawable="szzc" name="神州专车" />
     <item drawable="t3_driver" name="T3车主" />
     <item drawable="t_12306" name="铁路12306" />
+    <item drawable="tabbit_ai" name="Tabbit" />
+    <item drawable="tabula" name="Tabula" />
     <item drawable="taichi" name="太极" />
     <item drawable="taikang_online" name="泰康在线" />
     <item drawable="tailscale" name="Tailscale" />
+    <item drawable="tan8_piano" name="弹琴吧" />
     <item drawable="tanghulu_haw" name="糖葫芦haw" />
     <item drawable="taobao" name="淘宝" />
     <item drawable="taobao_islefish" name="闲鱼" />
@@ -1485,13 +1879,16 @@
     <item drawable="taobao_union" name="淘宝联盟" />
     <item drawable="taptap" name="TapTap" />
     <item drawable="tarsin_ehviewer" name="EhViewer" />
+    <item drawable="tbox" name="TBox" />
     <item drawable="tcl_home" name="TCL 之家" />
+    <item drawable="tcl_multiscreen" name="多屏互动" />
     <item drawable="tcl_plus" name="TCL" />
     <item drawable="teamspeak" name="TeamSpeak" />
     <item drawable="teamtalk_im" name="TeamTalk" />
     <item drawable="teamviewer" name="TeamViewer 远程控制" />
     <item drawable="ted" name="TED" />
     <item drawable="tegou_video" name="特狗" />
+    <item drawable="teld" name="特来电" />
     <item drawable="telegram" name="Telegram" />
     <item drawable="telegram_premium" name="Telegram Premium" />
     <item drawable="telegram_x" name="Telegram X" />
@@ -1505,17 +1902,21 @@
     <item drawable="tencent_speedmobile" name="QQ飞车手游" />
     <item drawable="tencent_stock" name="腾讯自选股" />
     <item drawable="tencent_video" name="腾讯视频" />
+    <item drawable="tencent_watermark_cam" name="水印相机" />
     <item drawable="tencent_wemeet" name="腾讯会议" />
     <item drawable="tencent_weread" name="微信读书" />
     <item drawable="tencent_yuanbao" name="元宝" />
     <item drawable="teng__xun__shou__ji__guan__jia" name="腾讯手机管家" />
     <item drawable="teng__xun__shou__you__jia__su__qi" name="腾讯手游加速器" />
     <item drawable="teng__xun__wei__shi" name="腾讯微视-短视频创作与分享" />
+    <item drawable="terabox" name="TeraBox" />
     <item drawable="termux" name="Termux" />
     <item drawable="terrarium_tv" name="Terrarium 影视" />
     <item drawable="tesla_unread" name="TeslaUnread" />
     <item drawable="tgp" name="掌上WeGame" />
     <item drawable="the_ghost_game" name="恐怖鬼魂模拟器" />
+    <item drawable="the_paper" name="澎湃新闻" />
+    <item drawable="themekit" name="ThemeKit" />
     <item drawable="themes" name="主题" />
     <item drawable="themetool_akimlc" name="ThemeTool" />
     <item drawable="thix_life" name="LIFE" />
@@ -1528,6 +1929,7 @@
     <item drawable="ticktick_task" name="滴答清单" />
     <item drawable="tidal" name="TIDAL" />
     <item drawable="tide" name="潮汐" />
+    <item drawable="tieba_lite" name="贴吧 Lite" />
     <item drawable="tieyou" name="铁友火车票-12306抢票" />
     <item drawable="tim" name="TIM-QQ办公简洁版" />
     <item drawable="timegear_iconpack" name="时光轮图标包" />
@@ -1537,16 +1939,23 @@
     <item drawable="tisan_iconpack" name="TISAN" />
     <item drawable="tmall" name="手机天猫" />
     <item drawable="tmgp_cf" name="穿越火线：枪战王者" />
+    <item drawable="toast_cream_pack" name="吐司奶油图标包" />
+    <item drawable="toast_crystal_pack" name="吐司水晶图标包" />
+    <item drawable="toast_dotmatrix_pack" name="吐司点阵" />
     <item drawable="toast_fangwu_pack" name="吐司方物图标包" />
     <item drawable="toast_glass_pack" name="吐司玻璃" />
     <item drawable="toast_light_pack" name="吐司轻拟物图标包" />
+    <item drawable="toast_liuli_pack" name="吐司琉璃图标包" />
     <item drawable="toast_sketch_pack" name="吐司手绘" />
     <item drawable="toast_skeuo_pack" name="吐司拟物" />
     <item drawable="toast_sticker_pack" name="吐司贴纸图标包" />
+    <item drawable="toast_sugar_pack" name="吐司方糖" />
+    <item drawable="toast_voxel_pack" name="吐司像素" />
     <item drawable="today_ai" name="Today AI" />
     <item drawable="today_s_headline" name="今日头条" />
     <item drawable="todesk" name="ToDesk" />
     <item drawable="todolist" name="Todo清单" />
+    <item drawable="tonemay" name="Tonemay" />
     <item drawable="tong__cheng__lv__xing" name="同程旅行" />
     <item drawable="tong__xin__xing__cheng__ka" name="通信行程卡" />
     <item drawable="toolbox_300" name="300 个工具箱" />
@@ -1554,23 +1963,30 @@
     <item drawable="torchlight2" name="火炬之光2" />
     <item drawable="total_launcher" name="Total Launcher" />
     <item drawable="touchretouch" name="Retouch" />
+    <item drawable="tower_charge" name="铁塔充电" />
     <item drawable="township" name="梦想城镇" />
     <item drawable="tp_link" name="TP-LINK" />
     <item drawable="tplink_iot" name="TP-LINK 物联" />
+    <item drawable="tplink_nettool" name="网络百宝箱" />
     <item drawable="tpybx" name="太平洋保险" />
     <item drawable="tracker_network" name="Tracker Network" />
     <item drawable="trae_ai" name="TRAE" />
     <item drawable="transit" name="Transit" />
     <item drawable="translate" name="翻译" />
+    <item drawable="treeow_home" name="Treeow Home" />
     <item drawable="trip_com" name="Trip.com" />
     <item drawable="tripview_lite" name="TripView Lite" />
     <item drawable="truckers_europe3" name="欧洲卡车模拟3" />
     <item drawable="tuchong" name="图虫" />
     <item drawable="tudaodao" name="图叨叨" />
     <item drawable="tuhu_car" name="途虎养车" />
+    <item drawable="tuling_wallpaper" name="图凌" />
     <item drawable="tumblr" name="Tumblr" />
     <item drawable="tun2socks" name="Tun2Socks" />
+    <item drawable="tunnet" name="TunNet" />
+    <item drawable="turrit" name="Turrit" />
     <item drawable="tusky" name="Tusky" />
+    <item drawable="tuya_smart" name="涂鸦" />
     <item drawable="twilight_toolbox" name="暮光工具箱" />
     <item drawable="twitake" name="TwiTake" />
     <item drawable="twitch" name="Twitch" />
@@ -1584,11 +2000,16 @@
     <item drawable="uc_browser" name="UC 浏览器" />
     <item drawable="uc_turbo" name="UC Turbo" />
     <item drawable="ucmooc" name="中国大学MOOC" />
+    <item drawable="ufs_model" name="UFS 型号" />
+    <item drawable="ulysse_speedometer" name="Ulysse 车速表" />
     <item drawable="umetrip" name="航旅纵横" />
     <item drawable="unicanta" name="UniCanta" />
+    <item drawable="unicom_zhijia" name="联通智家" />
     <item drawable="unionpay" name="云闪付" />
+    <item drawable="unique_one" name="One" />
     <item drawable="universal_lyrics_provider" name="通用歌词提供者" />
     <item drawable="unzip_expert" name="解压专家" />
+    <item drawable="usmartgo" name="优智云家" />
     <item drawable="uu_router_booster" name="UU 主机加速器" />
     <item drawable="v2er" name="V2er" />
     <item drawable="v2ray_ng" name="V2rayNG" />
@@ -1596,45 +2017,97 @@
     <item drawable="vainglory" name="虚荣 Vainglory" />
     <item drawable="valorant_helper" name="掌上无畏契约" />
     <item drawable="vangogh_iconpack" name="梵高油画" />
+    <item drawable="variflight" name="飞常准" />
     <item drawable="venera_comic" name="Venera" />
     <item drawable="verykuai_vk" name="VeryKuai VK加速器" />
     <item drawable="via" name="Via" />
     <item drawable="video_rr" name="人人视频" />
     <item drawable="video_wanmei" name="完美视频播放器" />
+    <item drawable="vidure_dashcam" name="录风者" />
     <item drawable="viper4android" name="ViPER4Android 蝰蛇音效" />
     <item drawable="virgin_australia" name="维珍澳洲航空" />
     <item drawable="visiongt_iconpack" name="VisionGT图标包" />
+    <item drawable="vivo_app_store" name="vivo 应用商店" />
+    <item drawable="vivo_blue_copilot" name="蓝心小V" />
+    <item drawable="vivo_browser" name="vivo 浏览器" />
+    <item drawable="vivo_calculator" name="vivo 计算器" />
+    <item drawable="vivo_calendar" name="vivo 日历" />
+    <item drawable="vivo_camera" name="vivo 相机" />
+    <item drawable="vivo_childrenmode" name="vivo 儿童乐园" />
+    <item drawable="vivo_clock" name="vivo 时钟" />
+    <item drawable="vivo_club" name="vivo 社区" />
+    <item drawable="vivo_compass" name="vivo 指南针" />
+    <item drawable="vivo_contacts" name="vivo 联系人" />
+    <item drawable="vivo_digital_wellbeing" name="vivo 健康使用设备" />
+    <item drawable="vivo_email" name="vivo 电子邮件" />
+    <item drawable="vivo_feedback" name="vivo 意见反馈" />
+    <item drawable="vivo_files" name="vivo 文件管理" />
+    <item drawable="vivo_gallery" name="vivo 相册" />
+    <item drawable="vivo_game_space" name="vivo 游戏中心" />
+    <item drawable="vivo_health" name="vivo 健康" />
+    <item drawable="vivo_interaction_pool" name="vivo 交互池" />
+    <item drawable="vivo_jovi_inlife" name="Jovi InLife" />
+    <item drawable="vivo_lockscreen" name="vivo 一键锁屏" />
+    <item drawable="vivo_message" name="vivo 信息" />
+    <item drawable="vivo_minigame" name="vivo 小游戏" />
+    <item drawable="vivo_music" name="vivo 音乐" />
+    <item drawable="vivo_notes" name="原子笔记" />
+    <item drawable="vivo_phone" name="vivo 电话" />
     <item drawable="vivo_photography" name="vivo 摄影" />
+    <item drawable="vivo_remote" name="vivo 智能遥控" />
+    <item drawable="vivo_remote_pc" name="vivo 远控PC" />
+    <item drawable="vivo_scanner" name="vivo 扫描" />
+    <item drawable="vivo_security" name="vivo 手机管家" />
+    <item drawable="vivo_settings" name="vivo 设置" />
+    <item drawable="vivo_short_video" name="vivo 短视频" />
+    <item drawable="vivo_sound_recorder" name="vivo 录音机" />
+    <item drawable="vivo_space" name="vivo 官网" />
+    <item drawable="vivo_themes" name="vivo 主题" />
+    <item drawable="vivo_tips" name="vivo 使用技巧" />
+    <item drawable="vivo_translate" name="vivo 翻译机" />
+    <item drawable="vivo_video" name="vivo 视频" />
+    <item drawable="vivo_walkietalkie" name="vivo 对讲机" />
+    <item drawable="vivo_wallet" name="vivo 钱包" />
+    <item drawable="vivo_weather" name="vivo 天气" />
     <item drawable="vlc" name="VLC 播放器" />
     <item drawable="vmall" name="华为商城" />
+    <item drawable="voa_slow_english" name="VOA慢速英语" />
     <item drawable="voez" name="兰空典藏版" />
     <item drawable="voice_tmall" name="天猫精灵" />
     <item drawable="vpn_hotspot" name="VPN 热点" />
     <item drawable="vue" name="VUEVlog" />
     <item drawable="w3cschool" name="编程狮" />
+    <item drawable="wake_on_lan" name="Wake On Lan" />
     <item drawable="wakeup" name="抬手唤醒" />
     <item drawable="walli" name="Walli 壁纸" />
+    <item drawable="wallpaper_helper" name="壁纸助手" />
+    <item drawable="wallpaper_toolbox" name="壁纸工具箱" />
     <item drawable="walp_wallpapers" name="WalP" />
     <item drawable="wan__quan__peng__pai" name="完全澎湃" />
     <item drawable="wanda_film" name="万达影城" />
     <item drawable="wandoujia" name="豌豆荚" />
     <item drawable="wang__zhe__wan__xiang__qi" name="王者万象棋" />
+    <item drawable="wangfeimao" name="网飞猫" />
     <item drawable="wangyidashen" name="网易大神" />
     <item drawable="wanmeixiaoyaun" name="完美校园" />
     <item drawable="wanshitong" name="皖事通" />
     <item drawable="wanxiang_app" name="万像" />
+    <item drawable="watchface_custom" name="表盘自定义工具" />
     <item drawable="wb_miui_iconpack" name="WB MIUI 图标包" />
     <item drawable="wb_waterdrop" name="wb水滴图标" />
     <item drawable="wearos_toolbox" name="WearOS 工具箱" />
     <item drawable="weather" name="天气" />
     <item drawable="webank" name="微众银行" />
+    <item drawable="webtoapp" name="WebToApp" />
     <item drawable="wechat_mp" name="公众号助手" />
     <item drawable="wechat_scanonescan" name="微信扫一扫" />
     <item drawable="wechat_work" name="企业微信" />
+    <item drawable="weconds" name="Weconds" />
     <item drawable="wei__pin__hui" name="唯品会" />
     <item drawable="wei_account" name="账号本子" />
     <item drawable="weibo" name="新浪微博" />
     <item drawable="weibo_int" name="微博轻享版" />
+    <item drawable="weibo_piggy" name="微博猪手" />
     <item drawable="weibo_see" name="See" />
     <item drawable="weico" name="Weico" />
     <item drawable="weidian" name="微店" />
@@ -1649,6 +2122,7 @@
     <item drawable="wetype_hook" name="WeType 美化" />
     <item drawable="whatsapp" name="WhatsApp" />
     <item drawable="white_ehviewer" name="EhViewer 白色版" />
+    <item drawable="wifi_helper_jq" name="WiFi助手" />
     <item drawable="wifilocating" name="WiFi 万能钥匙" />
     <item drawable="wikihow" name="wikiHow" />
     <item drawable="wikipedia" name="维基百科" />
@@ -1658,12 +2132,17 @@
     <item drawable="wo__de__qing__dao" name="我的青岛" />
     <item drawable="word" name="Microsoft Word" />
     <item drawable="workbuddy" name="WorkBuddy" />
+    <item drawable="wps_365" name="WPS协作" />
     <item drawable="wps_office" name="WPS Office" />
     <item drawable="wudaokou_hippo" name="盒马" />
+    <item drawable="wuhan_gjj" name="武汉住房公积金" />
     <item drawable="wukong_browser" name="悟空浏览器" />
+    <item drawable="wukong_magnet" name="悟空磁力下载" />
+    <item drawable="wusigram" name="无思微程序" />
     <item drawable="wzry" name="王者荣耀" />
     <item drawable="wzry_helper" name="王者营地" />
     <item drawable="x_apm" name="应用管理Xposed" />
+    <item drawable="x_cloud_helper" name="X网盘助手" />
     <item drawable="x_icon_changer" name="X Icon Changer" />
     <item drawable="x_plore" name="X-plore" />
     <item drawable="xbj" name="学霸君" />
@@ -1675,12 +2154,18 @@
     <item drawable="xgsp" name="西瓜视频" />
     <item drawable="xhey_camera" name="今日水印相机" />
     <item drawable="xiachufang" name="下厨房" />
+    <item drawable="xiamen_bank" name="厦门银行" />
     <item drawable="xiami_music" name="虾米音乐" />
     <item drawable="xianisi_iconpack" name="夏尼斯" />
     <item drawable="xianyou" name="腾讯先锋" />
     <item drawable="xianyun_eyecare" name="纤云护眼" />
     <item drawable="xiao__qi__e__shu__ru__fa__5" name="小企鹅输入法5" />
+    <item drawable="xiaobai_print" name="小白学习打印" />
+    <item drawable="xiaobao_souti" name="小包搜题" />
+    <item drawable="xiaobugu" name="小布咕" />
     <item drawable="xiaoche_rc" name="小车app" />
+    <item drawable="xiaodoumiao" name="小豆苗" />
+    <item drawable="xiaodu" name="小度" />
     <item drawable="xiaoenai" name="小恩爱" />
     <item drawable="xiaofeiji_disk" name="小飞机网盘" />
     <item drawable="xiaofeixiang" name="精灵学院" />
@@ -1689,37 +2174,54 @@
     <item drawable="xiaohonghe" name="小红盒" />
     <item drawable="xiaohongshu" name="小红书" />
     <item drawable="xiaohongshu_juguang" name="小红书聚光" />
+    <item drawable="xiaohu_music" name="小虎音乐" />
     <item drawable="xiaoji_gameworld" name="小鸡游戏世界" />
     <item drawable="xiaoji_kankan" name="小鸡看看" />
     <item drawable="xiaolu_kuaikan" name="小鹿快看" />
     <item drawable="xiaomeng_gif" name="小萌 GIF" />
+    <item drawable="xiaomi_ev" name="小米汽车" />
+    <item drawable="xiaomi_remote_ctrl" name="远程控制" />
     <item drawable="xiaomi_shop" name="小米商城" />
     <item drawable="xiaomi_speaker" name="小米音箱" />
+    <item drawable="xiaomi_station" name="小米智能存储" />
     <item drawable="xiaomi_youpin" name="小米有品" />
     <item drawable="xiaoniu_diandong" name="小牛电动" />
+    <item drawable="xiaopao_sport" name="小炮" />
     <item drawable="xiaorichang" name="小习惯" />
     <item drawable="xiaoxiang_supermarket" name="小象超市" />
     <item drawable="xiaoxing_bookkeeping" name="小星记账" />
+    <item drawable="xiaoxiong_fuel" name="小熊油耗" />
+    <item drawable="xiaoyi_guanjia" name="小翼管家" />
+    <item drawable="xiaoyi_smartlock" name="小益智能" />
     <item drawable="xiaoyuan_circle" name="Circle 小圆图标包" />
     <item drawable="xiaoyuzhou" name="小宇宙" />
     <item drawable="ximalayafm" name="喜马拉雅" />
     <item drawable="xing__bu__gu__di" name="星布谷地" />
     <item drawable="xing__ye__yin__hang" name="兴业银行" />
+    <item drawable="xingfu_ime" name="幸福输入" />
     <item drawable="xinghai_helper" name="星海助手" />
     <item drawable="xinghuo_iconpack" name="星火图标包" />
     <item drawable="xingtu" name="醒图" />
     <item drawable="xinhua_news" name="新华社" />
     <item drawable="xinyue_vip" name="心悦俱乐部" />
+    <item drawable="xiwangxue" name="希望学素养" />
     <item drawable="xixili_iconpack" name="西西里 图标包" />
     <item drawable="xmhealth" name="小米运动" />
+    <item drawable="xplayer" name="XPlayer" />
     <item drawable="xposed" name="Xposed 安装器" />
+    <item drawable="xtc_watch" name="小天才" />
     <item drawable="xuebao_clean" name="雪豹速清" />
+    <item drawable="xueersi_family" name="学而思亲子" />
+    <item drawable="xueersi_online" name="学而思网校" />
     <item drawable="xueqiu" name="雪球" />
     <item drawable="xuexi_cn" name="学习强国" />
     <item drawable="xun__fei__you__sheng" name="海豚有声" />
     <item drawable="xunfei_input" name="讯飞输入法" />
     <item drawable="xunji_fitness" name="训记" />
     <item drawable="xunlei" name="迅雷" />
+    <item drawable="xunlei_browser" name="迅雷浏览器" />
+    <item drawable="xunyin_music" name="寻音" />
+    <item drawable="xvideos" name="XVIDEOS" />
     <item drawable="xyst" name="小猿搜题" />
     <item drawable="yaki_writing_pack" name="言柒文字图标包2 8" />
     <item drawable="yandex_browser_beta" name="Yandex 浏览器 Beta" />
@@ -1728,17 +2230,27 @@
     <item drawable="yangjibao" name="养基宝" />
     <item drawable="yangshipin" name="央视频" />
     <item drawable="yanxuan" name="网易严选" />
+    <item drawable="yeetalk" name="Yeetalk" />
     <item drawable="yefeng_iconpack" name="夜峰" />
     <item drawable="ygmh" name="一个木函" />
     <item drawable="yi__feng__gong__ju__xiang" name="逸风工具箱" />
+    <item drawable="yi_xiaoshou" name="翼销售" />
+    <item drawable="yianma_ide" name="Yianma IDE" />
     <item drawable="yicai_news" name="第一财经" />
     <item drawable="yidianzixun" name="一点资讯" />
     <item drawable="yige_app" name="一个" />
+    <item drawable="yiguan_calligraphy" name="以观书法" />
+    <item drawable="yijie_jiayou" name="易捷加油" />
+    <item drawable="yike_album" name="一刻相册" />
     <item drawable="yimu_bill" name="一木记账" />
     <item drawable="ying__xiong__lian__meng__shou__you" name="英雄联盟手游" />
+    <item drawable="yingshicang" name="影视仓" />
     <item drawable="yingyongbao" name="应用宝" />
+    <item drawable="yinyue_music" name="音阅" />
     <item drawable="yinyue_player" name="音悦" />
     <item drawable="yishangwang" name="易上网" />
+    <item drawable="yitongxing" name="亿通行" />
+    <item drawable="yixian_translate" name="译弦语言通" />
     <item drawable="yiyunsou" name="易云搜" />
     <item drawable="yizhifu" name="翼支付" />
     <item drawable="ykjl" name="遥控精灵" />
@@ -1747,28 +2259,46 @@
     <item drawable="youdao_dict" name="网易有道词典-英语学习翻译" />
     <item drawable="youdao_net_note" name="有道云笔记" />
     <item drawable="youku" name="优酷视频" />
+    <item drawable="youlai_doctor" name="有来医生" />
     <item drawable="your_phone_companion" name="连接至 Windows" />
     <item drawable="youtube" name="YouTube" />
     <item drawable="youtube_morphe" name="YouTube Morphe" />
     <item drawable="youtube_music" name="YouTube Music" />
     <item drawable="youtube_revanced" name="YouTube ReVanced" />
+    <item drawable="youyou_youpin" name="悠悠有品" />
+    <item drawable="youzhiyouxing" name="有知有行" />
     <item drawable="yuanlv_circle" name="圆律 圆形" />
     <item drawable="yuanmeng_zhixing" name="元梦之星" />
+    <item drawable="yuanqi_desktop_wp" name="元气桌面壁纸" />
+    <item drawable="yuanqi_wallpaper" name="元气壁纸" />
     <item drawable="yuanshen" name="原神" />
+    <item drawable="yuanzhi_read" name="元知" />
+    <item drawable="yuedu_readin" name="悦读" />
     <item drawable="yuehong_root" name="月虹提权助手" />
     <item drawable="yuepanel" name="YuePanel" />
+    <item drawable="yueqixing" name="粤企行" />
     <item drawable="yueshengshi" name="粤省事" />
+    <item drawable="yuetongxing" name="悦通行" />
     <item drawable="yujian_browser_intl" name="雨见国际版" />
+    <item drawable="yukuaiban" name="渝快办" />
+    <item drawable="yummy_aiyum" name="鸭觅" />
     <item drawable="yun__zhi__jia" name="云之家" />
     <item drawable="yunduo_nighttools" name="云朵护眼" />
     <item drawable="yunxiang_guangyuan" name="云享广元" />
     <item drawable="yunxuetang_xuanxing" name="绚星云学习" />
     <item drawable="yunyang_module" name="云漾" />
+    <item drawable="yupao_zhipin" name="鱼泡直聘" />
+    <item drawable="yuque" name="语雀" />
+    <item drawable="yutongxing" name="渝通行" />
+    <item drawable="yy_live" name="YY" />
     <item drawable="yys" name="阴阳师" />
     <item drawable="yysls" name="燕云十六声" />
+    <item drawable="z_library" name="Z-Library" />
+    <item drawable="zaiwanyiguan" name="再玩亿关" />
     <item drawable="zaker" name="ZAKER（新闻阅读）" />
     <item drawable="zarchiver" name="ZArchiver" />
     <item drawable="zarchiver_pro" name="压缩大师专业版" />
+    <item drawable="zbank" name="众邦银行" />
     <item drawable="zedge" name="ZEDGE™ 铃声和壁纸" />
     <item drawable="zenge" name="Zenge" />
     <item drawable="zenly" name="Zenly" />
@@ -1782,19 +2312,23 @@
     <item drawable="zhibogou" name="直播购" />
     <item drawable="zhihu" name="知乎" />
     <item drawable="zhihu_daily" name="知乎日报" />
+    <item drawable="zhihui_guangming" name="智慧光明" />
     <item drawable="zhilianzhaoping" name="智联招聘" />
     <item drawable="zhipu_qingyan" name="智谱清言" />
     <item drawable="zhixia_iconpack" name="至夏" />
     <item drawable="zhiyin_box" name="只音" />
     <item drawable="zhongan_insurance" name="众安保险" />
+    <item drawable="zhongtai_qft" name="中泰齐富通" />
     <item drawable="zhuanzhuan" name="转转" />
     <item drawable="zhuishu" name="追书神器" />
     <item drawable="zhuishudashen" name="全民追书" />
+    <item drawable="ziroom" name="自如" />
     <item drawable="ziyuanmao" name="资源猫" />
     <item drawable="zonghengxiaoshuo" name="纵横小说" />
     <item drawable="zte_smarthome" name="中兴智慧生活" />
     <item drawable="zuiyou" name="最右" />
+    <item drawable="zwcad_viewer" name="CAD看图大师" />
     <item drawable="zygisk_detach" name="Zygisk Detach" />
     <item drawable="zzw" name="志愿汇" />
     <item drawable="zzz_nap" name="绝区零" />
-</resources>
+</appnames>

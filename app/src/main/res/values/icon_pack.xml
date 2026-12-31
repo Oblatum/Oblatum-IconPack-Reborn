@@ -3,10 +3,18 @@
     <string-array name="icons_preview">
         <item>a_123__yun__pan</item>
         <item>a_139__you__xiang</item>
+        <item>a_189_mail</item>
         <item>a_1password</item>
+        <item>a_360_browser</item>
+        <item>a_360_dashcam</item>
+        <item>a_360_wenku</item>
+        <item>a_3dm_game</item>
         <item>a_4399__you__xi__he</item>
+        <item>a_4x_player</item>
         <item>a_50yin</item>
         <item>a_58__tong__cheng</item>
+        <item>a_5eplay</item>
+        <item>a_70mai</item>
         <item>a_95fen</item>
         <item>a__li__yun__pan</item>
         <item>abbey</item>
@@ -24,22 +32,32 @@
         <item>adobe_lrmobile</item>
         <item>adobe_scan</item>
         <item>adobe_xd</item>
+        <item>aemulator_plus</item>
         <item>aether_lsposed</item>
+        <item>afbn</item>
         <item>afdian</item>
         <item>afterpay</item>
         <item>agc_gcam_v14</item>
         <item>agc_gcam_v5</item>
+        <item>age_anime</item>
         <item>ai__wan__ji__gong__ju__xiang</item>
+        <item>ai_shandong</item>
+        <item>aida64</item>
         <item>aide</item>
         <item>aihuishou</item>
         <item>aijiang_dango</item>
         <item>aijiang_handdrawn</item>
         <item>aijiasu</item>
+        <item>aima_mobility</item>
         <item>ainanning</item>
+        <item>aion_auto</item>
         <item>aios_3d_iconpack</item>
+        <item>air_look</item>
         <item>airbattery</item>
         <item>airdroid</item>
         <item>airfrozen</item>
+        <item>aitiaotiao</item>
+        <item>alger_music</item>
         <item>ali_smartdail</item>
         <item>alibaba</item>
         <item>aliexpress</item>
@@ -83,13 +101,16 @@
         <item>app_qq</item>
         <item>app_tracker</item>
         <item>apple_music</item>
+        <item>applist_detector</item>
         <item>appopsx</item>
         <item>aqjypt</item>
         <item>arcaea</item>
         <item>artwork_provider</item>
+        <item>ashell_you</item>
         <item>asphalt9</item>
         <item>astrobox</item>
         <item>asus_router</item>
+        <item>audio_edit_box</item>
         <item>audiofx</item>
         <item>aura_player</item>
         <item>aurora_store</item>
@@ -100,6 +121,9 @@
         <item>b612</item>
         <item>b612_jimeng</item>
         <item>babel_browser</item>
+        <item>babybus</item>
+        <item>babybus_rhymes</item>
+        <item>babytree_pregnancy</item>
         <item>baicizhan</item>
         <item>baidu</item>
         <item>baidu_browser</item>
@@ -114,38 +138,55 @@
         <item>baidu_tuiguang</item>
         <item>baiguoyuan</item>
         <item>baimiao</item>
+        <item>bakasu</item>
+        <item>bandbbs_pro</item>
         <item>bangumi</item>
         <item>bank_jiangsu</item>
+        <item>bank_of_beijing</item>
         <item>bank_pingan</item>
         <item>bankcomm</item>
         <item>banyuetan</item>
+        <item>baobaoji</item>
+        <item>baohuo</item>
         <item>bar_iconpack</item>
         <item>baseus</item>
         <item>battery_guru</item>
+        <item>battery_recorder</item>
         <item>bcut</item>
+        <item>bdfun</item>
         <item>behance</item>
+        <item>beijing_yikatong</item>
+        <item>beike</item>
         <item>belong</item>
         <item>benghuai3</item>
         <item>beoplay</item>
+        <item>better_miui_express</item>
         <item>beyond_gravity</item>
+        <item>bianyuan_video</item>
         <item>bifrostv</item>
         <item>bilibili</item>
         <item>bilibili_blue</item>
         <item>bilibili_cn</item>
         <item>bilibili_comic</item>
         <item>bilibili_link</item>
+        <item>bilimiao</item>
         <item>bilipai</item>
         <item>binfen_jelly</item>
         <item>bing_dict</item>
         <item>bitwarden</item>
         <item>biubiu_jiasuqi</item>
+        <item>bizhi_lanhe</item>
+        <item>bjrcb_bank</item>
         <item>blackhouse</item>
         <item>blackmagic_camera</item>
         <item>blockads</item>
+        <item>blocker</item>
+        <item>blood_pressure_log</item>
         <item>blue_archive</item>
         <item>bluecoins</item>
         <item>blued</item>
         <item>blued_int</item>
+        <item>blued_x</item>
         <item>bluemail</item>
         <item>bluesky</item>
         <item>blurone</item>
@@ -158,8 +199,10 @@
         <item>book_douban</item>
         <item>book_jj</item>
         <item>bookshelf</item>
+        <item>bose</item>
         <item>bose_connect</item>
         <item>bosszhipin</item>
+        <item>boundo</item>
         <item>brave__liu__lan__qi</item>
         <item>breeno_next</item>
         <item>breeno_voice</item>
@@ -167,6 +210,7 @@
         <item>brother_mobile_connect</item>
         <item>browser</item>
         <item>bsz</item>
+        <item>bt_panel</item>
         <item>btkanba_player</item>
         <item>bubblegum</item>
         <item>bubeidanci</item>
@@ -183,12 +227,18 @@
         <item>byfen_gamebox</item>
         <item>c001apk</item>
         <item>c16_iconpack</item>
+        <item>cad_king</item>
+        <item>cad_quickview</item>
+        <item>cailianpress</item>
         <item>cainiao</item>
+        <item>caiyun_weather</item>
         <item>calculator</item>
         <item>calendar_d31</item>
         <item>calendar_dynamic</item>
         <item>camera</item>
         <item>camscanner</item>
+        <item>canghai_tv</item>
+        <item>canta</item>
         <item>canva</item>
         <item>caocao_driver</item>
         <item>captivemgr</item>
@@ -197,27 +247,42 @@
         <item>card_emulator_pro</item>
         <item>cardboard</item>
         <item>cardboard_camera</item>
+        <item>carrot_fantasy_4</item>
+        <item>casio_watches</item>
+        <item>cbhb_bank</item>
         <item>ccb</item>
+        <item>ccb_life</item>
         <item>ccleaner</item>
         <item>cctv_news</item>
         <item>cdb_student_loan</item>
         <item>cebbank</item>
         <item>cece</item>
+        <item>cellular_pro</item>
         <item>cesuwang</item>
+        <item>cfmoto</item>
         <item>cgb_bank</item>
         <item>chanding_kongjian</item>
+        <item>changan_uni</item>
+        <item>changsha_bank</item>
         <item>changsha_metro</item>
+        <item>changxiang_video</item>
         <item>changzhou_subway</item>
         <item>chaoniyuan_iconpack</item>
         <item>chaowujie_pack</item>
         <item>chatbox</item>
         <item>chatgpt</item>
+        <item>chatterfly_ime</item>
         <item>cheapflights</item>
         <item>chelaile</item>
+        <item>chery_qq</item>
+        <item>china_12333</item>
         <item>china_broadnet</item>
+        <item>china_customs</item>
         <item>china_daily</item>
         <item>china_eastern</item>
+        <item>china_sports_lottery</item>
         <item>china_tax</item>
+        <item>china_weather_cma</item>
         <item>chinalife_ebz</item>
         <item>chinamobile</item>
         <item>chinatelecom</item>
@@ -231,10 +296,13 @@
         <item>chrome_dev</item>
         <item>chromium</item>
         <item>chsi_xuexin</item>
+        <item>chuangong_zhijia</item>
         <item>chunqiu_native_check</item>
         <item>chushou</item>
         <item>cibaoku</item>
         <item>cict_vision</item>
+        <item>citic_bank</item>
+        <item>citic_securities</item>
         <item>cjzc</item>
         <item>clash_for_android</item>
         <item>clash_meta_for_android</item>
@@ -247,12 +315,16 @@
         <item>cldq_magnet</item>
         <item>cliff</item>
         <item>clock</item>
+        <item>cloud_pet</item>
         <item>cloudx</item>
         <item>cmb</item>
         <item>cmb_xft</item>
         <item>cmbc</item>
         <item>cmcc_aihome</item>
+        <item>cmcc_hebao</item>
+        <item>cmcc_kanjiabao</item>
         <item>cmcc_mcloud</item>
+        <item>cmcc_smartschool</item>
         <item>cms_securities</item>
         <item>cn_500px</item>
         <item>cn_gov_tax</item>
@@ -260,9 +332,11 @@
         <item>cod_mobile</item>
         <item>colmo_smarthome</item>
         <item>coloralive</item>
+        <item>colorblendr</item>
         <item>colorcapture</item>
         <item>colorful_widget</item>
         <item>coloros_enhance</item>
+        <item>coloros_font_injector</item>
         <item>coloros_mod</item>
         <item>commbank</item>
         <item>contacts</item>
@@ -274,46 +348,68 @@
         <item>cosmos_toolbox</item>
         <item>coui_expressive</item>
         <item>coui_plugin_tuner</item>
+        <item>cqrcb_bank</item>
+        <item>craftecho_icons</item>
+        <item>crossdesk</item>
         <item>crystal_pebble</item>
         <item>csdn</item>
+        <item>csg_palmhall</item>
+        <item>ctfile_disk</item>
         <item>ctrip</item>
         <item>ctrl_plus</item>
         <item>cube_iconpack</item>
         <item>curtayn_cube</item>
         <item>curtayn_duo</item>
         <item>cute_lifebuoy_pack</item>
+        <item>cuto_wallpaper</item>
         <item>cytus_ii</item>
         <item>cz_file_manager</item>
         <item>cz_texteditor</item>
         <item>d115</item>
+        <item>daan_laile</item>
+        <item>daishu_read_lite</item>
         <item>damai</item>
         <item>damon_ps2</item>
         <item>dancing_line</item>
         <item>dandelion</item>
+        <item>dangbei_home</item>
+        <item>dangdang_flashcheck</item>
         <item>daodai</item>
         <item>daojucheng</item>
         <item>daomeng_space</item>
+        <item>dashixiong_tv</item>
         <item>data_monitor</item>
         <item>databackup</item>
         <item>datong_dict</item>
+        <item>dawn_heroes</item>
         <item>daxue_soutijiang</item>
         <item>daydream</item>
         <item>days_matter</item>
+        <item>ddpai</item>
         <item>dead_cells</item>
         <item>dear_translate</item>
+        <item>decibel_tool</item>
+        <item>deepal_auto</item>
         <item>deepseek</item>
+        <item>deli_e</item>
         <item>deli_qutietie</item>
         <item>delta_force</item>
+        <item>dessmann_smart</item>
         <item>dev_tools_trinea</item>
         <item>devcheck</item>
+        <item>dhizuku</item>
         <item>di__wu__ren__ge</item>
         <item>dian__zi__you__jian</item>
         <item>dianbiao</item>
         <item>diangong_exam</item>
         <item>dianping</item>
+        <item>dianzhang_zhipin</item>
+        <item>dida_driver</item>
         <item>dida_music</item>
+        <item>dida_travel</item>
         <item>didi</item>
         <item>didi_driver</item>
+        <item>didi_enterprise</item>
         <item>digit</item>
         <item>dikong</item>
         <item>ding__dong__fm__dian__tai</item>
@@ -323,27 +419,35 @@
         <item>discord</item>
         <item>diting_app</item>
         <item>diyidan</item>
+        <item>dji_fly</item>
         <item>dji_lightcut</item>
         <item>dji_mimo</item>
+        <item>dlmf_word</item>
         <item>dmzj</item>
         <item>dnf_zhushou</item>
         <item>dock_walls</item>
+        <item>doka_camera</item>
         <item>dolphin</item>
+        <item>dolphin_emu</item>
         <item>dongbao_ygzj</item>
         <item>dongchedi</item>
+        <item>dongfeng_nissan</item>
         <item>donghuabizhi</item>
         <item>dongka_kongjian</item>
+        <item>dongman_gongheguo</item>
         <item>dongqiudi</item>
         <item>dont_starve</item>
         <item>dou__sheng__sheng</item>
         <item>douban</item>
         <item>doubao</item>
+        <item>doubao_aixue</item>
         <item>doubao_ime</item>
         <item>doudian</item>
         <item>douyin</item>
         <item>douyin_alt</item>
         <item>douyin_jingxuan</item>
         <item>douyin_lite</item>
+        <item>douyin_livepro</item>
         <item>douyin_mall</item>
         <item>douyutv</item>
         <item>download</item>
@@ -357,15 +461,20 @@
         <item>duckduckgo</item>
         <item>duia</item>
         <item>duitang</item>
+        <item>dujia_ai</item>
         <item>dujia_news</item>
         <item>duoduo_jinbao</item>
         <item>duoduo_tv</item>
         <item>duokan_reader</item>
         <item>duolingo</item>
         <item>duoshan</item>
+        <item>dushe_movie</item>
         <item>duxiaoman</item>
         <item>dxy</item>
+        <item>dxy_mama</item>
+        <item>dxy_med_helper</item>
         <item>dynamic_spot</item>
+        <item>dyoo</item>
         <item>e_fuzhou</item>
         <item>ea_fc_mobile</item>
         <item>earth</item>
@@ -373,9 +482,14 @@
         <item>eastmoney</item>
         <item>easy_download</item>
         <item>easy_share</item>
+        <item>easybox</item>
+        <item>ecasc</item>
         <item>ecloud</item>
         <item>ecovacs_home</item>
+        <item>edifier_connect</item>
+        <item>edrawmax</item>
         <item>edxposed_manager</item>
+        <item>eggy_party</item>
         <item>eh_viewer</item>
         <item>ehai_car</item>
         <item>ehuiban</item>
@@ -414,19 +528,26 @@
         <item>fake_location</item>
         <item>faloo_bookreader</item>
         <item>famijia</item>
+        <item>family_album_usa</item>
         <item>fan__qie__mian__fei__xiao__shuo</item>
+        <item>fanchen_themes</item>
         <item>fangxun_iconpack</item>
         <item>fangyun_icons</item>
         <item>fanqie_fm</item>
         <item>fanqie_writer</item>
+        <item>fastcode_lite</item>
         <item>fasthub</item>
         <item>fasttap_adb</item>
+        <item>faw_vw</item>
         <item>faxianjc</item>
         <item>fcmfix_coloros</item>
         <item>feedly</item>
+        <item>feimao_manager</item>
         <item>feishu</item>
         <item>feizhu</item>
+        <item>fenbi</item>
         <item>feng__chao</item>
+        <item>fengniao_crowdsource</item>
         <item>fengshou_hulian</item>
         <item>fengwei_camera</item>
         <item>fenqile</item>
@@ -437,6 +558,7 @@
         <item>files</item>
         <item>files_go</item>
         <item>filmix_lut</item>
+        <item>filterbox_notif</item>
         <item>firefox</item>
         <item>firefox_focus</item>
         <item>fit</item>
@@ -448,7 +570,9 @@
         <item>flatco_iconpack</item>
         <item>flclash</item>
         <item>flipboard</item>
+        <item>floating_clock</item>
         <item>fluent_icon_pack</item>
+        <item>fluffy_free_pack</item>
         <item>fluffy_panda_pack</item>
         <item>fluid_n_g</item>
         <item>flyme_jihe</item>
@@ -458,6 +582,7 @@
         <item>flyme_wujie</item>
         <item>folia_app</item>
         <item>fomz</item>
+        <item>font2mtz</item>
         <item>font_editor</item>
         <item>fontweight_adjust</item>
         <item>fooview</item>
@@ -466,24 +591,34 @@
         <item>fotor_jiying</item>
         <item>foxit_pdf</item>
         <item>frdic</item>
+        <item>free_dock</item>
+        <item>freedium</item>
         <item>freeshift</item>
         <item>frosted_glass_0203</item>
         <item>frosted_iconpack</item>
         <item>frosted_mm</item>
         <item>fruit_ninja</item>
         <item>fsbi</item>
+        <item>fuck_for_vip</item>
         <item>fuguang_weilan</item>
+        <item>fujifilm_print_utility</item>
+        <item>fund_e_account</item>
         <item>fusion_app</item>
         <item>fusion_updater</item>
         <item>gallery</item>
         <item>game_sdorica</item>
         <item>game_space</item>
         <item>gamehub_egggame</item>
+        <item>gankuaiban</item>
         <item>gaode_maps</item>
+        <item>gaoding_watermark</item>
+        <item>gaotie_guanjia</item>
         <item>gboard</item>
+        <item>gc_tune</item>
         <item>gdnx_bank</item>
         <item>ge__chuang__gong__zuo__tai</item>
         <item>geek360</item>
+        <item>geektime</item>
         <item>gei__wei__lai__xie__feng__xin</item>
         <item>generali_china</item>
         <item>geometric_weather</item>
@@ -495,13 +630,16 @@
         <item>gkd_xap</item>
         <item>global_high_refresh</item>
         <item>global_icon_pack</item>
+        <item>global_speedtest</item>
         <item>glossy_icon_project</item>
         <item>glow_hdr</item>
         <item>glyph_notify</item>
         <item>gmail</item>
+        <item>go_installer</item>
         <item>gogogo</item>
         <item>gohosts</item>
         <item>gongan_ywtb</item>
+        <item>gongkao_leida</item>
         <item>good_guardians</item>
         <item>good_lock</item>
         <item>google</item>
@@ -518,6 +656,7 @@
         <item>google_home</item>
         <item>google_maps</item>
         <item>google_message</item>
+        <item>google_notebooklm</item>
         <item>google_one</item>
         <item>google_opinion_rewards</item>
         <item>google_pay</item>
@@ -540,36 +679,52 @@
         <item>googleplay</item>
         <item>gopeed</item>
         <item>gotokeep</item>
+        <item>gov_service_cn</item>
         <item>grab</item>
         <item>grace_settings</item>
         <item>gree_plus</item>
         <item>greenify</item>
         <item>grok</item>
+        <item>grok_bot</item>
         <item>gta_sa</item>
         <item>guang__huan__zhu__shou</item>
+        <item>guangxi_hrss</item>
         <item>guangxinongxin</item>
         <item>guangya_cloud</item>
         <item>guanzhi_meiriyiwen</item>
+        <item>guazi</item>
         <item>guga_community</item>
         <item>guitartuna</item>
         <item>guizhou_rcb</item>
         <item>gumtree</item>
         <item>guo__jia__wang__luo__shen__fen__ren__zheng</item>
         <item>guojiang_video</item>
+        <item>guojitong</item>
+        <item>guomen_police</item>
         <item>guotie_jixun</item>
+        <item>gwm_auto</item>
+        <item>h3c_magic</item>
         <item>habits</item>
         <item>haier_smarthome</item>
         <item>hail_freezer</item>
         <item>hainan_airlines</item>
+        <item>haixue_academy</item>
         <item>haka_comic</item>
+        <item>halotv_assistant</item>
         <item>han1meviewer</item>
         <item>hangouts</item>
+        <item>hangzhou_metro</item>
         <item>hanju_tv</item>
+        <item>hankou_bank</item>
         <item>hanks_notes</item>
         <item>hao__you__kuai__bao</item>
+        <item>hao_deng</item>
         <item>haoce</item>
+        <item>haodf_online</item>
         <item>haoka_172</item>
         <item>haoyi_app</item>
+        <item>haoyisheng</item>
+        <item>happ_proxy</item>
         <item>happyelements</item>
         <item>harmonyos6_icons</item>
         <item>harmonyos_next_3d</item>
@@ -582,6 +737,8 @@
         <item>hellobike</item>
         <item>hellobike_hitch</item>
         <item>hema</item>
+        <item>hema_theater</item>
+        <item>hengji_note</item>
         <item>hentaipark</item>
         <item>heping_yingdi</item>
         <item>hermit</item>
@@ -590,19 +747,33 @@
         <item>heytap_headset</item>
         <item>hghub</item>
         <item>hiby_music</item>
+        <item>hide_my_applist</item>
+        <item>hifox</item>
         <item>hiker</item>
         <item>hikvision_dashcam</item>
+        <item>hikvision_yunmou</item>
         <item>hima_auto</item>
         <item>hisense_aijia</item>
         <item>hma_oss</item>
         <item>holi_weather</item>
+        <item>home_workout</item>
         <item>hometint</item>
+        <item>hometweaks</item>
         <item>hong_iconpack</item>
         <item>hongguo_duanju</item>
         <item>hongguo_manju</item>
         <item>hongguo_res</item>
         <item>honkai_starrail</item>
+        <item>honor_ai_space</item>
+        <item>honor_carlink</item>
+        <item>honor_docs</item>
+        <item>honor_find_device</item>
+        <item>honor_health</item>
         <item>honor_luminous</item>
+        <item>honor_minor_mode</item>
+        <item>honor_remote_assist</item>
+        <item>honor_updater</item>
+        <item>honor_vmall</item>
         <item>hook_model</item>
         <item>hookvip</item>
         <item>hoyoget</item>
@@ -610,34 +781,55 @@
         <item>hsbank</item>
         <item>hsbb</item>
         <item>hsrj</item>
+        <item>huabanlv</item>
+        <item>huabao_zhitou</item>
         <item>huafen_large_pack</item>
         <item>huajin_securities</item>
         <item>huantai_toolbox</item>
+        <item>huashijie_pro</item>
         <item>huawei_hilink</item>
+        <item>huawei_ilearning</item>
+        <item>huawei_itravel</item>
+        <item>huawei_research</item>
         <item>huawei_smarthome</item>
+        <item>huawei_wear_guard</item>
+        <item>huawei_xinsheng</item>
         <item>huaxiaozhu_driver</item>
         <item>huaxiaozhu_rider</item>
+        <item>huayi_cme</item>
+        <item>huayi_med_edu</item>
         <item>huazhu</item>
+        <item>hubei_bank</item>
         <item>huihuaweijian</item>
         <item>huluxia</item>
         <item>hungrypanda</item>
         <item>hunhepan</item>
+        <item>huolala</item>
+        <item>huolong_manju</item>
         <item>hupu</item>
         <item>hupu_shihuo</item>
         <item>huya_plus</item>
         <item>huyazhibo</item>
+        <item>hyper_first</item>
+        <item>hyper_mtz</item>
         <item>hyper_privacy_guard</item>
         <item>hyper_themetool</item>
+        <item>hyper_toolbox</item>
         <item>hyperbar</item>
         <item>hyperbreak_dev</item>
         <item>hyperceiler</item>
         <item>hyperchanger</item>
+        <item>hyperclipfix</item>
+        <item>hyperhalo</item>
         <item>hyperintervals</item>
         <item>hyperisland</item>
+        <item>hyperlight</item>
         <item>hyperos_anime_pack</item>
+        <item>hypertheme</item>
         <item>hyxd</item>
         <item>i_nuaa</item>
         <item>i_reader</item>
+        <item>i_shenzhen</item>
         <item>iamachair</item>
         <item>icbc</item>
         <item>icbc_elife</item>
@@ -648,18 +840,23 @@
         <item>icon_editor</item>
         <item>icon_packer</item>
         <item>iconpack_creator</item>
+        <item>iconpack_studio</item>
         <item>idm_plus</item>
         <item>idroid</item>
         <item>ifanr</item>
+        <item>iflyrec</item>
         <item>ifont</item>
         <item>ifttt</item>
         <item>iherb</item>
         <item>ikan_video</item>
+        <item>ikang_health</item>
         <item>ikuuuvpn</item>
         <item>im_motors</item>
         <item>image_compare</item>
         <item>image_toolbox</item>
         <item>imeihua</item>
+        <item>immersive_translate</item>
+        <item>imou_lecheng</item>
         <item>implosion</item>
         <item>imzhiqiang_time</item>
         <item>in_jiashan</item>
@@ -668,6 +865,7 @@
         <item>ingress</item>
         <item>ingress_prime</item>
         <item>ink_jade_dragon</item>
+        <item>inshot_editor</item>
         <item>instagram</item>
         <item>installerx_revived</item>
         <item>integrity_checker</item>
@@ -676,6 +874,7 @@
         <item>ios27_dark</item>
         <item>ios27_glass_v2</item>
         <item>ios_c16</item>
+        <item>iptv_player</item>
         <item>iqiyi</item>
         <item>irenshi</item>
         <item>iscreen</item>
@@ -687,6 +886,7 @@
         <item>javdb</item>
         <item>jd</item>
         <item>jd_car</item>
+        <item>jd_health</item>
         <item>jd_jinrong</item>
         <item>jd_joyai</item>
         <item>jd_lite</item>
@@ -696,14 +896,18 @@
         <item>ji__pin__fei__che__ji__jie</item>
         <item>jiakao_122</item>
         <item>jiakao_baodian</item>
+        <item>jiakao_baodian_moto</item>
         <item>jian_zhushou</item>
         <item>jianguo_iconpack</item>
+        <item>jiangxi_rural_bank</item>
+        <item>jiankang_gansu</item>
         <item>jianxun</item>
         <item>jianying</item>
         <item>jiaoyicat</item>
         <item>jiaoyimao</item>
         <item>jiaxing_bank</item>
         <item>jie__ya__suo__quan__neng__wang</item>
+        <item>jieya_helper</item>
         <item>jike</item>
         <item>jimeng_ai</item>
         <item>jin__chan__chan__zhi__zhan</item>
@@ -712,11 +916,18 @@
         <item>jing__fen</item>
         <item>jingjie_adblock</item>
         <item>jingjie_iconpack</item>
+        <item>jingzhun_speed</item>
+        <item>jining_bank</item>
+        <item>jinjiang_hotels</item>
+        <item>jinshitong</item>
         <item>jisu_browser</item>
+        <item>jiumi</item>
         <item>jiwu_box</item>
+        <item>jj_doudizhu</item>
         <item>jmail</item>
         <item>jmcomic3</item>
         <item>jmcomicx</item>
+        <item>jojo_read</item>
         <item>jump</item>
         <item>k_9__mail</item>
         <item>ka_music</item>
@@ -725,8 +936,10 @@
         <item>kakaotalk</item>
         <item>kan_xiuzhou</item>
         <item>kaochong</item>
+        <item>kaopuren</item>
         <item>kaoshibao</item>
         <item>kazumi</item>
+        <item>kb_video_factory</item>
         <item>keep</item>
         <item>keepass_2_android</item>
         <item>keke_video</item>
@@ -737,20 +950,30 @@
         <item>kikoflu</item>
         <item>kimi_ai</item>
         <item>kindle</item>
+        <item>kingsoft_koa</item>
         <item>kitchen_stories</item>
+        <item>kito_browser</item>
         <item>kiwi_browser</item>
+        <item>kmplayer_plus</item>
         <item>kmroot</item>
         <item>knowspace</item>
+        <item>komi_store</item>
         <item>komikku</item>
         <item>kotatsu</item>
         <item>kototoro</item>
+        <item>ktvme</item>
         <item>kuaidi100</item>
         <item>kuaidui_ai</item>
         <item>kuaifaka</item>
+        <item>kuaikan_comic</item>
         <item>kuaishou</item>
         <item>kuaishou_nebula</item>
+        <item>kuaiya_vpn</item>
+        <item>kuaiya_zapya</item>
         <item>kugou_lite</item>
+        <item>kugou_live</item>
         <item>kugou_music</item>
+        <item>kuro_bbs</item>
         <item>kuwo_music</item>
         <item>kysc_fatcat</item>
         <item>la_chuxing</item>
@@ -759,10 +982,17 @@
         <item>la_qingyuan</item>
         <item>la_xinfang</item>
         <item>laddervpn</item>
+        <item>laifen</item>
+        <item>laishang_bank</item>
         <item>lanbai_search</item>
         <item>landrop</item>
+        <item>lanjiemao</item>
         <item>lantern</item>
+        <item>lanxin_toolbox</item>
+        <item>lanyun_accel</item>
         <item>lanyun_disk</item>
+        <item>lanzhou_bank</item>
+        <item>last_z</item>
         <item>lastpass</item>
         <item>lawnchair</item>
         <item>lawnicons</item>
@@ -770,12 +1000,16 @@
         <item>leafpic</item>
         <item>leapmotor</item>
         <item>lebo_cast</item>
+        <item>leica_fusion</item>
         <item>leica_lux_cn</item>
+        <item>leica_moment</item>
         <item>leisu_sports</item>
         <item>lenovo_smartpan</item>
         <item>lens_launcher</item>
         <item>leoao_fitness</item>
         <item>li__tiao__tiao</item>
+        <item>li_auto</item>
+        <item>lianjia</item>
         <item>libchecker</item>
         <item>liepin</item>
         <item>light_beauty</item>
@@ -786,24 +1020,38 @@
         <item>linewebtoon</item>
         <item>lingguang</item>
         <item>lingjing_theme</item>
+        <item>lingxin_work</item>
         <item>linksys</item>
+        <item>liquid_glass_dock</item>
         <item>liquid_glass_pack</item>
+        <item>liquiddock4</item>
+        <item>liquidtab</item>
         <item>liuguang_glass_anime</item>
         <item>liuguang_glass_v2</item>
         <item>liuguang_helper</item>
+        <item>liuzhou_files</item>
         <item>live_cc</item>
         <item>lls</item>
         <item>localsend</item>
         <item>lofter</item>
         <item>lol_friend</item>
+        <item>lossless_music</item>
         <item>lovebizhi</item>
         <item>lovely_iconpack</item>
+        <item>lsposed</item>
         <item>lsr_themefeedback</item>
+        <item>luanqibazao</item>
         <item>luckin_coffee</item>
+        <item>luckytool</item>
         <item>ludashi</item>
+        <item>lumix_lab</item>
+        <item>lumix_sync</item>
         <item>luo__ke__wang__guo__shi__jie</item>
+        <item>luoyin_music</item>
         <item>lushi</item>
         <item>lv__fa__shi__ying__di</item>
+        <item>lvcha_vpn</item>
+        <item>lx_music</item>
         <item>lxqw</item>
         <item>ma__yi__a__fu</item>
         <item>mada_travel</item>
@@ -823,23 +1071,31 @@
         <item>mango_tv</item>
         <item>manhuaren</item>
         <item>manus_ai</item>
+        <item>manwa3</item>
         <item>manwa4</item>
         <item>manyou</item>
         <item>maomao_oppo</item>
         <item>maoyan</item>
         <item>maoyan_pro</item>
         <item>maple_detect</item>
+        <item>marco_movie</item>
         <item>math_formulas</item>
+        <item>mca_minzhengtong</item>
         <item>mcdonalds</item>
         <item>md3_icon_forge</item>
+        <item>medical_ebook</item>
+        <item>medium_reader</item>
         <item>meeye</item>
         <item>mega</item>
+        <item>mehood</item>
         <item>mei__tuan__you__xuan</item>
         <item>meili_xiuxing</item>
+        <item>meiliao_beauty</item>
         <item>meilox</item>
         <item>meitu</item>
         <item>meitu_wink</item>
         <item>meituan</item>
+        <item>meituan_crowdsource</item>
         <item>meiyan_camera</item>
         <item>meiying_flyme</item>
         <item>meiyou</item>
@@ -848,10 +1104,13 @@
         <item>message</item>
         <item>metro</item>
         <item>mhxy_zxqy</item>
+        <item>mhxzx_game</item>
         <item>mi_control_center</item>
+        <item>mi_health_research</item>
         <item>mi_home</item>
         <item>mi_router</item>
         <item>miaomiaozhe</item>
+        <item>miband_bridge</item>
         <item>microg_re</item>
         <item>microsoft_365_copilot</item>
         <item>microsoft_authenticator</item>
@@ -871,10 +1130,16 @@
         <item>ming__chao</item>
         <item>mingrifangzhou</item>
         <item>mini_metro</item>
+        <item>minimal_resume</item>
         <item>minimax_code</item>
         <item>mino_4k</item>
+        <item>mino_app</item>
         <item>mint_bookkeeping</item>
+        <item>minzhengtong</item>
         <item>miru</item>
+        <item>missevan_fm</item>
+        <item>mitu_watch</item>
+        <item>miui_app_vault</item>
         <item>miui_auto_task</item>
         <item>miui_bbs</item>
         <item>miui_browser</item>
@@ -884,6 +1149,7 @@
         <item>miui_clock</item>
         <item>miui_compass</item>
         <item>miui_contacts</item>
+        <item>miui_creation</item>
         <item>miui_downloads</item>
         <item>miui_fileexplorer</item>
         <item>miui_gallery</item>
@@ -894,8 +1160,10 @@
         <item>miui_health</item>
         <item>miui_market</item>
         <item>miui_miservice</item>
+        <item>miui_mitime</item>
         <item>miui_music</item>
         <item>miui_note</item>
+        <item>miui_passwords</item>
         <item>miui_phone</item>
         <item>miui_recorder</item>
         <item>miui_remote</item>
@@ -913,6 +1181,7 @@
         <item>miui_xiao_ai</item>
         <item>miuix</item>
         <item>mix_explorer</item>
+        <item>mixue</item>
         <item>mjweather</item>
         <item>mjweather_light</item>
         <item>mobai</item>
@@ -930,19 +1199,23 @@
         <item>momogram</item>
         <item>monet_icons</item>
         <item>monet_lines_iconpack</item>
+        <item>monetsu</item>
         <item>monkeybook</item>
         <item>monument</item>
         <item>monument2</item>
+        <item>mooda</item>
         <item>moonlight</item>
         <item>moonreader</item>
         <item>morphe</item>
         <item>mosoteach</item>
+        <item>motorfans</item>
         <item>mova_home</item>
         <item>move_to_miui</item>
         <item>mr_translator</item>
         <item>mtglq</item>
         <item>mtgp_lol</item>
         <item>mtwm</item>
+        <item>multi_system_toolbox</item>
         <item>multitts</item>
         <item>muran_iconpack</item>
         <item>muse_app</item>
@@ -953,13 +1226,17 @@
         <item>musicfree</item>
         <item>musicfx</item>
         <item>mx_player</item>
+        <item>my_diary</item>
+        <item>my_honor</item>
         <item>my_nanjing</item>
         <item>my_realme</item>
         <item>my_weather_cat</item>
         <item>mybank</item>
+        <item>mydv_tv</item>
         <item>mygov</item>
         <item>mysagov</item>
         <item>nab_bank</item>
+        <item>nagram</item>
         <item>nagram_xf</item>
         <item>nami_ai</item>
         <item>nan__fang__hang__kong</item>
@@ -967,29 +1244,37 @@
         <item>nanguayingshi</item>
         <item>nanning_guidaojiaotong</item>
         <item>nano_iconpack_tools</item>
+        <item>naruto_mobile</item>
         <item>national_antifraud</item>
         <item>national_medical_insurance</item>
         <item>nba2k_allstar</item>
         <item>nba2k_helper</item>
         <item>nba_strongest</item>
         <item>nearme_game_center</item>
+        <item>nekobox</item>
         <item>nekogram</item>
         <item>neon_clock_iconpack</item>
+        <item>neoplayer</item>
         <item>neriplayer</item>
+        <item>netac_istorage</item>
         <item>netcare</item>
         <item>netease_cartoonreader</item>
         <item>netease_cloudgame</item>
         <item>netease_cloudmusic</item>
         <item>netease_filmly</item>
+        <item>netease_mail</item>
         <item>netease_moba</item>
         <item>netease_news</item>
         <item>netease_uu</item>
         <item>netease_uuremote</item>
         <item>netflix</item>
+        <item>neverness_to_everness</item>
         <item>nevo</item>
+        <item>newbox</item>
         <item>newpipe</item>
         <item>next_light_pack</item>
         <item>next_player</item>
+        <item>nfc_tool</item>
         <item>nga</item>
         <item>nga_git</item>
         <item>niagara_launcher</item>
@@ -998,11 +1283,14 @@
         <item>nice</item>
         <item>night_of_the_full_moon</item>
         <item>nike</item>
+        <item>ninebot</item>
         <item>ninepatch_editor</item>
         <item>nintendo_switch_online</item>
         <item>nishuihan</item>
+        <item>niuniu_video</item>
         <item>niwodangnian</item>
         <item>no_mans_sky</item>
+        <item>noactive</item>
         <item>nokia_speedtest5g</item>
         <item>nord_vpn</item>
         <item>nothing_adaptive_icons</item>
@@ -1010,14 +1298,20 @@
         <item>notion</item>
         <item>novalauncher</item>
         <item>novasetting</item>
+        <item>novel_hook</item>
         <item>novelmanager</item>
+        <item>nowcoder</item>
         <item>np_manager</item>
         <item>ntfy</item>
         <item>nubia_theme_studio</item>
+        <item>nutstore</item>
+        <item>obsidian_md</item>
         <item>octohide_vpn</item>
         <item>office_365_admin</item>
         <item>office_lens</item>
         <item>ofo</item>
+        <item>ofont</item>
+        <item>oi_share</item>
         <item>okpassword_days</item>
         <item>okta</item>
         <item>oldroll</item>
@@ -1043,6 +1337,7 @@
         <item>oolong_client</item>
         <item>open2share</item>
         <item>open_backrooms</item>
+        <item>open_netcafe</item>
         <item>openhub</item>
         <item>opera</item>
         <item>oplayer_pro</item>
@@ -1053,6 +1348,7 @@
         <item>oppo_app_store</item>
         <item>oppo_app_store_alt</item>
         <item>oppo_bookstore</item>
+        <item>oppo_breeno_keyboard</item>
         <item>oppo_breeno_memory</item>
         <item>oppo_breeno_shortcuts</item>
         <item>oppo_browser</item>
@@ -1115,26 +1411,39 @@
         <item>oppo_tips</item>
         <item>oppo_translate</item>
         <item>oppo_translate_alt</item>
+        <item>oppo_tv_assistant</item>
         <item>oppo_video</item>
         <item>oppo_wallet</item>
         <item>oppo_weather</item>
         <item>oppo_weather_alt</item>
         <item>oppopods</item>
+        <item>orange_statusbar</item>
         <item>originalwish_iconpack</item>
+        <item>originos7_classic_pack</item>
         <item>originos7_dark</item>
+        <item>originos_theme_tool</item>
         <item>oringe_vr</item>
+        <item>orvia</item>
+        <item>orvibo_home</item>
         <item>os_iconpack</item>
         <item>os_sliders</item>
+        <item>ouchn_app</item>
         <item>outline_wiki</item>
         <item>outlook</item>
+        <item>ovital_map</item>
         <item>package_installer</item>
+        <item>package_viewer</item>
+        <item>paijitang</item>
         <item>panda_mobile</item>
+        <item>panda_theme_tool</item>
         <item>pandatv</item>
         <item>paopao_ime</item>
         <item>papago_focus</item>
         <item>payback3</item>
         <item>paypal</item>
         <item>pdd</item>
+        <item>pdf_converter</item>
+        <item>pdfgear</item>
         <item>peak_brain</item>
         <item>peini</item>
         <item>people_watch</item>
@@ -1143,9 +1452,11 @@
         <item>perfect_one_ii</item>
         <item>perfect_viewer</item>
         <item>perfect_world_esports</item>
+        <item>perfectone_beta_pack</item>
         <item>perfectone_iconpack</item>
         <item>phoenix_ai_english</item>
         <item>phone</item>
+        <item>phone_probe</item>
         <item>phonograph</item>
         <item>photo_all_film</item>
         <item>photoeditor</item>
@@ -1159,9 +1470,13 @@
         <item>picc_insurance</item>
         <item>picsart</item>
         <item>picture_renamer</item>
+        <item>picturethis</item>
+        <item>picwish</item>
+        <item>pikpak</item>
         <item>piliplus</item>
         <item>ping_vpn</item>
         <item>pingan_carowner</item>
+        <item>pingan_securities</item>
         <item>pingchuan_beautify</item>
         <item>pinterest</item>
         <item>pipixia</item>
@@ -1174,6 +1489,7 @@
         <item>pixivhelperlite</item>
         <item>pkg_inspector</item>
         <item>pkg_names_viewer</item>
+        <item>plant_parent</item>
         <item>playstation</item>
         <item>plenty_weather</item>
         <item>plus</item>
@@ -1181,14 +1497,18 @@
         <item>poe_ai</item>
         <item>poison_t_iconpack</item>
         <item>polarr</item>
+        <item>police_uncle</item>
         <item>pony_emulator</item>
         <item>poppin_iconpack</item>
         <item>potato</item>
         <item>power_clean</item>
+        <item>power_dumper</item>
+        <item>power_exempt</item>
         <item>poweramp</item>
         <item>powerpoint</item>
         <item>ppiicc</item>
         <item>ppsspp</item>
+        <item>proccd</item>
         <item>protonmail</item>
         <item>proximity_sensor</item>
         <item>psbc</item>
@@ -1210,6 +1530,7 @@
         <item>pvz_2</item>
         <item>pvz_3</item>
         <item>pvz_hybrid</item>
+        <item>pvz_war_of_card</item>
         <item>pydroid3</item>
         <item>qbittorrent_remote</item>
         <item>qcloud</item>
@@ -1220,6 +1541,7 @@
         <item>qiandao_echo</item>
         <item>qianji</item>
         <item>qianshou</item>
+        <item>qiaoan_smart</item>
         <item>qimao_novel</item>
         <item>qimiao_installer</item>
         <item>qimiao_search</item>
@@ -1229,10 +1551,14 @@
         <item>qingdao_metro</item>
         <item>qingni_iconpack</item>
         <item>qingniwu_penguin</item>
+        <item>qingting_music</item>
         <item>qingtingyingyu</item>
+        <item>qingxing_video</item>
         <item>qingzhi_liuguang</item>
+        <item>qinlin_edoor</item>
         <item>qishui_music</item>
         <item>qishui_wallpaper</item>
+        <item>qiumishuo</item>
         <item>qpay</item>
         <item>qq</item>
         <item>qq_ac</item>
@@ -1240,8 +1566,10 @@
         <item>qq_inputs</item>
         <item>qq_jp</item>
         <item>qq_music_local_player</item>
+        <item>qq_reader</item>
         <item>qqmail</item>
         <item>qqmusic</item>
+        <item>qqmusic_lite</item>
         <item>qqtoken</item>
         <item>qqzc</item>
         <item>qr_barcode_scanner</item>
@@ -1251,14 +1579,18 @@
         <item>quark_clouddrive</item>
         <item>quark_scanking</item>
         <item>quehua_icons</item>
+        <item>quetta_browser</item>
         <item>quick_pic</item>
         <item>quickedit</item>
         <item>qunar</item>
         <item>qzone</item>
         <item>r_installer</item>
         <item>radio</item>
+        <item>radiohub</item>
         <item>radioinfo</item>
         <item>rar</item>
+        <item>rc_tool</item>
+        <item>readpad_whiteboard</item>
         <item>readvibe</item>
         <item>ready_iconpack</item>
         <item>realme_community</item>
@@ -1270,8 +1602,10 @@
         <item>redhouse_iconpack</item>
         <item>redraw_e_iconpack</item>
         <item>reex_player</item>
+        <item>rektec_serviceone</item>
         <item>relens</item>
         <item>remitly</item>
+        <item>renrentong_space</item>
         <item>ret_1_3_iconpack</item>
         <item>ret_iconpack</item>
         <item>retro_music</item>
@@ -1286,9 +1620,15 @@
         <item>roundcorner</item>
         <item>rrtv</item>
         <item>rtmart_fresh</item>
+        <item>ruler_measure</item>
         <item>ruoshui_toolbox</item>
+        <item>ruru_detector</item>
         <item>ruying_swatch_pack</item>
+        <item>safety_risk_monitor</item>
+        <item>saic_vw</item>
         <item>sakuracat</item>
+        <item>salt_audio_analyzer</item>
+        <item>salt_note</item>
         <item>salt_player</item>
         <item>sam_helper</item>
         <item>sams_club</item>
@@ -1300,7 +1640,9 @@
         <item>samsung_camera</item>
         <item>samsung_camera_assistant</item>
         <item>samsung_clock</item>
+        <item>samsung_cloud</item>
         <item>samsung_contacts</item>
+        <item>samsung_device_care</item>
         <item>samsung_display_assistant</item>
         <item>samsung_email</item>
         <item>samsung_files</item>
@@ -1341,6 +1683,7 @@
         <item>samsung_tips</item>
         <item>samsung_wearable</item>
         <item>samsung_weather</item>
+        <item>saobei</item>
         <item>scene</item>
         <item>sd_nongxin_bank</item>
         <item>sdcleaner</item>
@@ -1354,49 +1697,92 @@
         <item>seekbooks</item>
         <item>sense2_iconpack</item>
         <item>sense_icon_pack</item>
+        <item>sesame_ag</item>
+        <item>sesame_m</item>
         <item>settings</item>
         <item>sf_express</item>
         <item>sgcc_echarge</item>
         <item>shadowrocket_v2cross</item>
+        <item>shaft_pixiv</item>
         <item>shanbay_listen</item>
         <item>shanbay_news</item>
         <item>shanbei_words</item>
         <item>shanghai_parking</item>
         <item>shansong</item>
+        <item>shansong_rider</item>
         <item>share</item>
         <item>sharepoint</item>
         <item>shark_theater</item>
         <item>shazam</item>
+        <item>sheepskip</item>
         <item>shellpro_screenshot</item>
         <item>shengxia_baimiao</item>
         <item>shengxia_dopamine</item>
+        <item>shenqi_apps</item>
         <item>shenqi_browser</item>
         <item>shenzhen_rcb</item>
+        <item>shiqi_iconpack</item>
         <item>shixu_iconpack</item>
         <item>shixu_pro_pack</item>
         <item>shizuku</item>
+        <item>shizuku_runner</item>
         <item>shortcut_creator</item>
+        <item>shortx</item>
         <item>shu__zi__ren__min__bi</item>
         <item>shuimitao_video</item>
         <item>shuiyinbao</item>
         <item>shuluo_shield</item>
         <item>shuttle</item>
         <item>sibionics_cgm</item>
+        <item>sichuan_rural_bank</item>
         <item>silenthill_downpour</item>
         <item>sim_toolkit</item>
+        <item>simplehookr</item>
+        <item>sina_mail</item>
         <item>sinopec_haoke</item>
         <item>sitong_launcher</item>
+        <item>sjcam_zone</item>
         <item>sketchbook</item>
         <item>skyworth_smartcloud</item>
+        <item>slam_dunk_game</item>
         <item>sleep</item>
+        <item>slidebox</item>
         <item>smart_launcher</item>
         <item>smart_xiaolian</item>
+        <item>smartedu_cn</item>
+        <item>smartisan_app_store</item>
+        <item>smartisan_bigbang</item>
+        <item>smartisan_browser</item>
+        <item>smartisan_calculator</item>
+        <item>smartisan_calendar</item>
+        <item>smartisan_camera</item>
+        <item>smartisan_clock</item>
+        <item>smartisan_cloud</item>
+        <item>smartisan_cloud_agent</item>
+        <item>smartisan_compass</item>
+        <item>smartisan_gallery</item>
+        <item>smartisan_handshaker</item>
         <item>smartisan_icon_hub</item>
         <item>smartisan_idearpills</item>
+        <item>smartisan_ime</item>
+        <item>smartisan_infinite_screen</item>
+        <item>smartisan_launcher</item>
+        <item>smartisan_message</item>
+        <item>smartisan_music</item>
         <item>smartisan_notes</item>
+        <item>smartisan_onestep</item>
         <item>smartisan_os_pack</item>
+        <item>smartisan_phone</item>
+        <item>smartisan_remote_assist</item>
         <item>smartisan_ribbon_pack</item>
+        <item>smartisan_screen_recorder</item>
+        <item>smartisan_search</item>
+        <item>smartisan_security</item>
+        <item>smartisan_settings</item>
+        <item>smartisan_sound_recorder</item>
         <item>smartisan_store</item>
+        <item>smartisan_updater</item>
+        <item>smartisan_weather</item>
         <item>smartisan_with_md</item>
         <item>smzdm</item>
         <item>snailread</item>
@@ -1410,6 +1796,7 @@
         <item>solid_explorer</item>
         <item>somagnet_search</item>
         <item>sonify_music</item>
+        <item>sonoscape_feishu</item>
         <item>sony_creators_app</item>
         <item>sony_headphones</item>
         <item>sony_support</item>
@@ -1421,6 +1808,7 @@
         <item>sound_recorder</item>
         <item>soundcloud</item>
         <item>spark_large_iconpack</item>
+        <item>sparkle_tools</item>
         <item>spdb_bank</item>
         <item>spdbccc</item>
         <item>speedtest</item>
@@ -1449,6 +1837,8 @@
         <item>subnautica</item>
         <item>substratum</item>
         <item>subway_surfers</item>
+        <item>suining_bank</item>
+        <item>suishen_tingshu</item>
         <item>suishouji</item>
         <item>sukisu_nova</item>
         <item>summer_bubbles_pack</item>
@@ -1468,6 +1858,7 @@
         <item>surface</item>
         <item>swift_backup</item>
         <item>swiftkey</item>
+        <item>swipegate</item>
         <item>syncthing_fork</item>
         <item>syncthing_fork_debug</item>
         <item>sz_citizencard</item>
@@ -1475,9 +1866,12 @@
         <item>szzc</item>
         <item>t3_driver</item>
         <item>t_12306</item>
+        <item>tabbit_ai</item>
+        <item>tabula</item>
         <item>taichi</item>
         <item>taikang_online</item>
         <item>tailscale</item>
+        <item>tan8_piano</item>
         <item>tanghulu_haw</item>
         <item>taobao</item>
         <item>taobao_islefish</item>
@@ -1486,13 +1880,16 @@
         <item>taobao_union</item>
         <item>taptap</item>
         <item>tarsin_ehviewer</item>
+        <item>tbox</item>
         <item>tcl_home</item>
+        <item>tcl_multiscreen</item>
         <item>tcl_plus</item>
         <item>teamspeak</item>
         <item>teamtalk_im</item>
         <item>teamviewer</item>
         <item>ted</item>
         <item>tegou_video</item>
+        <item>teld</item>
         <item>telegram</item>
         <item>telegram_premium</item>
         <item>telegram_x</item>
@@ -1506,17 +1903,21 @@
         <item>tencent_speedmobile</item>
         <item>tencent_stock</item>
         <item>tencent_video</item>
+        <item>tencent_watermark_cam</item>
         <item>tencent_wemeet</item>
         <item>tencent_weread</item>
         <item>tencent_yuanbao</item>
         <item>teng__xun__shou__ji__guan__jia</item>
         <item>teng__xun__shou__you__jia__su__qi</item>
         <item>teng__xun__wei__shi</item>
+        <item>terabox</item>
         <item>termux</item>
         <item>terrarium_tv</item>
         <item>tesla_unread</item>
         <item>tgp</item>
         <item>the_ghost_game</item>
+        <item>the_paper</item>
+        <item>themekit</item>
         <item>themes</item>
         <item>themetool_akimlc</item>
         <item>thix_life</item>
@@ -1529,6 +1930,7 @@
         <item>ticktick_task</item>
         <item>tidal</item>
         <item>tide</item>
+        <item>tieba_lite</item>
         <item>tieyou</item>
         <item>tim</item>
         <item>timegear_iconpack</item>
@@ -1538,16 +1940,23 @@
         <item>tisan_iconpack</item>
         <item>tmall</item>
         <item>tmgp_cf</item>
+        <item>toast_cream_pack</item>
+        <item>toast_crystal_pack</item>
+        <item>toast_dotmatrix_pack</item>
         <item>toast_fangwu_pack</item>
         <item>toast_glass_pack</item>
         <item>toast_light_pack</item>
+        <item>toast_liuli_pack</item>
         <item>toast_sketch_pack</item>
         <item>toast_skeuo_pack</item>
         <item>toast_sticker_pack</item>
+        <item>toast_sugar_pack</item>
+        <item>toast_voxel_pack</item>
         <item>today_ai</item>
         <item>today_s_headline</item>
         <item>todesk</item>
         <item>todolist</item>
+        <item>tonemay</item>
         <item>tong__cheng__lv__xing</item>
         <item>tong__xin__xing__cheng__ka</item>
         <item>toolbox_300</item>
@@ -1555,23 +1964,30 @@
         <item>torchlight2</item>
         <item>total_launcher</item>
         <item>touchretouch</item>
+        <item>tower_charge</item>
         <item>township</item>
         <item>tp_link</item>
         <item>tplink_iot</item>
+        <item>tplink_nettool</item>
         <item>tpybx</item>
         <item>tracker_network</item>
         <item>trae_ai</item>
         <item>transit</item>
         <item>translate</item>
+        <item>treeow_home</item>
         <item>trip_com</item>
         <item>tripview_lite</item>
         <item>truckers_europe3</item>
         <item>tuchong</item>
         <item>tudaodao</item>
         <item>tuhu_car</item>
+        <item>tuling_wallpaper</item>
         <item>tumblr</item>
         <item>tun2socks</item>
+        <item>tunnet</item>
+        <item>turrit</item>
         <item>tusky</item>
+        <item>tuya_smart</item>
         <item>twilight_toolbox</item>
         <item>twitake</item>
         <item>twitch</item>
@@ -1585,11 +2001,16 @@
         <item>uc_browser</item>
         <item>uc_turbo</item>
         <item>ucmooc</item>
+        <item>ufs_model</item>
+        <item>ulysse_speedometer</item>
         <item>umetrip</item>
         <item>unicanta</item>
+        <item>unicom_zhijia</item>
         <item>unionpay</item>
+        <item>unique_one</item>
         <item>universal_lyrics_provider</item>
         <item>unzip_expert</item>
+        <item>usmartgo</item>
         <item>uu_router_booster</item>
         <item>v2er</item>
         <item>v2ray_ng</item>
@@ -1597,45 +2018,97 @@
         <item>vainglory</item>
         <item>valorant_helper</item>
         <item>vangogh_iconpack</item>
+        <item>variflight</item>
         <item>venera_comic</item>
         <item>verykuai_vk</item>
         <item>via</item>
         <item>video_rr</item>
         <item>video_wanmei</item>
+        <item>vidure_dashcam</item>
         <item>viper4android</item>
         <item>virgin_australia</item>
         <item>visiongt_iconpack</item>
+        <item>vivo_app_store</item>
+        <item>vivo_blue_copilot</item>
+        <item>vivo_browser</item>
+        <item>vivo_calculator</item>
+        <item>vivo_calendar</item>
+        <item>vivo_camera</item>
+        <item>vivo_childrenmode</item>
+        <item>vivo_clock</item>
+        <item>vivo_club</item>
+        <item>vivo_compass</item>
+        <item>vivo_contacts</item>
+        <item>vivo_digital_wellbeing</item>
+        <item>vivo_email</item>
+        <item>vivo_feedback</item>
+        <item>vivo_files</item>
+        <item>vivo_gallery</item>
+        <item>vivo_game_space</item>
+        <item>vivo_health</item>
+        <item>vivo_interaction_pool</item>
+        <item>vivo_jovi_inlife</item>
+        <item>vivo_lockscreen</item>
+        <item>vivo_message</item>
+        <item>vivo_minigame</item>
+        <item>vivo_music</item>
+        <item>vivo_notes</item>
+        <item>vivo_phone</item>
         <item>vivo_photography</item>
+        <item>vivo_remote</item>
+        <item>vivo_remote_pc</item>
+        <item>vivo_scanner</item>
+        <item>vivo_security</item>
+        <item>vivo_settings</item>
+        <item>vivo_short_video</item>
+        <item>vivo_sound_recorder</item>
+        <item>vivo_space</item>
+        <item>vivo_themes</item>
+        <item>vivo_tips</item>
+        <item>vivo_translate</item>
+        <item>vivo_video</item>
+        <item>vivo_walkietalkie</item>
+        <item>vivo_wallet</item>
+        <item>vivo_weather</item>
         <item>vlc</item>
         <item>vmall</item>
+        <item>voa_slow_english</item>
         <item>voez</item>
         <item>voice_tmall</item>
         <item>vpn_hotspot</item>
         <item>vue</item>
         <item>w3cschool</item>
+        <item>wake_on_lan</item>
         <item>wakeup</item>
         <item>walli</item>
+        <item>wallpaper_helper</item>
+        <item>wallpaper_toolbox</item>
         <item>walp_wallpapers</item>
         <item>wan__quan__peng__pai</item>
         <item>wanda_film</item>
         <item>wandoujia</item>
         <item>wang__zhe__wan__xiang__qi</item>
+        <item>wangfeimao</item>
         <item>wangyidashen</item>
         <item>wanmeixiaoyaun</item>
         <item>wanshitong</item>
         <item>wanxiang_app</item>
+        <item>watchface_custom</item>
         <item>wb_miui_iconpack</item>
         <item>wb_waterdrop</item>
         <item>wearos_toolbox</item>
         <item>weather</item>
         <item>webank</item>
+        <item>webtoapp</item>
         <item>wechat_mp</item>
         <item>wechat_scanonescan</item>
         <item>wechat_work</item>
+        <item>weconds</item>
         <item>wei__pin__hui</item>
         <item>wei_account</item>
         <item>weibo</item>
         <item>weibo_int</item>
+        <item>weibo_piggy</item>
         <item>weibo_see</item>
         <item>weico</item>
         <item>weidian</item>
@@ -1650,6 +2123,7 @@
         <item>wetype_hook</item>
         <item>whatsapp</item>
         <item>white_ehviewer</item>
+        <item>wifi_helper_jq</item>
         <item>wifilocating</item>
         <item>wikihow</item>
         <item>wikipedia</item>
@@ -1659,12 +2133,17 @@
         <item>wo__de__qing__dao</item>
         <item>word</item>
         <item>workbuddy</item>
+        <item>wps_365</item>
         <item>wps_office</item>
         <item>wudaokou_hippo</item>
+        <item>wuhan_gjj</item>
         <item>wukong_browser</item>
+        <item>wukong_magnet</item>
+        <item>wusigram</item>
         <item>wzry</item>
         <item>wzry_helper</item>
         <item>x_apm</item>
+        <item>x_cloud_helper</item>
         <item>x_icon_changer</item>
         <item>x_plore</item>
         <item>xbj</item>
@@ -1676,12 +2155,18 @@
         <item>xgsp</item>
         <item>xhey_camera</item>
         <item>xiachufang</item>
+        <item>xiamen_bank</item>
         <item>xiami_music</item>
         <item>xianisi_iconpack</item>
         <item>xianyou</item>
         <item>xianyun_eyecare</item>
         <item>xiao__qi__e__shu__ru__fa__5</item>
+        <item>xiaobai_print</item>
+        <item>xiaobao_souti</item>
+        <item>xiaobugu</item>
         <item>xiaoche_rc</item>
+        <item>xiaodoumiao</item>
+        <item>xiaodu</item>
         <item>xiaoenai</item>
         <item>xiaofeiji_disk</item>
         <item>xiaofeixiang</item>
@@ -1690,37 +2175,54 @@
         <item>xiaohonghe</item>
         <item>xiaohongshu</item>
         <item>xiaohongshu_juguang</item>
+        <item>xiaohu_music</item>
         <item>xiaoji_gameworld</item>
         <item>xiaoji_kankan</item>
         <item>xiaolu_kuaikan</item>
         <item>xiaomeng_gif</item>
+        <item>xiaomi_ev</item>
+        <item>xiaomi_remote_ctrl</item>
         <item>xiaomi_shop</item>
         <item>xiaomi_speaker</item>
+        <item>xiaomi_station</item>
         <item>xiaomi_youpin</item>
         <item>xiaoniu_diandong</item>
+        <item>xiaopao_sport</item>
         <item>xiaorichang</item>
         <item>xiaoxiang_supermarket</item>
         <item>xiaoxing_bookkeeping</item>
+        <item>xiaoxiong_fuel</item>
+        <item>xiaoyi_guanjia</item>
+        <item>xiaoyi_smartlock</item>
         <item>xiaoyuan_circle</item>
         <item>xiaoyuzhou</item>
         <item>ximalayafm</item>
         <item>xing__bu__gu__di</item>
         <item>xing__ye__yin__hang</item>
+        <item>xingfu_ime</item>
         <item>xinghai_helper</item>
         <item>xinghuo_iconpack</item>
         <item>xingtu</item>
         <item>xinhua_news</item>
         <item>xinyue_vip</item>
+        <item>xiwangxue</item>
         <item>xixili_iconpack</item>
         <item>xmhealth</item>
+        <item>xplayer</item>
         <item>xposed</item>
+        <item>xtc_watch</item>
         <item>xuebao_clean</item>
+        <item>xueersi_family</item>
+        <item>xueersi_online</item>
         <item>xueqiu</item>
         <item>xuexi_cn</item>
         <item>xun__fei__you__sheng</item>
         <item>xunfei_input</item>
         <item>xunji_fitness</item>
         <item>xunlei</item>
+        <item>xunlei_browser</item>
+        <item>xunyin_music</item>
+        <item>xvideos</item>
         <item>xyst</item>
         <item>yaki_writing_pack</item>
         <item>yandex_browser_beta</item>
@@ -1729,17 +2231,27 @@
         <item>yangjibao</item>
         <item>yangshipin</item>
         <item>yanxuan</item>
+        <item>yeetalk</item>
         <item>yefeng_iconpack</item>
         <item>ygmh</item>
         <item>yi__feng__gong__ju__xiang</item>
+        <item>yi_xiaoshou</item>
+        <item>yianma_ide</item>
         <item>yicai_news</item>
         <item>yidianzixun</item>
         <item>yige_app</item>
+        <item>yiguan_calligraphy</item>
+        <item>yijie_jiayou</item>
+        <item>yike_album</item>
         <item>yimu_bill</item>
         <item>ying__xiong__lian__meng__shou__you</item>
+        <item>yingshicang</item>
         <item>yingyongbao</item>
+        <item>yinyue_music</item>
         <item>yinyue_player</item>
         <item>yishangwang</item>
+        <item>yitongxing</item>
+        <item>yixian_translate</item>
         <item>yiyunsou</item>
         <item>yizhifu</item>
         <item>ykjl</item>
@@ -1748,28 +2260,46 @@
         <item>youdao_dict</item>
         <item>youdao_net_note</item>
         <item>youku</item>
+        <item>youlai_doctor</item>
         <item>your_phone_companion</item>
         <item>youtube</item>
         <item>youtube_morphe</item>
         <item>youtube_music</item>
         <item>youtube_revanced</item>
+        <item>youyou_youpin</item>
+        <item>youzhiyouxing</item>
         <item>yuanlv_circle</item>
         <item>yuanmeng_zhixing</item>
+        <item>yuanqi_desktop_wp</item>
+        <item>yuanqi_wallpaper</item>
         <item>yuanshen</item>
+        <item>yuanzhi_read</item>
+        <item>yuedu_readin</item>
         <item>yuehong_root</item>
         <item>yuepanel</item>
+        <item>yueqixing</item>
         <item>yueshengshi</item>
+        <item>yuetongxing</item>
         <item>yujian_browser_intl</item>
+        <item>yukuaiban</item>
+        <item>yummy_aiyum</item>
         <item>yun__zhi__jia</item>
         <item>yunduo_nighttools</item>
         <item>yunxiang_guangyuan</item>
         <item>yunxuetang_xuanxing</item>
         <item>yunyang_module</item>
+        <item>yupao_zhipin</item>
+        <item>yuque</item>
+        <item>yutongxing</item>
+        <item>yy_live</item>
         <item>yys</item>
         <item>yysls</item>
+        <item>z_library</item>
+        <item>zaiwanyiguan</item>
         <item>zaker</item>
         <item>zarchiver</item>
         <item>zarchiver_pro</item>
+        <item>zbank</item>
         <item>zedge</item>
         <item>zenge</item>
         <item>zenly</item>
@@ -1783,18 +2313,22 @@
         <item>zhibogou</item>
         <item>zhihu</item>
         <item>zhihu_daily</item>
+        <item>zhihui_guangming</item>
         <item>zhilianzhaoping</item>
         <item>zhipu_qingyan</item>
         <item>zhixia_iconpack</item>
         <item>zhiyin_box</item>
         <item>zhongan_insurance</item>
+        <item>zhongtai_qft</item>
         <item>zhuanzhuan</item>
         <item>zhuishu</item>
         <item>zhuishudashen</item>
+        <item>ziroom</item>
         <item>ziyuanmao</item>
         <item>zonghengxiaoshuo</item>
         <item>zte_smarthome</item>
         <item>zuiyou</item>
+        <item>zwcad_viewer</item>
         <item>zygisk_detach</item>
         <item>zzw</item>
         <item>zzz_nap</item>

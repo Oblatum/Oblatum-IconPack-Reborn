@@ -41,6 +41,7 @@
 		<calendar component="ComponentInfo{org.lineageos.etar/com.android.calendar.AllInOneActivity}" prefix="calendar_d" />
 		<calendar component="ComponentInfo{com.coloros.calendar/com.android.calendar.AllInOneActivity}" prefix="calendar_d" />
 
+		<calendar component="ComponentInfo{com.hihonor.calendar/com.android.calendar.AllInOneActivity}" prefix="calendar_d" />
 		<!-- 给不支持动态日历的启动器的静态日历图标 -->
 		<item component="ComponentInfo{cn.nubia.calendar.preset/cn.nubia.calendar.AllInOneActivity}" drawable="calendar_dynamic" />
 		<item component="ComponentInfo{com.android.calendar/com.meizu.flyme.calendar.AllInOneActivity}" drawable="calendar_dynamic" />
@@ -3052,6 +3053,8 @@
 		<dynamic-clock drawable="oppo_clock" hourLayerIndex="1" minuteLayerIndex="2" secondLayerIndex="3" defaultHour="10" defaultMinute="10" defaultSecond="30" />
 		<dynamic-clock drawable="oppo_clock_alt" hourLayerIndex="1" minuteLayerIndex="2" secondLayerIndex="3" defaultHour="10" defaultMinute="10" defaultSecond="30" />
 		<dynamic-clock drawable="samsung_clock" hourLayerIndex="1" minuteLayerIndex="2" secondLayerIndex="3" defaultHour="10" defaultMinute="10" defaultSecond="30" />
+		<dynamic-clock drawable="vivo_clock" hourLayerIndex="1" minuteLayerIndex="2" secondLayerIndex="3" defaultHour="10" defaultMinute="10" defaultSecond="30" />
+		<dynamic-clock drawable="smartisan_clock" hourLayerIndex="1" minuteLayerIndex="2" secondLayerIndex="3" defaultHour="10" defaultMinute="10" defaultSecond="30" />
 		<dynamic-clock drawable="ob_slot_clock" hourLayerIndex="1" minuteLayerIndex="2" secondLayerIndex="3" defaultHour="10" defaultMinute="10" defaultSecond="30" />
 
 	<!-- 2026-12-25/26 QQ 邮箱反馈：补齐缺失 Activity、换肤别名及跨包名直接复用 -->
@@ -3947,5 +3950,1258 @@
 	<item component="ComponentInfo{cn.ommiao.iconpacktemplatj/cn.ommiao.iconpacktemplate.SplashActivity}" drawable="huafen_large_pack" />
 	<!-- 超无界 -->
 	<item component="ComponentInfo{cn.ommiao.iconpack.cwj/cn.ommiao.iconpacktemplate.SplashActivity}" drawable="chaowujie_pack" />
+
+
+    <!-- 2026-12-28 申请补绘与映射更新 -->
+    <!-- Blued X -->
+    <item component="ComponentInfo{com.danlan.xiaolan/com.soft.blued.icon0}" drawable="blued_x" />
+    <!-- Grok Bot -->
+    <item component="ComponentInfo{ai.x.grok.bot/ai.x.grok.bot.MainActivity}" drawable="grok_bot" />
+    <!-- Nagram -->
+    <item component="ComponentInfo{xyz.nextalone.nagram/org.telegram.messenger.DefaultIcon}" drawable="nagram" />
+    <!-- Bose -->
+    <item component="ComponentInfo{com.bose.bosemusic/com.bose.madrid.SplashScreenActivity}" drawable="bose" />
+    <!-- 驾考宝典摩托车 -->
+    <item component="ComponentInfo{moto.app.good/com.handsgo.jiakao.android.splash.Login}" drawable="jiakao_baodian_moto" />
+    <!-- QQ音乐简洁版 -->
+    <item component="ComponentInfo{com.tencent.freemusic/cn.wenyu.bodian.EntryActivity}" drawable="qqmusic_lite" />
+    <!-- 网易邮箱 -->
+    <item component="ComponentInfo{com.netease.mobimail/com.netease.mail.biz.main.DefaultSplashActivity}" drawable="netease_mail" />
+    <!-- 阅读 (Legado) -->
+    <item component="ComponentInfo{com.legado.app.release/io.legado.app.ui.welcome.WelcomeActivity}" drawable="monkeybook" />
+    <!-- Legado A / 阅读 A -->
+    <item component="ComponentInfo{com.legado.app.releaseA/io.legado.app.ui.welcome.WelcomeActivity}" drawable="monkeybook" />
+    <!-- PicACG -->
+    <item component="ComponentInfo{com.picacg.picacomic/com.picacg.picacomic.MainActivity_Default}" drawable="picacg" />
+    <!-- JMComic2 -->
+    <item component="ComponentInfo{com.jiaohua_browser/com.jiaohua_browser.MainActivity}" drawable="jmcomic3" />
+    <!-- HDQWalls -->
+    <item component="ComponentInfo{com.hdqwalls.hdqwalls1/com.hdqwalls.hdqwalls1.MainActivity}" drawable="hdqwalls_4k" />
+    <!-- Breezy Weather -->
+    <item component="ComponentInfo{org.breezyweather/org.breezyweather.ui.main.MainActivity}" drawable="geometric_weather" />
+    <!-- 数字尾巴 -->
+    <item component="ComponentInfo{com.funinput.digit/com.funinput.digit.activity.MainActivity}" drawable="digit" />
+    <!-- 汽车之家 -->
+    <item component="ComponentInfo{com.cubic.autohome/com.cubic.autohome.MainActivity}" drawable="autohome" />
+    <!-- 滴答清单 -->
+    <item component="ComponentInfo{cn.ticktick.task/cn.ticktick.task.HomeAlia_default}" drawable="ticktick_task" />
+    <!-- 翼支付 -->
+    <item component="ComponentInfo{com.chinatelecom.bestpayclient/com.chinatelecom.bestpayclient.ui.MainActivity}" drawable="yizhifu" />
+    <!-- 脉脉 -->
+    <item component="ComponentInfo{com.taou.maimai/com.taou.maimai.MainActivity}" drawable="maimai" />
+    <!-- 蜻蜓FM (MIUI内置入口) -->
+    <item component="ComponentInfo{com.miui.fm/fm.qingting.qtradio.WelcomeActivity}" drawable="radio" />
+    <!-- 闲鱼 (VIP别名) -->
+    <item component="ComponentInfo{com.taobao.idlefish/com.taobao.fleamarket.home.activity.AppIcon_Fisher_VIP}" drawable="taobao_islefish" />
+    <!-- 顺丰速运 -->
+    <item component="ComponentInfo{com.sf.activity/com.sf.activity.DefaultActivity}" drawable="sf_express" />
+    <!-- 360浏览器 -->
+    <item component="ComponentInfo{com.qihoo.browser/com.qihoo.browser.LauncherActivity_alias}" drawable="a_360_browser" />
+    <!-- 3DM游戏 -->
+    <item component="ComponentInfo{com.ws3dm.game/com.ws3dm.game.MainActivity}" drawable="a_3dm_game" />
+    <!-- 5EPlay -->
+    <item component="ComponentInfo{com.fiveplay/com.fiveplay.sihp_homepage.module.main.LauncherActivity}" drawable="a_5eplay" />
+    <!-- 70迈 -->
+    <item component="ComponentInfo{com.banyac.midrive.app/com.banyac.midrive.app.start.splash.SplashActivity}" drawable="a_70mai" />
+    <!-- AEmulator Plus -->
+    <item component="ComponentInfo{app.aemu.plus/app.aemu.ui.MainActivity}" drawable="aemulator_plus" />
+    <!-- AFBN -->
+    <item component="ComponentInfo{com.codegg.afbn/com.codegg.afbn.activity.SplashActivity}" drawable="afbn" />
+    <!-- 爱玛出行 -->
+    <item component="ComponentInfo{com.adb.useroperation/io.flutter.plugins.MainActivity}" drawable="aima_mobility" />
+    <!-- AIR Look -->
+    <item component="ComponentInfo{com.air.airlook/com.wifiview.activity.SplashActivity}" drawable="air_look" />
+    <!-- 米坛社区 Pro -->
+    <item component="ComponentInfo{com.bandbbs.mobileapp/com.bandbbs.mobileapp.MainActivityAliasDefault}" drawable="bandbbs_pro" />
+    <!-- 宝宝记 -->
+    <item component="ComponentInfo{com.lingan.yunqi/com.meiyou.pregnancy.ui.main.MainActivity}" drawable="baobaoji" />
+    <!-- 北京一卡通 -->
+    <item component="ComponentInfo{cn.com.bmac.nfc/cn.com.bmac.nfc.ui.activity.SplashActivity}" drawable="beijing_yikatong" />
+    <!-- 贝壳 -->
+    <item component="ComponentInfo{com.lianjia.beike/com.lianjia.activity.MainActivity}" drawable="beike" />
+    <!-- 壁纸蓝盒 -->
+    <item component="ComponentInfo{com.bizhilanhe.cjd/com.bizhilanhe.cjd.MainActivity}" drawable="bizhi_lanhe" />
+    <!-- Blocker -->
+    <item component="ComponentInfo{com.merxury.blocker/com.merxury.blocker.MainActivity}" drawable="blocker" />
+    <!-- 建行生活 -->
+    <item component="ComponentInfo{com.ccb.longjiLife/com.ccb.longjiLife.MainActivity}" drawable="ccb_life" />
+    <!-- CFMOTO -->
+    <item component="ComponentInfo{com.lxt.cfmoto/com.lxt.app.NormalIconAlias}" drawable="cfmoto" />
+    <!-- 长沙银行 -->
+    <item component="ComponentInfo{cn.com.csbank/com.mobile.mbank.launcher.activity.LauncherActivity}" drawable="changsha_bank" />
+    <!-- 奇瑞QQ -->
+    <item component="ComponentInfo{com.chery.app.qq/com.chery.bizsplash.ui.GuideActivity}" drawable="chery_qq" />
+    <!-- 中国体育彩票 -->
+    <item component="ComponentInfo{cn.gov.lottery/com.host.ui.InitActivity}" drawable="china_sports_lottery" />
+    <!-- 中国气象 -->
+    <item component="ComponentInfo{com.china/com.china.activity.WelcomeActivity}" drawable="china_weather_cma" />
+    <!-- 川工之家 -->
+    <item component="ComponentInfo{com.g316522678.jnh/io.dcloud.PandoraEntry}" drawable="chuangong_zhijia" />
+    <!-- 移动看家宝 -->
+    <item component="ComponentInfo{com.cmcc.qianliyan/com.cmcc.loginmodule.SplashActivity}" drawable="cmcc_kanjiabao" />
+    <!-- 中移智慧校园 -->
+    <item component="ComponentInfo{com.cmcc.smartschool/cn.mashang.groups.ui.Welcome}" drawable="cmcc_smartschool" />
+    <!-- ColorBlendr -->
+    <item component="ComponentInfo{com.drdisagree.colorblendr/com.drdisagree.colorblendr.ui.activities.MainActivity}" drawable="colorblendr" />
+    <!-- 答案来了 -->
+    <item component="ComponentInfo{cn.xinqi.dall/cn.xinqi.dall.MainActivity}" drawable="daan_laile" />
+    <!-- Word文档 -->
+    <item component="ComponentInfo{com.dlmf.word/com.xbq.wordeditor.WelcomeActivity}" drawable="dlmf_word" />
+    <!-- Dolphin 模拟器 -->
+    <item component="ComponentInfo{org.dolphinemu.dolphinemu/org.dolphinemu.dolphinemu.ui.main.MainActivity}" drawable="dolphin_emu" />
+    <!-- 动漫共和国 -->
+    <item component="ComponentInfo{com.sdmnfowa.soad.p1/com.yy.myuko.app.MainActivityTinker}" drawable="dongman_gongheguo" />
+    <!-- 豆包爱学 -->
+    <item component="ComponentInfo{com.aitutor.hippo/com.bytedance.edu.tutor.SplashActivity}" drawable="doubao_aixue" />
+    <!-- 蛋仔派对 -->
+    <item component="ComponentInfo{com.netease.party/com.netease.party.unisdk.switchlaunchicon.alias_default}" drawable="eggy_party" />
+    <!-- 蛋仔派对 -->
+    <item component="ComponentInfo{com.tencent.tmgp.party/com.tencent.tmgp.party.unisdk.switchlaunchicon.alias_default}" drawable="eggy_party" />
+    <!-- 粉笔 -->
+    <item component="ComponentInfo{com.fenbi.android.servant/com.fenbi.android.module.welcome.WelcomeActivity}" drawable="fenbi" />
+    <!-- 悬浮时钟 -->
+    <item component="ComponentInfo{com.xiliu.XTClock/com.xiliu.XTClock.MainActivity}" drawable="floating_clock" />
+    <!-- 自由Dock -->
+    <item component="ComponentInfo{com.example.freedock/com.example.freedock.MainActivity}" drawable="free_dock" />
+    <!-- Fuck For VIP -->
+    <item component="ComponentInfo{me.neko.fckvip/me.neko.fckvip.MainActivityAlias}" drawable="fuck_for_vip" />
+    <!-- 甘快办 -->
+    <item component="ComponentInfo{com.gsww.gs_zwfw_android/com.hanweb.android.product.appproject.innovation.splash.SplashActivity}" drawable="gankuaiban" />
+    <!-- 高定水印 -->
+    <item component="ComponentInfo{com.gaoding.watermark/com.gaoding.watermark.MainActivity}" drawable="gaoding_watermark" />
+    <!-- 全球网测 -->
+    <item component="ComponentInfo{com.cnspeedtest.globalspeed/com.ruili.android.taierspeed.main.WelcomeActivity}" drawable="global_speedtest" />
+    <!-- 公考雷达 -->
+    <item component="ComponentInfo{com.maidu.gkld/com.maidu.gkld.ui.splash.SplashActivity}" drawable="gongkao_leida" />
+    <!-- 瓜子二手车 -->
+    <item component="ComponentInfo{com.ganji.android.haoche_c/com.cars.guazi.app.home.MainActivity}" drawable="guazi" />
+    <!-- HaloTV 手机助手 -->
+    <item component="ComponentInfo{app.halotv.assistant/app.halotv.assistant.MainActivity}" drawable="halotv_assistant" />
+    <!-- 云眸社区 -->
+    <item component="ComponentInfo{com.hikvision.owner/com.hikvision.owner.function.start.StartupPageActivity}" drawable="hikvision_yunmou" />
+    <!-- iLearning -->
+    <item component="ComponentInfo{com.huawei.it.ilearning.android/com.huawei.it.ilearning.android.welcome.GuideActivity}" drawable="huawei_ilearning" />
+    <!-- 慧通差旅 -->
+    <item component="ComponentInfo{huawei.w3.smartcom.itravel/huawei.w3.smartcom.itravel.business.welcome.WelcomeActivity}" drawable="huawei_itravel" />
+    <!-- 心声社区 -->
+    <item component="ComponentInfo{com.huawei.it.xinsheng/com.huawei.it.xinsheng.SplashActivity}" drawable="huawei_xinsheng" />
+    <!-- 货拉拉 -->
+    <item component="ComponentInfo{com.lalamove.huolala.client/com.lalamove.huolala.main.SplashActivity}" drawable="huolala" />
+    <!-- 火龙免费漫剧 -->
+    <item component="ComponentInfo{com.tencent.kairos/com.tencent.kairos.KairosMainJumpActivity}" drawable="huolong_manju" />
+    <!-- 澎湃First -->
+    <item component="ComponentInfo{org.dpdns.mfsky.first/org.dpdns.mfsky.first.MainActivity}" drawable="hyper_first" />
+    <!-- 澎湃工具箱 -->
+    <item component="ComponentInfo{com.compose.batteryinfo/com.compose.batteryinfo.MainActivity}" drawable="hyper_toolbox" />
+    <!-- HyperClipFix -->
+    <item component="ComponentInfo{com.clipboardfix/com.clipboardfix.LauncherAlias}" drawable="hyperclipfix" />
+    <!-- HyperHalo -->
+    <item component="ComponentInfo{io.github.sednami.hyperhalo/com.hyperhalo.ui.MainActivity}" drawable="hyperhalo" />
+    <!-- HyperLight -->
+    <item component="ComponentInfo{com.kiminonawa.HyperLight/com.kiminonawa.HyperLight.MainActivityLauncher}" drawable="hyperlight" />
+    <!-- HyperTheme -->
+    <item component="ComponentInfo{io.vi.hypertheme/io.vi.hypertheme.MainActivity}" drawable="hypertheme" />
+    <!-- 爱康约体检查报告 -->
+    <item component="ComponentInfo{com.ikang.official/com.ikang.official.ui.SplashActivity}" drawable="ikang_health" />
+    <!-- 江西农商 -->
+    <item component="ComponentInfo{com.jxnxs.mobile.bank/com.jxnxs.dev.fun.act.SplashActivity}" drawable="jiangxi_rural_bank" />
+    <!-- 健康甘肃 -->
+    <item component="ComponentInfo{com.gsww.gsrhc.jkgs/com.gsww.jkgs.home.SplashActivity}" drawable="jiankang_gansu" />
+    <!-- 揪咪 -->
+    <item component="ComponentInfo{com.ybblab.jiumi/com.ybblab.jiumi.MainActivity}" drawable="jiumi" />
+    <!-- 叫叫 -->
+    <item component="ComponentInfo{com.shusheng.JoJoRead/com.shusheng.JoJoRead.SplashActivity}" drawable="jojo_read" />
+    <!-- Komi Store -->
+    <item component="ComponentInfo{zed.rainxch.githubstore/zed.rainxch.githubstore.MainActivity}" drawable="komi_store" />
+    <!-- KTVme -->
+    <item component="ComponentInfo{com.evideo.MobileKTV/com.evideo.MobileKTV.activity.SplashActivity}" drawable="ktvme" />
+    <!-- 快鸭 -->
+    <item component="ComponentInfo{com.onion.one/com.onion.one.activity.StartPageActivity}" drawable="kuaiya_vpn" />
+    <!-- 库街区 -->
+    <item component="ComponentInfo{com.kurogame.kjq/com.kurogame.kjq.userlogin.ui.activity.SplashActivity}" drawable="kuro_bbs" />
+    <!-- 拦截猫 -->
+    <item component="ComponentInfo{c.team.wastecat/c.team.wastecat.MainActivity}" drawable="lanjiemao" />
+    <!-- 兰州银行 -->
+    <item component="ComponentInfo{cn.com.lzb.mobilebank.per/com.yitong.mobile.biz.launcher.app.SplashActivity}" drawable="lanzhou_bank" />
+    <!-- Last Z -->
+    <item component="ComponentInfo{com.readygo.barrel.gp/com.im30.aps.debug.UnityPlayerActivityCustom}" drawable="last_z" />
+    <!-- 理想汽车 -->
+    <item component="ComponentInfo{com.chehejia.oc.m01/com.chehejia.oc.m01.business.home.LoginActivity}" drawable="li_auto" />
+    <!-- LSPosed -->
+    <item component="ComponentInfo{org.lsposed.manager/org.lsposed.manager.ui.activity.MainActivity}" drawable="lsposed" />
+    <!-- LuckyTool -->
+    <item component="ComponentInfo{com.luckyzyx.luckytool/com.luckyzyx.luckytool.Hide}" drawable="luckytool" />
+    <!-- LUMIX Lab -->
+    <item component="ComponentInfo{com.panasonic.jp.lumixlab/com.panasonic.jp.lumixlab.controller.activity.AppLaunchScreenActivity}" drawable="lumix_lab" />
+    <!-- LUMIX Sync -->
+    <item component="ComponentInfo{com.panasonic.jp.lumixsync/com.panasonic.jp.ImageAppLauncher}" drawable="lumix_sync" />
+    <!-- 落音 -->
+    <item component="ComponentInfo{com.xxxsc.luoyin/cn.toside.music.mobile.MainActivity}" drawable="luoyin_music" />
+    <!-- 绿茶VPN -->
+    <item component="ComponentInfo{com.abjlvcha.main/com.lvcha.main.activity.WelcomeActivity}" drawable="lvcha_vpn" />
+    <!-- LX Music -->
+    <item component="ComponentInfo{cn.toside.music.mobile/cn.toside.music.mobile.MainActivity}" drawable="lx_music" />
+    <!-- Marco Movie -->
+    <item component="ComponentInfo{com.pilipala.marcomovie/com.pilipala.marcomovie.MainActivity}" drawable="marco_movie" />
+    <!-- 小米健康研究 -->
+    <item component="ComponentInfo{com.mi.healthresearch/com.mi.research.splash.SplashActivity}" drawable="mi_health_research" />
+    <!-- 米兔 -->
+    <item component="ComponentInfo{com.imibaby.client/com.xiaoxun.xun.activitys.WelcomeActivity}" drawable="mitu_watch" />
+    <!-- 负一屏 -->
+    <item component="ComponentInfo{com.miui.personalassistant/com.miui.personalassistant.maml.ImportMamlActivity}" drawable="miui_app_vault" />
+    <!-- 小米密码 -->
+    <item component="ComponentInfo{com.miui.password/com.miui.password.PasswordActivity}" drawable="miui_passwords" />
+    <!-- 蜜雪冰城 -->
+    <item component="ComponentInfo{com.mxbc.mxsa/com.mxbc.mxsa.modules.splash.SplashActivity}" drawable="mixue" />
+    <!-- MonetSU -->
+    <item component="ComponentInfo{com.monetcarlos.monetsu/com.monetcarlos.monetsu.manager.LauncherSystem}" drawable="monetsu" />
+    <!-- MOODA -->
+    <item component="ComponentInfo{com.mooda.xqrj/com.mooda.xqrj.activity.SplashActivity}" drawable="mooda" />
+    <!-- 摩托范 -->
+    <item component="ComponentInfo{com.jdd.motorfans/com.jdd.motorfans.modules.splash.SplashActivity}" drawable="motorfans" />
+    <!-- 多系统工具箱 -->
+    <item component="ComponentInfo{com.example.ourom/com.example.ourom.activity.MainActivity}" drawable="multi_system_toolbox" />
+    <!-- NeoPlayer -->
+    <item component="ComponentInfo{live.alist.mpv/live.alist.mpv.IconRoyalPurpleGlassWhite}" drawable="neoplayer" />
+    <!-- NoActive -->
+    <item component="ComponentInfo{cn.myflv.noactive/cn.myflv.noactive.ui.activity.MainActivity}" drawable="noactive" />
+    <!-- 牛客 -->
+    <item component="ComponentInfo{com.nowcoder.app.florida/com.nowcoder.app.florida.modules.splash.view.SplashActivity}" drawable="nowcoder" />
+    <!-- OI Share -->
+    <item component="ComponentInfo{com.omdigitalsolutions.oishare/com.omdigitalsolutions.oishare.splash.SplashActivity}" drawable="oi_share" />
+    <!-- 小布输入法 -->
+    <item component="ComponentInfo{com.opIus.keyboard/com.oplus.keyboard.LauncherEntry}" drawable="oppo_breeno_keyboard" />
+    <!-- ORVIA -->
+    <item component="ComponentInfo{com.orvia.mobile/com.orvia.mobile.MainActivity}" drawable="orvia" />
+    <!-- 智家365 -->
+    <item component="ComponentInfo{com.orvibo.homemate/com.orvibo.homemate.common.launch.LaunchActivity}" drawable="orvibo_home" />
+    <!-- 胖哒主题工具 -->
+    <item component="ComponentInfo{com.panpandada.icontools/com.panpandada.icontools.MainActivity}" drawable="panda_theme_tool" />
+    <!-- ProCCD复古CCD相机 -->
+    <item component="ComponentInfo{com.cerdillac.proccd.cn/com.lightcone.ccdcamera.activity.SplashActivity}" drawable="proccd" />
+    <!-- 植物大战僵尸卡牌战争 -->
+    <item component="ComponentInfo{com.xuwu.plantsvszombieswarofcard.beta/com.xuwu.woc.resources.WocExpansionActivity}" drawable="pvz_war_of_card" />
+    <!-- 青星视频 -->
+    <item component="ComponentInfo{com.lanyuna.prokan/com.qingsong.ekan.SplashActivity}" drawable="qingxing_video" />
+    <!-- 球迷说 -->
+    <item component="ComponentInfo{msuufjrpp5ms5tr.rf4iiabyx99.dj5afn8sjpqfzws.md81dfhpkbf/com.live.shuoqiudi.ui.activity.SplashActivity}" drawable="qiumishuo" />
+    <!-- Quetta -->
+    <item component="ComponentInfo{net.quetta.browser/com.google.android.apps.chrome.Main}" drawable="quetta_browser" />
+    <!-- RadioHub -->
+    <item component="ComponentInfo{com.radiohub.app/com.radiohub.app.MainActivity}" drawable="radiohub" />
+    <!-- 椒盐音频分析 -->
+    <item component="ComponentInfo{com.xuncorp.saltaudioanalyzer/com.xuncorp.saltaudioanalyzer.MainActivity}" drawable="salt_audio_analyzer" />
+    <!-- 三星云 -->
+    <item component="ComponentInfo{com.samsung.android.scloud/com.samsung.android.scloud.app.ui.splash.launcher}" drawable="samsung_cloud" />
+    <!-- 智能管理器 -->
+    <item component="ComponentInfo{com.samsung.android.sm_cn/com.samsung.android.sm.ui.ShortcutIconLauncher}" drawable="samsung_device_care" />
+    <!-- Shaft -->
+    <item component="ComponentInfo{ceui.lisa.pixiv/ceui.lisa.activities.MainActivity}" drawable="shaft_pixiv" />
+    <!-- ShizukuRunner -->
+    <item component="ComponentInfo{com.shizuku.uninstaller/com.shizuku.uninstaller.MainActivity}" drawable="shizuku_runner" />
+    <!-- 四川农信 -->
+    <item component="ComponentInfo{com.nxy.sc/com.nxy.sc.launcher.WelcomeActivity}" drawable="sichuan_rural_bank" />
+    <!-- 智慧中小学 -->
+    <item component="ComponentInfo{com.eduyun.app.factory.ykt/com.nd.xst.edu.SplashActivity}" drawable="smartedu_cn" />
+    <!-- 遂宁银行 -->
+    <item component="ComponentInfo{cn.com.yusys.smrx/cn.com.yusys.application.activeEntry}" drawable="suining_bank" />
+    <!-- 特来电 -->
+    <item component="ComponentInfo{com.qdtevc.teld.app/com.qdtevc.teld.app.activity.StartActivity}" drawable="teld" />
+    <!-- ThemeKit -->
+    <item component="ComponentInfo{com.drealab.themekit/com.drealab.thememanager.MainActivity}" drawable="themekit" />
+    <!-- 吐司琉璃图标包 -->
+    <item component="ComponentInfo{com.alice.toast.liuli/com.alice.toast.MainActivity}" drawable="toast_liuli_pack" />
+    <!-- 吐司像素 -->
+    <item component="ComponentInfo{com.alice.toast.voxel/com.alice.toast.MainActivity}" drawable="toast_voxel_pack" />
+    <!-- 铁塔充电 -->
+    <item component="ComponentInfo{cn.chinatowercom.charge/io.dcloud.PandoraEntry}" drawable="tower_charge" />
+    <!-- TunNet -->
+    <item component="ComponentInfo{com.dshzrw.pop/com.tunnet.client.MainActivity}" drawable="tunnet" />
+    <!-- Turrit -->
+    <item component="ComponentInfo{org.telegram.group/org.telegram.messenger.DefaultIcon}" drawable="turrit" />
+    <!-- 联通智家 -->
+    <item component="ComponentInfo{com.woapp.hebei/net.smartont.we.wohome.ui.welcome.view.WelcomeActivity}" drawable="unicom_zhijia" />
+    <!-- 优智云家 -->
+    <item component="ComponentInfo{com.kiwik.usmartgo/com.kiwik.usmartgo.MainActivity}" drawable="usmartgo" />
+    <!-- 壁纸助手 -->
+    <item component="ComponentInfo{com.example.wallpapersetter/com.example.wallpapersetter.TabHostActivity}" drawable="wallpaper_helper" />
+    <!-- 壁纸工具箱 -->
+    <item component="ComponentInfo{langjisuosi.smartisan.dock/langjisuosi.smartisan.dock.MainActivity}" drawable="wallpaper_toolbox" />
+    <!-- 网飞猫 -->
+    <item component="ComponentInfo{com.ncatC200000V261209.T120628/com.salmon.film.main.ui.SplashActivity}" drawable="wangfeimao" />
+    <!-- 表盘自定义工具 -->
+    <item component="ComponentInfo{tech.pingx.watchface/io.dcloud.PandoraEntry}" drawable="watchface_custom" />
+    <!-- 小白学习打印 -->
+    <item component="ComponentInfo{com.xbxxhz.box/com.xbxxhz.box.ui.FlashAct}" drawable="xiaobai_print" />
+    <!-- 小米汽车 -->
+    <item component="ComponentInfo{com.mi.car.mobile/com.mi.car.mobile.LauncherActivity}" drawable="xiaomi_ev" />
+    <!-- 小炮 -->
+    <item component="ComponentInfo{com.sina.lottery.gai/com.sina.lottery.gai.launcher.LauncherActivity}" drawable="xiaopao_sport" />
+    <!-- 小翼管家 -->
+    <item component="ComponentInfo{com.yueme.itv/com.chinatelecom.smarthome.module.mainpage.ui.CoverActivity}" drawable="xiaoyi_guanjia" />
+    <!-- 希望学素养 -->
+    <item component="ComponentInfo{com.xi.xue/com.xueersi.parentsmeeting.module.home.LaunchActivity}" drawable="xiwangxue" />
+    <!-- 小天才 -->
+    <item component="ComponentInfo{com.xtc.watch/com.xtc.watch.MainActivity}" drawable="xtc_watch" />
+    <!-- 学而思网校 -->
+    <item component="ComponentInfo{com.xueersi.parentsmeeting/com.xueersi.parentsmeeting.module.home.LaunchActivity}" drawable="xueersi_online" />
+    <!-- 寻音 -->
+    <item component="ComponentInfo{moe.megurine.music/moe.megurine.music.ui.activities.MainActivity}" drawable="xunyin_music" />
+    <!-- 翼销售 -->
+    <item component="ComponentInfo{com.telecom.yisalehall/ui.StartActivity}" drawable="yi_xiaoshou" />
+    <!-- 悠悠有品 -->
+    <item component="ComponentInfo{com.uu898.uuhavequality/com.uu898.uuhavequality.module.start.SplashActivity}" drawable="youyou_youpin" />
+    <!-- 元知 -->
+    <item component="ComponentInfo{com.niki.xxread/com.niki.xxread.AppIconDefault}" drawable="yuanzhi_read" />
+    <!-- 悦通行 -->
+    <item component="ComponentInfo{com.wwwscn.yuexingbao/com.wwwscn.yuexingbao.ui.main.CSJSplashActivity}" drawable="yuetongxing" />
+    <!-- 再玩亿关 -->
+    <item component="ComponentInfo{com.molehole.zaiwanyiguan.mi/com.unity3d.player.XiaomiPrivacyActivity}" drawable="zaiwanyiguan" />
+
+    <!-- 2026-12-28 vivo (OriginOS) 系统图标分包 -->
+    <!-- 电话与联系人 (OriginOS) -->
+    <item component="ComponentInfo{com.android.contacts/com.android.dialer.TwelveKeyDialer}" drawable="phone" />
+    <!-- vivo 浏览器 -->
+    <item component="ComponentInfo{com.vivo.browser/com.vivo.browser.BrowserActivity}" drawable="browser" />
+    <!-- vivo 录音机 -->
+    <item component="ComponentInfo{com.android.bbksoundrecorder/com.android.activity.ReclistActivity}" drawable="sound_recorder" />
+    <!-- vivo 主题 -->
+    <item component="ComponentInfo{com.bbk.theme/com.bbk.theme.Theme}" drawable="themes" />
+    <!-- vivo 扫描 -->
+    <item component="ComponentInfo{com.vivo.vtouch/com.wibo.bigbang.ocr.ui.SplashActivity}" drawable="erweima" />
+    <!-- vivo 翻译机 -->
+    <item component="ComponentInfo{com.vivo.translator/com.vivo.translator.view.activity.MainActivity}" drawable="translate" />
+    <!-- 原子笔记 -->
+    <item component="ComponentInfo{com.android.notes/com.android.notes.Notes}" drawable="vivo_notes" />
+    <!-- vivo 指南针 -->
+    <item component="ComponentInfo{com.vivo.compass/com.vivo.compass.CalibrationActivity}" drawable="vivo_compass" />
+    <!-- vivo 手机管家 / i管家 -->
+    <item component="ComponentInfo{com.iqoo.secure/com.iqoo.secure.MainActivity}" drawable="vivo_security" />
+    <!-- vivo 视频 -->
+    <item component="ComponentInfo{com.android.VideoPlayer/com.android.VideoPlayer.VideoPlayer}" drawable="vivo_video" />
+    <!-- vivo 智能遥控 -->
+    <item component="ComponentInfo{com.vivo.smartremote/com.vivo.smartremote.ui.MainActivity}" drawable="vivo_remote" />
+    <!-- vivo 钱包 -->
+    <item component="ComponentInfo{com.vivo.wallet/com.vivo.wallet.StartPageActivity}" drawable="vivo_wallet" />
+    <!-- vivo 游戏中心 -->
+    <item component="ComponentInfo{com.vivo.game/com.vivo.game.ui.LogoActivity}" drawable="vivo_game_space" />
+    <!-- vivo 官网 -->
+    <item component="ComponentInfo{com.vivo.space/com.vivo.space.ui.LogoActivity}" drawable="vivo_space" />
+    <!-- vivo 健康 -->
+    <item component="ComponentInfo{com.vivo.health/com.vivo.health.main.activity.GuideActivity}" drawable="vivo_health" />
+    <!-- 一键锁屏 -->
+    <item component="ComponentInfo{com.android.bbk.lockscreen3/com.android.bbk.lockscreen3.LockScreenActivity}" drawable="vivo_lockscreen" />
+    <!-- 使用技巧 -->
+    <item component="ComponentInfo{com.vivo.Tips/com.vivo.Tips.MainActivity}" drawable="vivo_tips" />
+    <!-- 儿童乐园 -->
+    <item component="ComponentInfo{com.vivo.childrenmode/com.vivo.childrenmode.activity.ChildHomeActivity}" drawable="vivo_childrenmode" />
+    <!-- 对讲机 -->
+    <item component="ComponentInfo{com.vivo.walkietalkie/com.vivo.walkietalkie.HomePage}" drawable="vivo_walkietalkie" />
+    <!-- 意见反馈 -->
+    <item component="ComponentInfo{com.bbk.iqoo.feedback/com.bbk.iqoo.feedback.ui.activities.SplashPrivacyActivity}" drawable="vivo_feedback" />
+    <!-- 蓝心小V -->
+    <item component="ComponentInfo{com.vivo.ai.copilot/com.vivo.ai.copilot.transfer.EmptyLauncherActivity}" drawable="vivo_blue_copilot" />
+
+    <!-- 2026-12-28 QQ 邮箱未读适配申请 · 163 枚新绘图标 -->
+    <!-- AGE动漫 -->
+    <item component="ComponentInfo{com.agefans.sp3/com.shipin88.sp1.SplashActivity}" drawable="age_anime" />
+    <!-- 南网在线 -->
+    <item component="ComponentInfo{com.csg.palmhall/com.csg.palmhall.SplashActivity}" drawable="csg_palmhall" />
+    <!-- Manwa3 -->
+    <item component="ComponentInfo{com.example.manwa3/com.example.manwa3.MainActivity}" drawable="manwa3" />
+    <!-- BetterMiuiExpress -->
+    <item component="ComponentInfo{com.moefactory.bettermiuiexpress/com.moefactory.bettermiuiexpress.activity.MainActivityAlias}" drawable="better_miui_express" />
+    <!-- RC TOOL -->
+    <item component="ComponentInfo{com.Redcker.RCTOOL/io.dcloud.PandoraEntry}" drawable="rc_tool" />
+    <!-- 微博猪手 -->
+    <item component="ComponentInfo{com.skyhand.sinahelper/com.skyhand.sinahelper.MainActivityAlias}" drawable="weibo_piggy" />
+    <!-- Cuto壁纸 -->
+    <item component="ComponentInfo{com.sspai.cuto.android/net.dchdc.cuto.ui.main.SplashActivity}" drawable="cuto_wallpaper" />
+    <!-- XVIDEOS -->
+    <item component="ComponentInfo{com.wg.xvideos.app/com.xvideos.common.activities.DefaultActivity}" drawable="xvideos" />
+    <!-- 小米通话 -->
+    <item component="ComponentInfo{com.xiaomi.mitime/com.xiaomi.mitime.activity.MakeCallActivity}" drawable="miui_mitime" />
+    <!-- Doka相机 -->
+    <item component="ComponentInfo{com.ydgn.doka/com.ydgn.doka.activity.SplashActivity}" drawable="doka_camera" />
+    <!-- 宝塔面板 -->
+    <item component="ComponentInfo{ct.bt.app/io.dcloud.PandoraEntry}" drawable="bt_panel" />
+    <!-- DJI Fly -->
+    <item component="ComponentInfo{dji.go.v5/com.dji.component.application.activity.DJIPureLaunchActivity}" drawable="dji_fly" />
+    <!-- 芝麻粒 AG -->
+    <item component="ComponentInfo{io.github.aoguai.sesameag/io.github.aoguai.sesameag.ui.MainActivityAlias}" drawable="sesame_ag" />
+    <!-- SwipeGate -->
+    <item component="ComponentInfo{io.github.pzhown.hyperos4swipegate/io.github.pzhown.hyperos4swipegate.LauncherAlias}" drawable="swipegate" />
+    <!-- Cellular Pro -->
+    <item component="ComponentInfo{make.more.r2d2.cellular_pro/make.more.r2d2.cellular_pro.activity.SplashGuideActivity}" drawable="cellular_pro" />
+    <!-- SimpleHookR -->
+    <item component="ComponentInfo{me.simpleHook/me.simpleHook.feature.main.ui.MainActivity}" drawable="simplehookr" />
+    <!-- 粤企行 -->
+    <item component="ComponentInfo{mtrip.gdcts.com/io.dcloud.PandoraEntry}" drawable="yueqixing" />
+    <!-- Dyoo -->
+    <item component="ComponentInfo{o.dyoo/o.dyoo.ui.activity.MainActivityAlias}" drawable="dyoo" />
+    <!-- ShortX -->
+    <item component="ComponentInfo{tornaco.apps.shortx/tornaco.apps.shortx.ui.main.MainActivity}" drawable="shortx" />
+    <!-- vivo 健康使用设备 -->
+    <item component="ComponentInfo{com.vivo.familycare.local/com.vivo.familycare.local.view.minors.MinorsMainActivity}" drawable="vivo_digital_wellbeing" />
+    <!-- Jovi InLife -->
+    <item component="ComponentInfo{com.vivo.vhome/com.vivo.vhome.ui.VHomeActivity}" drawable="vivo_jovi_inlife" />
+    <!-- 河马剧场 -->
+    <item component="ComponentInfo{com.dz.hmjc/com.dz.business.splash.refactor.ColdSplashActivity}" drawable="hema_theater" />
+    <!-- 美团众包 -->
+    <item component="ComponentInfo{com.sankuai.meituan.dispatch.crowdsource/com.meituan.banma.main.activity.MainSplashActivity}" drawable="meituan_crowdsource" />
+    <!-- vivo 小游戏 -->
+    <item component="ComponentInfo{com.vivo.minigamecenter/com.vivo.minigamecenter.page.splash.SplashActivity}" drawable="vivo_minigame" />
+    <!-- 荣耀智慧空间 -->
+    <item component="ComponentInfo{com.hihonor.magichome/com.hihonor.magichome.activity.WelcomeActivity}" drawable="honor_ai_space" />
+    <!-- 华为创新研究 -->
+    <item component="ComponentInfo{com.huawei.study.hiresearch/com.huawei.hiresearch.ui.view.activity.SplashActivity}" drawable="huawei_research" />
+    <!-- vivo 短视频 -->
+    <item component="ComponentInfo{com.kaixinkan.ugc.video/com.kxk.ugc.video.main.MainActivity}" drawable="vivo_short_video" />
+    <!-- OPPO 电视助手 -->
+    <item component="ComponentInfo{com.oppo.optvassistant/com.oneplus.optvassistant.ui.activity.OPHomeActivity}" drawable="oppo_tv_assistant" />
+    <!-- vivo 社区 -->
+    <item component="ComponentInfo{com.vivo.club/com.vivo.club.SplashMainActivity}" drawable="vivo_club" />
+    <!-- vivo 远控PC -->
+    <item component="ComponentInfo{com.vivo.remotecontrol/com.vivo.remotecontrol.ui.SplashActivity}" drawable="vivo_remote_pc" />
+    <!-- vivo 交互池 -->
+    <item component="ComponentInfo{com.vivo.upslide/com.vivo.interaction.minscreen.activity.InteractionActivity}" drawable="vivo_interaction_pool" />
+    <!-- 渝通行 -->
+    <item component="ComponentInfo{cn.com.whty.cqt/cn.com.whty.cqt.ui.SplashActivity}" drawable="yutongxing" />
+    <!-- 湖北银行 -->
+    <item component="ComponentInfo{cn.com.yusys.app.HuBeiBank/com.yitong.mobile.biz.launcher.app.SplashActivity}" drawable="hubei_bank" />
+    <!-- 曙光英雄 -->
+    <item component="ComponentInfo{cn.jj.log.nearme.gamecenter/cn.jj.gag.sdk.LaunchScreenActivity}" drawable="dawn_heroes" />
+    <!-- 猫耳FM -->
+    <item component="ComponentInfo{cn.missevan/cn.missevan.activity.SplashActivity}" drawable="missevan_fm" />
+    <!-- 九号出行 -->
+    <item component="ComponentInfo{cn.ninebot.ninebot/cn.ninebot.ninebot.mainshell.SplashActivity}" drawable="ninebot" />
+    <!-- Bilimiao -->
+    <item component="ComponentInfo{com.a10miaomiao.bilimiao/com.a10miaomiao.bilimiao.MainActivity}" drawable="bilimiao" />
+    <!-- 小度 -->
+    <item component="ComponentInfo{com.baidu.duer.superapp/com.baidu.duer.superapp.splash.SplashActivity}" drawable="xiaodu" />
+    <!-- 度加AI -->
+    <item component="ComponentInfo{com.baidu.tzeditor/com.baidu.tzeditor.activity.bd.MainActivity}" drawable="dujia_ai" />
+    <!-- 元气桌面壁纸 -->
+    <item component="ComponentInfo{com.cmcm.cfwallpaper/com.cf.balalaper.SplashActivity}" drawable="yuanqi_desktop_wp" />
+    <!-- 189邮箱 -->
+    <item component="ComponentInfo{com.corp21cn.mail189/com.corp21cn.mail189.module.appmain.activity.LauncherActivity}" drawable="a_189_mail" />
+    <!-- 渝快办 -->
+    <item component="ComponentInfo{com.cqdcg.ykbapp/com.cqdcg.ykbapp.product.latest.splash.SplashActivity}" drawable="yukuaiban" />
+    <!-- 汉口银行 -->
+    <item component="ComponentInfo{com.csii.hkb/com.csii.hkb.MainActivity}" drawable="hankou_bank" />
+    <!-- 灌篮高手 -->
+    <item component="ComponentInfo{com.denachina.g13002010.nearme.gamecenter/com.xzz.plugins.ui.GameActivity}" drawable="slam_dunk_game" />
+    <!-- 快牙 -->
+    <item component="ComponentInfo{com.dewmobile.kuaiya/com.dewmobile.kuaiya.act.DmStartupActivity}" drawable="kuaiya_zapya" />
+    <!-- 德施曼智能 -->
+    <item component="ComponentInfo{com.dsm.secondlock/com.dsm.secondlock.splash.SplashActivity}" drawable="dessmann_smart" />
+    <!-- 杭州地铁 -->
+    <item component="ComponentInfo{com.dtdream.hzmetro/com.bwton.metro.lanuch.LanuchWithoutIntroActivity}" drawable="hangzhou_metro" />
+    <!-- YY -->
+    <item component="ComponentInfo{com.duowan.mobile/com.yy.mobile.ui.splash.SplashActivity}" drawable="yy_live" />
+    <!-- 万兴图示 -->
+    <item component="ComponentInfo{com.edrawsoft.edrawmax/io.dcloud.PandoraEntry}" drawable="edrawmax" />
+    <!-- 保卫萝卜4 -->
+    <item component="ComponentInfo{com.feiyu.luobo4.nearme.gamecenter/com.u8.sdk.permission.U8PermissionActivity}" drawable="carrot_fantasy_4" />
+    <!-- 小益智能 -->
+    <item component="ComponentInfo{com.fingercrystal.xiaoyi/com.fingercrystal.smarthome.home.activity.FlashActivity}" drawable="xiaoyi_smartlock" />
+    <!-- 小熊油耗 -->
+    <item component="ComponentInfo{com.firebear.androil/com.firebear.androil.app.splash.SplashActivity}" drawable="xiaoxiong_fuel" />
+    <!-- NotebookLM -->
+    <item component="ComponentInfo{com.google.android.apps.labs.language.tailwind/com.google.android.apps.labs.language.tailwind.MainActivityDev}" drawable="google_notebooklm" />
+    <!-- H3C魔术家 -->
+    <item component="ComponentInfo{com.h3c.android.h3cmagic/com.example.h3cmagic.MainActivity}" drawable="h3c_magic" />
+    <!-- 爱山东 -->
+    <item component="ComponentInfo{com.hanweb.android.sdzwfw.activity/com.hanweb.jmportal.business.launch.ui.LaunchActivity}" drawable="ai_shandong" />
+    <!-- 讯飞听见 -->
+    <item component="ComponentInfo{com.iflyrec.tjapp/com.iflyrec.tjapp.bl.welcome.view.WelcomeActivity}" drawable="iflyrec" />
+    <!-- 沉浸式翻译 -->
+    <item component="ComponentInfo{com.immersivetranslate.transtify/com.immersivetranslate.app.modules.MainActivity}" drawable="immersive_translate" />
+    <!-- 闪送员 -->
+    <item component="ComponentInfo{com.ishansong/com.ishansong.restructure.module.LoadingActivity}" drawable="shansong_rider" />
+    <!-- 济宁银行 -->
+    <item component="ComponentInfo{com.iss.jiningbank/com.sccba.emas.main.activity.SplashActivity}" drawable="jining_bank" />
+    <!-- 莱商手机银行 -->
+    <item component="ComponentInfo{com.iss.laishangbank/com.sccba.emas.main.activity.SplashActivity}" drawable="laishang_bank" />
+    <!-- WPS协作 -->
+    <item component="ComponentInfo{com.kingsoft.xiezuo/com.wps.woa.module.launcher.ui.LauncherActivity}" drawable="wps_365" />
+    <!-- 酷狗直播 -->
+    <item component="ComponentInfo{com.kugou.fanxing/com.kugou.fanxing.splash.ui.CheckPermissionActivity}" drawable="kugou_live" />
+    <!-- 财联社 -->
+    <item component="ComponentInfo{com.lanjinger.choiassociatedpress/com.lanjinger.choiassociatedpress.main.LaunchActivity}" drawable="cailianpress" />
+    <!-- 以观书法 -->
+    <item component="ComponentInfo{com.ltzk.mbsf/com.ltzk.mbsf.activity.WelcomeActivity}" drawable="yiguan_calligraphy" />
+    <!-- 重庆农商行 -->
+    <item component="ComponentInfo{com.magicpoint.mobile.bank/com.cqrcb.smartbank.LauncherActivity}" drawable="cqrcb_bank" />
+    <!-- Medium -->
+    <item component="ComponentInfo{com.medium.reader/com.medium.android.donkey.launcher.LauncherActivity}" drawable="medium_reader" />
+    <!-- Z-Library -->
+    <item component="ComponentInfo{com.positron_it.zlib/com.positron_it.zlib.ui.splash.SplashActivity}" drawable="z_library" />
+    <!-- 亲邻开门 -->
+    <item component="ComponentInfo{com.qinlin.edoor/com.qinlin.edoor.MainActivity}" drawable="qinlin_edoor" />
+    <!-- 中泰齐富通 -->
+    <item component="ComponentInfo{com.qlscupgrade/com.zztzt.android.simple.activity.tztCommHeadPageActivity}" drawable="zhongtai_qft" />
+    <!-- 宝宝巴士儿歌 -->
+    <item component="ComponentInfo{com.sinyee.babybus.nurseryrhymes/com.sinyee.babybus.android.main.SplashActivity}" drawable="babybus_rhymes" />
+    <!-- 上汽大众 -->
+    <item component="ComponentInfo{com.svw.sc.mos/com.svw.sc.mos.views.SplashActivity}" drawable="saic_vw" />
+    <!-- Tabbit -->
+    <item component="ComponentInfo{com.tabbit.ai/com.tabbit.ai.MainActivityOrangeIconAlias}" drawable="tabbit_ai" />
+    <!-- 水印相机 -->
+    <item component="ComponentInfo{com.tencent.zebra/com.android.camera.splash.SplashActivity}" drawable="tencent_watermark_cam" />
+    <!-- 一汽大众 -->
+    <item component="ComponentInfo{com.timanetworks.android.faw.vw.aftermarket.release/com.faw.feature.main.LauncherActivity}" drawable="faw_vw" />
+    <!-- 徕芬 -->
+    <item component="ComponentInfo{com.toothbrush.laifen/com.laifen.main.ui.SplashActivity}" drawable="laifen" />
+    <!-- 涂鸦 -->
+    <item component="ComponentInfo{com.tuya.smartiot/com.smart.ThingSplashActivity}" drawable="tuya_smart" />
+    <!-- 元气壁纸 -->
+    <item component="ComponentInfo{com.wander.android.wallpaper/com.wander.android.wallpaper.splash.SplashActivity}" drawable="yuanqi_wallpaper" />
+    <!-- 佐糖 -->
+    <item component="ComponentInfo{com.wangxutech.picwish/com.wangxutech.picwish.module.main.ui.splash.SplashActivity}" drawable="picwish" />
+    <!-- 澎湃新闻 -->
+    <item component="ComponentInfo{com.wondertek.paper/cn.thepaper.paper.ui.splash.welcome.LaunchActivity}" drawable="the_paper" />
+    <!-- 语雀 -->
+    <item component="ComponentInfo{com.yuque.mobile.android.app/com.yuque.mobile.android.app.rn.activity.ReactNativeMainActivity}" drawable="yuque" />
+    <!-- 自如 -->
+    <item component="ComponentInfo{com.ziroom.ziroomcustomer/com.ziroom.ziroomcustomer.WelcomeActivity}" drawable="ziroom" />
+    <!-- 中信证券 -->
+    <item component="ComponentInfo{com.zxscnew/com.zztzt.android.simple.activity.tztRootLayoutActivity}" drawable="citic_securities" />
+    <!-- 有知有行 -->
+    <item component="ComponentInfo{com.zxunity.android.yzyx/com.zxunity.android.yzyx.ui.main.MainActivity}" drawable="youzhiyouxing" />
+    <!-- 金山KOA -->
+    <item component="ComponentInfo{koa.android.demo/koa.android.demo.welcome.activity.WelcomeActivity}" drawable="kingsoft_koa" />
+    <!-- Obsidian -->
+    <item component="ComponentInfo{md.obsidian/md.obsidian.MainActivity}" drawable="obsidian_md" />
+    <!-- 蜂鸟众包 -->
+    <item component="ComponentInfo{me.ele.crowdsource/me.ele.crowdsource.components.user.home.HomeActivity}" drawable="fengniao_crowdsource" />
+    <!-- 画世界Pro -->
+    <item component="ComponentInfo{net.huanci.hsjpro/net.huanci.hsjpro.activities.FlashActivity}" drawable="huashijie_pro" />
+    <!-- 坚果云 -->
+    <item component="ComponentInfo{nutstore.android/nutstore.android.SplashScreen}" drawable="nutstore" />
+    <!-- 极客时间 -->
+    <item component="ComponentInfo{org.geekbang.geekTime/org.geekbang.geekTime.project.start.LaunchActivity}" drawable="geektime" />
+    <!-- 飞常准 -->
+    <item component="ComponentInfo{vz.com/com.feeyo.vz.DefaultAlias}" drawable="variflight" />
+    <!-- 当当闪存测试 -->
+    <item component="ComponentInfo{cn.dangdang.flashcheck/cn.dangdang.flashcheck.MainActivity}" drawable="dangdang_flashcheck" />
+    <!-- 用药助手 -->
+    <item component="ComponentInfo{cn.dxy.medicinehelper/cn.dxy.medicinehelper.activity.DrugLaunchComposeActivity}" drawable="dxy_med_helper" />
+    <!-- 4X播放器 -->
+    <item component="ComponentInfo{cn.vr4p.vr4pmovieplayer/cn.vr4p.vr4pmovieplayer.AdSplashActivity}" drawable="a_4x_player" />
+    <!-- 有来医生 -->
+    <item component="ComponentInfo{cn.youlai.huanzhe/cn.youlai.huanzhe.main.WelcomeActivity}" drawable="youlai_doctor" />
+    <!-- Wake On Lan -->
+    <item component="ComponentInfo{co.uk.mrwebb.wakeonlan/co.uk.mrwebb.wakeonlan.MainActivity}" drawable="wake_on_lan" />
+    <!-- 吐司水晶图标包 -->
+    <item component="ComponentInfo{com.alice.toast.ios6/com.alice.toast.MainActivity}" drawable="toast_crystal_pack" />
+    <!-- 吐司方糖 -->
+    <item component="ComponentInfo{com.alice.toast.sugar/com.alice.toast.MainActivity}" drawable="toast_sugar_pack" />
+    <!-- Ulysse 车速表 -->
+    <item component="ComponentInfo{com.binarytoys.speedometerpro/com.binarytoys.speedometerpro.UlysseSpeedometerPro}" drawable="ulysse_speedometer" />
+    <!-- CraftEcho Icons -->
+    <item component="ComponentInfo{com.bytemyth.craftecho.icons/dev.jahir.blueprint.app.MainActivity}" drawable="craftecho_icons" />
+    <!-- 沧海TV -->
+    <item component="ComponentInfo{com.canghaitv.tvbox/com.github.tvbox.osc.ui.activity.StartActivity}" drawable="canghai_tv" />
+    <!-- 主题工具 -->
+    <item component="ComponentInfo{com.example.originos6/com.example.originos6.MainActivity}" drawable="originos_theme_tool" />
+    <!-- X网盘助手 -->
+    <item component="ComponentInfo{com.example.yunx/com.example.yunx.MainActivity}" drawable="x_cloud_helper" />
+    <!-- 富士打印助手 -->
+    <item component="ComponentInfo{com.fujifilm.fb.prt.PrintUtility/com.fujifilm.fb.printutility.MainActivity}" drawable="fujifilm_print_utility" />
+    <!-- NFCTool -->
+    <item component="ComponentInfo{com.geektoy.nfctool/com.xuexiang.UI.activity.SplashActivity}" drawable="nfc_tool" />
+    <!-- MyDV -->
+    <item component="ComponentInfo{com.github.mytv.dv/com.github.mytv.dv.MainActivity}" drawable="mydv_tv" />
+    <!-- 好大夫在线 -->
+    <item component="ComponentInfo{com.haodf.android/com.haodf.android.activity.SplashActivity}" drawable="haodf_online" />
+    <!-- 好医生 -->
+    <item component="ComponentInfo{com.haoyisheng.mobile.app/com.haoyisheng.mobile.app.views.activity.AppInitActivity}" drawable="haoyisheng" />
+    <!-- Happ -->
+    <item component="ComponentInfo{com.happproxy/com.happproxy.feature.main.MainActivity}" drawable="happ_proxy" />
+    <!-- 影视仓 -->
+    <item component="ComponentInfo{com.hlyt.gamehlythz.yscsp/cn.activity.MobileHomeActivity}" drawable="yingshicang" />
+    <!-- 掌上华医 -->
+    <item component="ComponentInfo{com.huayi.cme/com.huayi.cme.ui.SplashActivity}" drawable="huayi_cme" />
+    <!-- 医教管理 -->
+    <item component="ComponentInfo{com.huayi.jijiaoguanli/com.huayi.jijiaoguanli.ui.SplashActivity}" drawable="huayi_med_edu" />
+    <!-- 图标包工坊 -->
+    <item component="ComponentInfo{com.iconpack.studio/com.iconpack.studio.MainActivity}" drawable="iconpack_studio" />
+    <!-- Freedium -->
+    <item component="ComponentInfo{com.inulute.mediumunlocker/com.inulute.mediumunlocker.MainActivity}" drawable="freedium" />
+    <!-- 功率计 -->
+    <item component="ComponentInfo{com.jamcz.powerdumper/com.jamcz.powerdumper.MainActivity}" drawable="power_dumper" />
+    <!-- 徕卡一瞬 -->
+    <item component="ComponentInfo{com.kobbin.leica.wmrebuild/com.android.camera.Camera}" drawable="leica_moment" />
+    <!-- 蓝心工具箱 -->
+    <item component="ComponentInfo{com.lanxinbox/com.yihanroot.MainActivity}" drawable="lanxin_toolbox" />
+    <!-- 流舟文件 -->
+    <item component="ComponentInfo{com.liuzho.file.explorer/com.liuzho.file.explorer.splash.SplashActivity}" drawable="liuzhou_files" />
+    <!-- Boundo -->
+    <item component="ComponentInfo{com.madness.collision/com.madness.collision.main.MainActivity}" drawable="boundo" />
+    <!-- 医学电子书包 -->
+    <item component="ComponentInfo{com.mvw.nationalmedicalPhone/com.mvw.nationalmedicalPhone.activity.SplashActivity}" drawable="medical_ebook" />
+    <!-- 时七图标包 -->
+    <item component="ComponentInfo{com.onepuppy.time7/cn.ommiao.iconpacktemplate.MainActivity}" drawable="shiqi_iconpack" />
+    <!-- 毛茸茸 免费版 -->
+    <item component="ComponentInfo{com.panpandada.fluffy.free/com.panpandada.fluffy.free.MainActivity}" drawable="fluffy_free_pack" />
+    <!-- GC Tune -->
+    <item component="ComponentInfo{com.poc.gctune/com.poc.gctune.SetupActivity}" drawable="gc_tune" />
+    <!-- 羊跳跳 -->
+    <item component="ComponentInfo{com.sheepskip.app/com.sheepskip.app.MainActivity}" drawable="sheepskip" />
+    <!-- 多屏互动 -->
+    <item component="ComponentInfo{com.tnscreen.main/com.tcl.tnscreen.main.AgreementActivity}" drawable="tcl_multiscreen" />
+    <!-- 网络百宝箱 -->
+    <item component="ComponentInfo{com.tplink.tool/com.tplink.tool.home.LaunchActivity}" drawable="tplink_nettool" />
+    <!-- 录风者 -->
+    <item component="ComponentInfo{com.vidure.app/com.vidure.app.ui.activity.SplashActivity}" drawable="vidure_dashcam" />
+    <!-- 橘子状态栏 -->
+    <item component="ComponentInfo{com.vos.signallite/com.vos.signallite.Launcher}" drawable="orange_statusbar" />
+    <!-- WebToApp -->
+    <item component="ComponentInfo{com.webtoapp/com.webtoapp.ui.MainActivity}" drawable="webtoapp" />
+    <!-- Phone Probe -->
+    <item component="ComponentInfo{com.x1y9.probe/com.x1y9.app.MainActivity}" drawable="phone_probe" />
+    <!-- 无损音乐 -->
+    <item component="ComponentInfo{com.xjcheng.simlosslessplay/com.xjcheng.simlosslessplay.MainActivityV2}" drawable="lossless_music" />
+    <!-- 神奇应用 -->
+    <item component="ComponentInfo{com.yfoo.app.stores/com.yfoo.app.stores.MainActivity}" drawable="shenqi_apps" />
+    <!-- 悟空磁力下载 -->
+    <item component="ComponentInfo{com.yfoo.wkDownloader/com.yfoo.wkDownloader.LaunchActivity}" drawable="wukong_magnet" />
+    <!-- Yianma IDE -->
+    <item component="ComponentInfo{com.yimaide.app/com.yimaide.app.MainActivity}" drawable="yianma_ide" />
+    <!-- 可拓浏览器 -->
+    <item component="ComponentInfo{com.yjllq.kito/cn.yujian.MainActivity}" drawable="kito_browser" />
+    <!-- 音频编辑工具箱 -->
+    <item component="ComponentInfo{com.yuehao.audioeidtbox/com.yuehao.audioeidtbox.ads.WelcomeActivity}" drawable="audio_edit_box" />
+    <!-- UFS 型号 -->
+    <item component="ComponentInfo{com.zryadj.ufsmodel/com.zryadj.ufsmodel.MainActivity}" drawable="ufs_model" />
+    <!-- NekoBox -->
+    <item component="ComponentInfo{moe.nb4a/io.nekohasekai.sagernet.ui.MainActivity}" drawable="nekobox" />
+    <!-- SJCAM Zone -->
+    <item component="ComponentInfo{org.jght.sjcam.zone/org.jght.sjcam.zone.ui.activity.BoredActivity}" drawable="sjcam_zone" />
+    <!-- IPTV -->
+    <item component="ComponentInfo{ru.iptvremote.android.iptv/ru.iptvremote.android.iptv.ChannelsActivity}" drawable="iptv_player" />
+    <!-- 花伴侣 -->
+    <item component="ComponentInfo{cn.com.robusoft.floweridentification/cn.com.robusoft.floweridentification.presentation.splash.SplashActivity}" drawable="huabanlv" />
+    <!-- 形色国际版 -->
+    <item component="ComponentInfo{cn.danatech.xingseus/com.glority.android.modules.launch.SplashActivity}" drawable="picturethis" />
+    <!-- 白板 -->
+    <item component="ComponentInfo{cn.readpad.whiteboard/cn.readpad.whiteboard.MainActivity}" drawable="readpad_whiteboard" />
+    <!-- 乱七八糟 -->
+    <item component="ComponentInfo{com.all.inclusive/com.all.inclusive.MainActivity}" drawable="luanqibazao" />
+    <!-- 袋鼠阅读极速版 -->
+    <item component="ComponentInfo{com.faster.dsyd/cn.youth.news.ui.splash.SplashActivity}" drawable="daishu_read_lite" />
+    <!-- 译弦语言通 -->
+    <item component="ComponentInfo{com.gzdxkj.yxyyt/lLlii.ILl.Iil.LiI.LLiLL}" drawable="yixian_translate" />
+    <!-- 边缘视频 -->
+    <item component="ComponentInfo{com.hjmore.wallpaper/com.lanlanys.app.view.SplashActivity}" drawable="bianyuan_video" />
+    <!-- 解压小能手 -->
+    <item component="ComponentInfo{com.hndk.jyxns/com.zygote.app.MainActivity}" drawable="jieya_helper" />
+    <!-- 美聊美颜 -->
+    <item component="ComponentInfo{com.iccapp.wm.android/com.iccapp.module.app.splash.SplashActivity}" drawable="meiliao_beauty" />
+    <!-- KB视频工厂 -->
+    <item component="ComponentInfo{com.idaodan.video.factory/com.idaodan.video.factory.ui.activity.SplashActivity}" drawable="kb_video_factory" />
+    <!-- WiFi助手 -->
+    <item component="ComponentInfo{com.juqing.wifimanager/com.juqing.wifimanager.ui.welcome.WelcomeActivity}" drawable="wifi_helper_jq" />
+    <!-- VOA慢速英语 -->
+    <item component="ComponentInfo{com.mango.voaenglish/com.mango.voaenglish.launch.ui.activity.LaunchActivity}" drawable="voa_slow_english" />
+    <!-- 迷住Me Hood -->
+    <item component="ComponentInfo{com.mehood/com.mehood.MainActivity}" drawable="mehood" />
+    <!-- 艾跳跳 -->
+    <item component="ComponentInfo{com.one.my_ai/com.one.my_ai.SplashActivity}" drawable="aitiaotiao" />
+    <!-- Plant Parent -->
+    <item component="ComponentInfo{com.plantparentai.app/com.glority.android.picturexx.splash.SplashActivity}" drawable="plant_parent" />
+    <!-- 360文库 -->
+    <item component="ComponentInfo{com.qihoo.pluginbox.wenku/com.qihoo.browser.launch.LaunchActivity}" drawable="a_360_wenku" />
+    <!-- 青听音乐 -->
+    <item component="ComponentInfo{com.qingmusic.changqing/com.qingmusic.changqing.MainActivity}" drawable="qingting_music" />
+    <!-- 悦读 -->
+    <item component="ComponentInfo{com.readin.app/com.readin.app.page.splashscreen.SplashActivity}" drawable="yuedu_readin" />
+    <!-- 国机通 -->
+    <item component="ComponentInfo{com.sinomach.guojitongnew/com.weaver.app.businesskit.module.login.StartActivity}" drawable="guojitong" />
+    <!-- 弹琴吧 -->
+    <item component="ComponentInfo{com.tan8/com.tan8.ui.AppEntryActivity}" drawable="tan8_piano" />
+    <!-- 精准测速 -->
+    <item component="ComponentInfo{com.wrielessspeed/com.wrielessspeed.activity.SplashActivity}" drawable="jingzhun_speed" />
+    <!-- 走遍美国英语 -->
+    <item component="ComponentInfo{com.xiaobin.nusenglish/com.xiaobin.nusenglish.ActivityMain}" drawable="family_album_usa" />
+    <!-- 鸭觅 -->
+    <item component="ComponentInfo{com.yummy.aiyum/com.yummy.aiyum.app.EntryActivity}" drawable="yummy_aiyum" />
+    <!-- My Diary -->
+    <item component="ComponentInfo{mydiary.journal.diary.diarywithlock.diaryjournal.secretdiary/app.gulu.mydiary.activity.SplashActivity}" drawable="my_diary" />
+
+    <!-- 2026-12-28 QQ 邮箱未读适配申请 · 22 条零重绘复用映射 -->
+    <!-- See微博 -->
+    <item component="ComponentInfo{com.caij.see/com.caii.see.ic_launcher_round}" drawable="weibo_see" />
+    <!-- 太平洋保险 -->
+    <item component="ComponentInfo{com.cpic.sxbxxe/com.cpic.sxbxxe.SplashActivity}" drawable="tpybx" />
+    <!-- Faceu激萌 -->
+    <item component="ComponentInfo{com.lemon.faceu/com.android.maya.activity.SplashActivity}" drawable="b612_jimeng" />
+    <!-- 补全计划One -->
+    <item component="ComponentInfo{com.nurke.perfectone/cn.ommiao.iconpacktemplate.MainActivity}" drawable="perfectone_iconpack" />
+    <!-- 猫头鹰文件 -->
+    <item component="ComponentInfo{com.skyjos.apps.fileexplorerfree/com.skyjos.fileexplorer.ui.MainActivity}" drawable="file_explorer" />
+    <!-- 皮皮虾 -->
+    <item component="ComponentInfo{com.sup.android.superb/com.sup.android.base.MainActivi̎ty}" drawable="pipixia" />
+    <!-- WeType 美化 -->
+    <item component="ComponentInfo{com.xposed.wetypehook/com.xposed.wetypehook.MainActivity}" drawable="wetype_hook" />
+    <!-- 贝锐蒲公英 -->
+    <item component="ComponentInfo{dandelion.com.oray.dandelion/dandelion.com.oray.dandelion.ui.MainPerActivity}" drawable="dandelion" />
+    <!-- AstroBox -->
+    <item component="ComponentInfo{moe.astralsight.astrobox/moe.astralsight.astrobox.MainActivity}" drawable="astrobox" />
+    <!-- AdbManager -->
+    <item component="ComponentInfo{moe.shizuku.privileged.api/moe.shizuku.manager.LauncherAlternate}" drawable="shizuku" />
+    <!-- APlayer -->
+    <item component="ComponentInfo{remix.myplayer/remix.myplayer.ui.activity.ComposeActivity}" drawable="aplayer" />
+    <!-- SakuraCat -->
+    <item component="ComponentInfo{com.sakura.app/com.vortex.MainActivity}" drawable="sakuracat" />
+    <!-- 数据备份 -->
+    <item component="ComponentInfo{com.xayah.databackup/com.xayah.databackup.ui.activity.screen.ScreenActivity}" drawable="databackup" />
+    <!-- 番茄音乐 原畅听音乐 -->
+    <item component="ComponentInfo{com.xs.fm.lite/com.dragon.read.pages.splash.SplashActivity}" drawable="fanqie_fm" />
+    <!-- 开发助手专业版 -->
+    <item component="ComponentInfo{cn.trinea.android.developertools.pro/c.b.a}" drawable="dev_tools_trinea" />
+    <!-- 狂野飙车9 竞速传奇 -->
+    <item component="ComponentInfo{com.aligames.kuang.kybc.aligames/com.aligames.kuang.kybc.aligames.MainActivity}" drawable="asphalt9" />
+    <!-- 海阔视界 -->
+    <item component="ComponentInfo{com.example.hikerview/com.example.hikerview.ui.home.MainActivity}" drawable="hiker" />
+    <!-- Hupo Scanner -->
+    <item component="ComponentInfo{com.hupo.scanner/com.wibo.bigbang.ocr.ui.SplashActivity}" drawable="erweima" />
+    <!-- 今日头条极速版 -->
+    <item component="ComponentInfo{com.ss.android.article.lite/com.ss.android.article.lite.activity.SplashActivity}" drawable="today_s_headline" />
+    <!-- UC浏览器极速版 -->
+    <item component="ComponentInfo{com.ucmobile.lite/com.UCMobile.main.UCMobile}" drawable="uc_browser" />
+    <!-- 喜马拉雅免费版 -->
+    <item component="ComponentInfo{com.ximalaya.ting.lite/com.ximalaya.ting.android.host.activity.WelComeActivity}" drawable="ximalayafm" />
+    <!-- 掌阅精选 -->
+    <item component="ComponentInfo{com.zhangyue.read.iReader/com.chaozh.iReader.ui.activity.WelcomeActivity}" drawable="i_reader" />
+
+    <!-- 2026-12-29 QQ 邮箱申请适配（46 枚新绘 + 29 项零绘图映射） -->
+    <!-- OriginOS 7 经典 -->
+    <item component="ComponentInfo{com.originos.default/com.template.iconpack.MainActivity}" drawable="originos7_classic_pack" />
+    <!-- 补全计划 One Beta -->
+    <item component="ComponentInfo{com.nurke.perfectonf/cn.ommiao.iconpacktemplate.MainActivity}" drawable="perfectone_beta_pack" />
+    <!-- 我的荣耀 -->
+    <item component="ComponentInfo{com.hihonor.phoneservice/com.hihonor.phoneservice.LaunchActivity}" drawable="my_honor" />
+    <!-- 未成年人模式（荣耀） -->
+    <item component="ComponentInfo{com.hihonor.parentcontrol/com.hihonor.parentcontrol.ui.activity.MinorsEntranceActivity}" drawable="honor_minor_mode" />
+    <!-- 查找设备（荣耀） -->
+    <item component="ComponentInfo{com.hihonor.devicefinder/com.hihonor.findmydevice.ui.findphone.MainActivity}" drawable="honor_find_device" />
+    <!-- 荣耀商城 -->
+    <item component="ComponentInfo{com.hihonor.vmall/com.vmall.client.splash.fragment.SplashActivity}" drawable="honor_vmall" />
+    <!-- 荣耀文档 -->
+    <item component="ComponentInfo{com.hihonor.hnofficelauncher/com.hihonor.hnofficelauncher.MainActivity}" drawable="honor_docs" />
+    <!-- 荣耀车联 -->
+    <item component="ComponentInfo{com.hihonor.auto/com.hihonor.auto.HonorAutoPrivacyHelperActivity}" drawable="honor_carlink" />
+    <!-- 荣耀运动健康 -->
+    <item component="ComponentInfo{com.hihonor.health/com.hihonor.health.splash.SplashActivity}" drawable="honor_health" />
+    <!-- 软件更新（荣耀） -->
+    <item component="ComponentInfo{com.hihonor.ouc/com.hihonor.android.hnouc.ui.activities.MainEntranceActivity}" drawable="honor_updater" />
+    <!-- 远程协助（荣耀） -->
+    <item component="ComponentInfo{com.hihonor.remoteassist/com.hihonor.remoteassist.WelcomeActivity}" drawable="honor_remote_assist" />
+    <!-- AShell You -->
+    <item component="ComponentInfo{in.hridayan.ashell/in.hridayan.ashell.activities.MainActivity}" drawable="ashell_you" />
+    <!-- BakaSU -->
+    <item component="ComponentInfo{com.resukisu.resukisu/org.bakasu.bakasu.ui.MainActivity}" drawable="bakasu" />
+    <!-- BdFun -->
+    <item component="ComponentInfo{com.aritxonly.bdfun/com.aritxonly.bdfun.LauncherOrange}" drawable="bdfun" />
+    <!-- Canta -->
+    <item component="ComponentInfo{io.github.samolego.canta/io.github.samolego.canta.MainActivity}" drawable="canta" />
+    <!-- ColorOS 字体注入器 -->
+    <item component="ComponentInfo{com.beichen.fontinjector/com.beichen.fontinjector.MainActivity}" drawable="coloros_font_injector" />
+    <!-- ECASC -->
+    <item component="ComponentInfo{com.ctripcorp.htkjtrip/com.ctripcorp.group.ui.activity.LaunchActivity}" drawable="ecasc" />
+    <!-- HomeTweaks -->
+    <item component="ComponentInfo{com.miui.home.tweaks/com.miui.home.tweaks.ui.MainActivity}" drawable="hometweaks" />
+    <!-- LiquidDock4 -->
+    <item component="ComponentInfo{com.hellovoid.liquiddock/com.hellovoid.liquiddock.ComposeSettingsActivity}" drawable="liquiddock4" />
+    <!-- LiquidTab -->
+    <item component="ComponentInfo{io.github.offlineglass/io.github.offlineglass.MainActivity}" drawable="liquidtab" />
+    <!-- OFont -->
+    <item component="ComponentInfo{io.github.lo0kie.ofont/com.lookie.ofont.LauncherActivity}" drawable="ofont" />
+    <!-- One -->
+    <item component="ComponentInfo{app.unique.one/app.unique.one.Launcher}" drawable="unique_one" />
+    <!-- Ruru -->
+    <item component="ComponentInfo{com.byxiaorun.detector/com.byxiaorun.detector.MainActivity}" drawable="ruru_detector" />
+    <!-- Weconds -->
+    <item component="ComponentInfo{cn.wt3.weconds/cn.wt3.weconds.MainActivity}" drawable="weconds" />
+    <!-- 京东健康 -->
+    <item component="ComponentInfo{com.jd.jdhealth/com.jd.jdhealth.ui.activity.SplashActivity}" drawable="jd_health" />
+    <!-- 众邦银行 -->
+    <item component="ComponentInfo{com.csii.zbdirect/com.csii.zbdirect.ui.splash.SplashActivity}" drawable="zbank" />
+    <!-- 华宝智投 -->
+    <item component="ComponentInfo{com.hwabao.hbstockwarning/com.hwabao.hbstockwarning.splash.HBSplashActivity}" drawable="huabao_zhitou" />
+    <!-- 嗨学课堂 -->
+    <item component="ComponentInfo{com.haixue.app.android.HaixueAcademy.h4/com.haixue.academy.main.WelcomeActivity}" drawable="haixue_academy" />
+    <!-- 基金E账户 -->
+    <item component="ComponentInfo{com.chinaclear.fund/com.chinaclear.fund.ui.splash.SplashActivity}" drawable="fund_e_account" />
+    <!-- 学而思亲子 -->
+    <item component="ComponentInfo{com.tal.bixin.family/com.tal.family.home.SplashActivity}" drawable="xueersi_family" />
+    <!-- 小米创作 -->
+    <item component="ComponentInfo{com.miui.creation/com.miui.creation.ui.activity.CreationHomeActivity}" drawable="miui_creation" />
+    <!-- 小米手环桥接 -->
+    <item component="ComponentInfo{cn.kxp.mibandoplusbridge/cn.kxp.mibandoplusbridge.runtime.RuntimeSetupActivity}" drawable="miband_bridge" />
+    <!-- 平安证券 -->
+    <item component="ComponentInfo{com.hundsun.winner.pazq/com.hundsun.winner.pazqapp.ui.home.activity.NewSplashActivity}" drawable="pingan_securities" />
+    <!-- 应用列表检测器 -->
+    <item component="ComponentInfo{com.tsng.applistdetector/com.tsng.applistdetector.ui.MainActivity}" drawable="applist_detector" />
+    <!-- 快看漫画 -->
+    <item component="ComponentInfo{com.kuaikan.comic/com.kuaikan.main.LaunchActivity}" drawable="kuaikan_comic" />
+    <!-- 易捷加油 -->
+    <item component="ComponentInfo{cn.com.hkgt.gasapp/cn.com.hkgt.gasapp.activity.start.AppStartActivity}" drawable="yijie_jiayou" />
+    <!-- 智能关怀 -->
+    <item component="ComponentInfo{com.huawei.wear.guard/com.huawei.wear.guard.root.SplashActivity}" drawable="huawei_wear_guard" />
+    <!-- 深蓝汽车 -->
+    <item component="ComponentInfo{deepal.com.cn.app/deepal.com.cn.app.SplashActivity}" drawable="deepal_auto" />
+    <!-- 牛牛视频 -->
+    <item component="ComponentInfo{com.tupai.count/com.sexy.goddess.tab.SplashActivity}" drawable="niuniu_video" />
+    <!-- 翎信 -->
+    <item component="ComponentInfo{com.htkx.wxwork/com.tencent.wework.launch.WwMainActivity}" drawable="lingxin_work" />
+    <!-- 血压记录 -->
+    <item component="ComponentInfo{com.bp.app/com.bp.app.MainActivity}" drawable="blood_pressure_log" />
+    <!-- 警察叔叔 -->
+    <item component="ComponentInfo{com.hzpd.jwztc/com.hzpd.jwztc.LaunchActivity}" drawable="police_uncle" />
+    <!-- 远程控制 -->
+    <item component="ComponentInfo{com.maxframing.mipad/com.xiaomi.remotecontrol.ui.SplashActivity}" drawable="xiaomi_remote_ctrl" />
+    <!-- 金事通 -->
+    <item component="ComponentInfo{com.sinosoft.csplatform/com.sinosoft.csplatform.SplashAty}" drawable="jinshitong" />
+    <!-- 随身听书 -->
+    <item component="ComponentInfo{com.wang.ssts/com.wang.ssts.MainActivity}" drawable="suishen_tingshu" />
+    <!-- 隐藏应用列表 -->
+    <item component="ComponentInfo{com.tsng.hidemyapplist/com.tsng.hidemyapplist.MainActivityLauncher}" drawable="hide_my_applist" />
+    <!-- Via -->
+    <item component="ComponentInfo{mark.via.gp/mark.via.Shell}" drawable="via" />
+    <!-- 壁纸与个性化 (Shortcut: com.x7890.shortcutcreator.id.2697da5e-7c6f-4dcd-9ab7-9f50d953b6d9) -->
+    <item component="ComponentInfo{com.android.thememanager/com.android.thememanager.activity.ThemeTabActivity}" drawable="themes" />
+    <!-- 小布Next -->
+    <item component="ComponentInfo{com.oplus.claw/com.oplus.claw.LauncherLight}" drawable="breeno_next" />
+    <!-- 账号本子 -->
+    <item component="ComponentInfo{com.wei.account/com.wei.accountbox.activity.MainActivity}" drawable="wei_account" />
+    <!-- Sense -->
+    <item component="ComponentInfo{com.iconpacker.converted.p20260816165318/com.template.iconpack.MainActivity}" drawable="sense_icon_pack" />
+    <!-- 星海助手 -->
+    <item component="ComponentInfo{com.shuge.myReader.xhzs/com.stars.app.MainActivity}" drawable="xinghai_helper" />
+    <!-- 绿茶VPN -->
+    <item component="ComponentInfo{com.abilvcha.main/com.lvcha.main.activity.WelcomeActivity}" drawable="lvcha_vpn" />
+    <!-- 补全计划One II -->
+    <item component="ComponentInfo{com.iconpacker.converted.p20260826210632/com.template.iconpack.MainActivity}" drawable="perfect_one_ii" />
+    <!-- 荣耀 应用市场 -->
+    <item component="ComponentInfo{com.hihonor.appmarket/com.hihonor.appmarket.module.splash.Splash}" drawable="apk_store" />
+    <!-- 荣耀 计算器 -->
+    <item component="ComponentInfo{com.hihonor.calculator/com.hihonor.calculator.Calculator}" drawable="calculator" />
+    <!-- 荣耀 日历 -->
+    <item component="ComponentInfo{com.hihonor.calendar/com.android.calendar.AllInOneActivity}" drawable="calendar_dynamic" />
+    <!-- 荣耀 相机 -->
+    <item component="ComponentInfo{com.hihonor.camera/com.hihonor.camera}" drawable="camera" />
+    <!-- 荣耀 时钟 -->
+    <item component="ComponentInfo{com.hihonor.deskclock/com.android.deskclock.AlarmsMainActivity}" drawable="clock" />
+    <!-- 荣耀 指南针 -->
+    <item component="ComponentInfo{com.hihonor.compass/com.hihonor.compass.MainActivity}" drawable="miui_compass" />
+    <!-- 荣耀 联系人 -->
+    <item component="ComponentInfo{com.hihonor.contacts/com.android.contacts.activities.PeopleActivity}" drawable="contacts" />
+    <!-- 荣耀 电子邮件 -->
+    <item component="ComponentInfo{com.hihonor.email/com.android.email.activity.Welcome}" drawable="email" />
+    <!-- 荣耀 文件管理 -->
+    <item component="ComponentInfo{com.hihonor.filemanager/com.hihonor.filemanager.common.view.activity.SplashActivity}" drawable="files" />
+    <!-- 荣耀 图库 -->
+    <item component="ComponentInfo{com.hihonor.photos/com.hihonor.gallery.app.GalleryMain}" drawable="gallery" />
+    <!-- 荣耀 信息 -->
+    <item component="ComponentInfo{com.hihonor.mms/com.android.mms.ui.ConversationList}" drawable="message" />
+    <!-- 荣耀 笔记 -->
+    <item component="ComponentInfo{com.hihonor.notepad/com.hihonor.notes.NotePadActivity}" drawable="miui_note" />
+    <!-- 荣耀 电话 -->
+    <item component="ComponentInfo{com.hihonor.contacts/com.android.contacts.activities.DialtactsActivity}" drawable="phone" />
+    <!-- 荣耀 荣耀换机克隆 -->
+    <item component="ComponentInfo{com.hihonor.android.clone/com.hihonor.android.clone.activity.sender.ChooseReceiveSendActivity}" drawable="oppo_phone_clone" />
+    <!-- 荣耀 智能遥控 -->
+    <item component="ComponentInfo{com.hihonor.android.remotecontroller/com.hihonor.android.remotecontroller.app.RemoteControllerActivity}" drawable="miui_remote" />
+    <!-- 荣耀 系统管家 -->
+    <item component="ComponentInfo{com.hihonor.devicemanager/com.hihonor.devicemanager.mainscreen.MainScreenActivity}" drawable="emui_systemmanager" />
+    <!-- 荣耀 录音机 -->
+    <item component="ComponentInfo{com.hihonor.soundrecorder/com.android.soundrecorder.RecordListActivity}" drawable="sound_recorder" />
+    <!-- 荣耀 主题 -->
+    <item component="ComponentInfo{com.hihonor.android.thememanager/com.hihonor.android.thememanager.PageActivity}" drawable="themes" />
+    <!-- 荣耀 AI 翻译 -->
+    <item component="ComponentInfo{com.hihonor.magictranslate/com.hihonor.magictranslate.facetoface.ui.activity.FaceToFaceMainActivity}" drawable="translate" />
+    <!-- 荣耀 荣耀钱包 -->
+    <item component="ComponentInfo{com.hihonor.wallet/com.hihonor.wallet.WalletSplashActivity}" drawable="miui_wallet" />
+    <!-- 荣耀 天气 -->
+    <item component="ComponentInfo{com.hihonor.android.totemweather/com.hihonor.android.totemweather.WeatherHome}" drawable="weather" />
+
+    <!-- 2026-12-29 QQ Mail Icon Requests (95 new icons / 96 components + 11 reuse mappings) -->
+    <!-- 国家政务服务平台 -->
+    <item component="ComponentInfo{com.service.android.gov.cn/com.hanweb.android.product.gjzwfwproject.component.splash.SplashActivity}" drawable="gov_service_cn" />
+    <!-- Sparkle -->
+    <item component="ComponentInfo{com.sparkle.tools/com.sparkle.tools.MainActivity}" drawable="sparkle_tools" />
+    <!-- 北京农商银行 -->
+    <item component="ComponentInfo{cn.com.bjns.mbank/com.csii.iap.ui.splash.SplashActivity}" drawable="bjrcb_bank" />
+    <!-- 渤海银行 -->
+    <item component="ComponentInfo{cn.com.cbhb.mbank.per/cn.com.cbhb.mbank.per.activity.LauncherActivity}" drawable="cbhb_bank" />
+    <!-- 扫呗 -->
+    <item component="ComponentInfo{cn.lcsw.lcpay/cn.lcsw.lcpay.ui.init.SplashActivity}" drawable="saobei" />
+    <!-- 靠谱人 -->
+    <item component="ComponentInfo{cn.lcsw.zhanye/cn.lcsw.zhanye.ui.splash.SplashActivity}" drawable="kaopuren" />
+    <!-- 北京银行 -->
+    <item component="ComponentInfo{com.bankofbeijing.mobilebanking/com.yitong.mobile.biz.launcher.app.splash.SplashActivity}" drawable="bank_of_beijing" />
+    <!-- 厦门银行 -->
+    <item component="ComponentInfo{com.csii.xm/com.csii.xm.SplashActivity}" drawable="xiamen_bank" />
+    <!-- 中信银行 -->
+    <item component="ComponentInfo{com.ecitic.bank.mobile/com.ecitic.bank.mobile.ui.SplashActivity}" drawable="citic_bank" />
+    <!-- 拍机堂 -->
+    <item component="ComponentInfo{com.aihuishou.opt/com.aihuishou.opt.ui.splash.SplashActivity}" drawable="paijitang" />
+    <!-- 嘀嗒车主 -->
+    <item component="ComponentInfo{com.didapinche.booking.driver/com.didapinche.booking.home.activity.StartActivity}" drawable="dida_driver" />
+    <!-- 滴滴企业版 -->
+    <item component="ComponentInfo{com.didi.es.psngr/com.didi.es.biz.common.login.PrivacyActivity}" drawable="didi_enterprise" />
+    <!-- 高铁管家 -->
+    <item component="ComponentInfo{com.gtgj.view/com.gtgj.view.LaunchActivity}" drawable="gaotie_guanjia" />
+    <!-- 智慧光明 -->
+    <item component="ComponentInfo{com.guangmingzmt.oem/com.banshenghuo.mobile.ui.LauncherActivity}" drawable="zhihui_guangming" />
+    <!-- 链家 -->
+    <item component="ComponentInfo{com.homelink.android/com.homelink.android.SplashScreenActivity}" drawable="lianjia" />
+    <!-- 武汉住房公积金 -->
+    <item component="ComponentInfo{com.kaiyitech.whgjj/com.kaiyitech.whgjj.MainActivity}" drawable="wuhan_gjj" />
+    <!-- i深圳 -->
+    <item component="ComponentInfo{com.pingan.smt/com.pingan.smt.SplashActivity}" drawable="i_shenzhen" />
+    <!-- 锦江荟 -->
+    <item component="ComponentInfo{com.plateno.botaoota/com.wehotel.app.ui.WhProtocolActivity}" drawable="jinjiang_hotels" />
+    <!-- 取件快码 精简版 -->
+    <item component="ComponentInfo{com.takegai.fastcode.lite/com.takegai.fastcode.LauncherBlue}" drawable="fastcode_lite" />
+    <!-- 国门公安 -->
+    <item component="ComponentInfo{com.zcbl.airport/com.zcbl.airport.MainActivity}" drawable="guomen_police" />
+    <!-- 亿通行 -->
+    <item component="ComponentInfo{enfc.metro/enfc.metro.main.StartActivity}" drawable="yitongxing" />
+    <!-- 安全风险监督平台 -->
+    <item component="ComponentInfo{jibei.base.securityControl/io.dcloud.PandoraEntry}" drawable="safety_risk_monitor" />
+    <!-- 闽政通 -->
+    <item component="ComponentInfo{net.evecom.android.mztapp/net.evecom.android.mztapp.activity.Splash1Activity}" drawable="minzhengtong" />
+    <!-- 云宠智能 -->
+    <item component="ComponentInfo{cn.logical.pet/cn.logical.pet.ui.common.CPFlutterActivity}" drawable="cloud_pet" />
+    <!-- 当贝家 -->
+    <item component="ComponentInfo{com.dangbei.remotecontroller/com.dangbei.remotecontroller.ui.splash.SplashActivity}" drawable="dangbei_home" />
+    <!-- 埃安 -->
+    <item component="ComponentInfo{com.gacne.www/com.gacne.www.main.SplashActivity}" drawable="aion_auto" />
+    <!-- 长城汽车 -->
+    <item component="ComponentInfo{com.gwm.fusion/com.gwm.fusion.LauncherAliasDefault}" drawable="gwm_auto" />
+    <!-- 乔安智联 -->
+    <item component="ComponentInfo{com.jooan.qiaoanzhilian/com.jooan.qiaoanzhilian.DefaultSplash}" drawable="qiaoan_smart" />
+    <!-- 乐橙 -->
+    <item component="ComponentInfo{com.mm.android.lc/com.mm.android.lc.login.SplashActivity}" drawable="imou_lecheng" />
+    <!-- 360行车助手 -->
+    <item component="ComponentInfo{com.qihoo.dr/com.qihoo.dr.ActivityWelcome}" drawable="a_360_dashcam" />
+    <!-- Treeow Home -->
+    <item component="ComponentInfo{com.shxf.treeow_home/com.shxf.treeow_home.ui.SplashActivity}" drawable="treeow_home" />
+    <!-- 盯盯拍 -->
+    <item component="ComponentInfo{com.vyou.vcameraclient/com.vyou.app.ui.activity.SplashActivity}" drawable="ddpai" />
+    <!-- Hao Deng -->
+    <item component="ComponentInfo{com.zengge.telinkmeshlight/zengge.telinkmeshlight.ActivityStart}" drawable="hao_deng" />
+    <!-- 瑞云服务云 -->
+    <item component="ComponentInfo{cn.com.rektec.serviceone/cn.com.rektec.xrm.app.WelcomeActivity}" drawable="rektec_serviceone" />
+    <!-- CrossDesk -->
+    <item component="ComponentInfo{cn.crossdesk.mobile/cn.crossdesk.mobile.MainActivity}" drawable="crossdesk" />
+    <!-- Slidebox -->
+    <item component="ComponentInfo{co.slidebox/co.slidebox.ui.root.RootActivity}" drawable="slidebox" />
+    <!-- CAD看图大师 -->
+    <item component="ComponentInfo{com.ZWSoft.ZWCAD/com.tencent.a.SetupInfoActivity}" drawable="zwcad_viewer" />
+    <!-- 得力e -->
+    <item component="ComponentInfo{com.delicloud.app.smartoffice/com.delicloud.app.smartoffice.ui.activity.SplashActivity}" drawable="deli_e" />
+    <!-- 衡记 -->
+    <item component="ComponentInfo{com.example.accounting/com.example.accounting.MainActivity}" drawable="hengji_note" />
+    <!-- 极简简历 -->
+    <item component="ComponentInfo{com.example.resume/com.example.resume.MainActivity}" drawable="minimal_resume" />
+    <!-- CAD快速看图 -->
+    <item component="ComponentInfo{com.glodon.drawingexplorer/com.glodon.drawingexplorer.activity.GSplashActivity}" drawable="cad_quickview" />
+    <!-- CAD看图王 -->
+    <item component="ComponentInfo{com.gstarmc.android/com.stone.app.ui.activity.AppSplashActivity}" drawable="cad_king" />
+    <!-- 小包搜题 -->
+    <item component="ComponentInfo{com.ixyzh.question/com.ixyzh.question.ic_launcher_default}" drawable="xiaobao_souti" />
+    <!-- 椒盐笔记 -->
+    <item component="ComponentInfo{com.moriafly.note/com.moriafly.note.ui.main.MainUI}" drawable="salt_note" />
+    <!-- PDFgear -->
+    <item component="ComponentInfo{com.pdfeditor.pdfeditorandriod/com.pdfeditor.pdfeditorandriod.activity.MainActivity}" drawable="pdfgear" />
+    <!-- 新浪邮箱 -->
+    <item component="ComponentInfo{com.sina.mail.free/com.sina.mail.DefaultEntry}" drawable="sina_mail" />
+    <!-- 开立飞书 -->
+    <item component="ComponentInfo{com.ss.android.lark.saklsw59/com.ss.android.lark.main.app.MainActivity}" drawable="sonoscape_feishu" />
+    <!-- PDF转换 -->
+    <item component="ComponentInfo{com.tongbingshunag.createpdf/com.tongbingshunag.createpdf.mvp.ui.activity.SplashActivity}" drawable="pdf_converter" />
+    <!-- 人人通空间 -->
+    <item component="ComponentInfo{net.whty.app.eyu/net.whty.app.eyu.ui.LaunchActivity}" drawable="renrentong_space" />
+    <!-- 宝宝树孕育 -->
+    <item component="ComponentInfo{com.babytree.apps.pregnancy/com.babytree.apps.pregnancy.MainActivity}" drawable="babytree_pregnancy" />
+    <!-- 丁香妈妈 -->
+    <item component="ComponentInfo{com.dxy.gaia/com.dxy.gaia.StartupActivity}" drawable="dxy_mama" />
+    <!-- Yeetalk -->
+    <item component="ComponentInfo{com.imback.palpal/com.imback.palpal.splash.SplashActivity}" drawable="yeetalk" />
+    <!-- 宝宝巴士 -->
+    <item component="ComponentInfo{com.sinyee.babybus.recommendapp/com.sinyee.babybus.recommendapp.privacy.LaunchActivity}" drawable="babybus" />
+    <!-- 小布咕 -->
+    <item component="ComponentInfo{com.sinyee.babybus.story/com.sinyee.babybus.android.privacy.LaunchActivity}" drawable="xiaobugu" />
+    <!-- 小豆苗 -->
+    <item component="ComponentInfo{com.threegene.yeemiao/com.threegene.module.splash.ui.SplashActivity}" drawable="xiaodoumiao" />
+    <!-- 私人健身教练 -->
+    <item component="ComponentInfo{homeworkout.homeworkouts.noequipment/com.tencent.a.SetupInfoActivity}" drawable="home_workout" />
+    <!-- JJ斗地主 -->
+    <item component="ComponentInfo{cn.jj/cn.jj.mobile.lobby.view.Main}" drawable="jj_doudizhu" />
+    <!-- AlgerMusicPlayer -->
+    <item component="ComponentInfo{com.algermusic.app/com.algermusic.app.MainActivity}" drawable="alger_music" />
+    <!-- 莱卡融合 -->
+    <item component="ComponentInfo{com.aymt.leica/com.codex.leicaapp.CameraLauncher}" drawable="leica_fusion" />
+    <!-- InShot 视频编辑 -->
+    <item component="ComponentInfo{com.camerasideas.instashot/com.camerasideas.instashot.MainActivity}" drawable="inshot_editor" />
+    <!-- 畅享影音 -->
+    <item component="ComponentInfo{com.cxyy.app/com.cxyy.app.MainActivity}" drawable="changxiang_video" />
+    <!-- 91毒舌电影 -->
+    <item component="ComponentInfo{com.ds91.ds1/com.salmon.film.main.ui.SplashActivity}" drawable="dushe_movie" />
+    <!-- 爆火 -->
+    <item component="ComponentInfo{com.huodasj.shijie/com.huodasj.shijie.MainActivity}" drawable="baohuo" />
+    <!-- 大师兄影视 -->
+    <item component="ComponentInfo{com.ld.mcy.dk1/com.ld.mcy.dk1.MainActivity}" drawable="dashixiong_tv" />
+    <!-- 音阅 -->
+    <item component="ComponentInfo{com.masterj.fckmusic/com.masterj.fckmusic.ui.MainActivity}" drawable="yinyue_music" />
+    <!-- NewBox -->
+    <item component="ComponentInfo{com.newbox.tv/com.github.tvbox.osc.ui.activity.HomeActivity}" drawable="newbox" />
+    <!-- NewBox -->
+    <item component="ComponentInfo{com.truthvision.homecare.nb.bn/com.github.tvbox.osc.ui.activity.SplashActivity}" drawable="newbox" />
+    <!-- MINO -->
+    <item component="ComponentInfo{com.taojingshop.qujiubu.mino/com.xingying.app.MainActivity}" drawable="mino_app" />
+    <!-- 梦幻新诛仙 -->
+    <item component="ComponentInfo{com.tzy.mhxzx.new0/com.pwrd.tzyxmznew.MainActivity}" drawable="mhxzx_game" />
+    <!-- 我要开网吧 -->
+    <item component="ComponentInfo{com.wangbamanage.wykwb/org.cocos2dx.javascript.AppActivity}" drawable="open_netcafe" />
+    <!-- 小虎音乐 -->
+    <item component="ComponentInfo{com.xiaohu.music/com.md3music.md3music.LauncherModernIcon}" drawable="xiaohu_music" />
+    <!-- Tonemay -->
+    <item component="ComponentInfo{com.yscoco.tangmai/com.yscoco.tangmai.ui.activity.SplashActivity}" drawable="tonemay" />
+    <!-- EasyBox -->
+    <item component="ComponentInfo{pro.easybox.open/one.easybox.app.ui.activity.SplashActivity}" drawable="easybox" />
+    <!-- HiFox -->
+    <item component="ComponentInfo{cn.hifox.mobile/cn.hifox.mobile.MainActivity}" drawable="hifox" />
+    <!-- 小说Hook模块 -->
+    <item component="ComponentInfo{com.alhs.bookHook/com.alhs.bookHook.MainActivityAlias}" drawable="novel_hook" />
+    <!-- 吐司点阵 -->
+    <item component="ComponentInfo{com.alice.toast.dotmatrix/com.alice.toast.MainActivity}" drawable="toast_dotmatrix_pack" />
+    <!-- 吐司奶油图标包 -->
+    <item component="ComponentInfo{com.alice.toast.kcute/com.alice.toast.MainActivity}" drawable="toast_cream_pack" />
+    <!-- HyperMTZ -->
+    <item component="ComponentInfo{com.chayedan.hyperthemetool/com.example.hyperthemetool.MainActivity}" drawable="hyper_mtz" />
+    <!-- 城通网盘 -->
+    <item component="ComponentInfo{com.ctfile/com.ctfile.MainActivity}" drawable="ctfile_disk" />
+    <!-- 无思微程序 -->
+    <item component="ComponentInfo{com.dier.wusigram/com.dier.wusigram.activity.MainActivity}" drawable="wusigram" />
+    <!-- 分贝工具 -->
+    <item component="ComponentInfo{com.example.sunshine/com.example.sunshine.MainActivity}" drawable="decibel_tool" />
+    <!-- Go安装器 -->
+    <item component="ComponentInfo{com.goplaycn.googleinstall/com.goplaycn.googleinstall.activity.SplashActivity}" drawable="go_installer" />
+    <!-- Font2MTZ -->
+    <item component="ComponentInfo{com.htetz.font2mtz/com.htetz.font2mtz.MainActivity}" drawable="font2mtz" />
+    <!-- 包名查看器 -->
+    <item component="ComponentInfo{com.mz.packageviewer/com.mz.packageviewer.MainActivity}" drawable="package_viewer" />
+    <!-- 朗科存储管家 -->
+    <item component="ComponentInfo{com.netac.iStorage/com.netac.iStorage.MainActivity}" drawable="netac_istorage" />
+    <!-- 液态玻璃dock编辑器 -->
+    <item component="ComponentInfo{com.qmdeve.liquidglass.demo/com.qmdeve.liquidglass.demo.MainActivity}" drawable="liquid_glass_dock" />
+    <!-- Dhizuku -->
+    <item component="ComponentInfo{com.rosan.dhizuku/com.rosan.dhizuku.ui.activity.SettingsActivity}" drawable="dhizuku" />
+    <!-- 直尺测量仪 -->
+    <item component="ComponentInfo{com.rulerzz.meas/com.rulerzz.meas.ui.act.SplashActivity}" drawable="ruler_measure" />
+    <!-- Tabula -->
+    <item component="ComponentInfo{com.tabula.v3/com.tabula.v3.MainActivity}" drawable="tabula" />
+    <!-- TBox -->
+    <item component="ComponentInfo{com.toolbox.master/com.toolbox.master.MainActivity}" drawable="tbox" />
+    <!-- 幸福输入 -->
+    <item component="ComponentInfo{com.yuyan.pinyin.offline.debug/com.yuyan.imemodule.ui.activity.PrivacyConsentActivity}" drawable="xingfu_ime" />
+    <!-- 飞猫管家 -->
+    <item component="ComponentInfo{com.zy.flt_yishang/com.zy.flt_yishang.MainActivity}" drawable="feimao_manager" />
+    <!-- 芝麻粒 M -->
+    <item component="ComponentInfo{io.github.aw1y2z.sesame/io.github.aw1y2z.sesame.ui.MainActivityAlias}" drawable="sesame_m" />
+    <!-- 耗电透视 -->
+    <item component="ComponentInfo{local.powerexempt/local.powerexempt.MainActivity}" drawable="power_exempt" />
+    <!-- 蓝云加速 -->
+    <item component="ComponentInfo{me.lanyun.app/me.lanyun.app.MainActivity}" drawable="lanyun_accel" />
+    <!-- 凡尘主题库 -->
+    <item component="ComponentInfo{mikun.fcztk.theme/mikun.fcztk.theme.MainActivity}" drawable="fanchen_themes" />
+    <!-- 净界 (reuse) -->
+    <item component="ComponentInfo{com.jingjie.app/com.jingjie.app.n2}" drawable="jingjie_adblock" />
+    <!-- 哈啰 (reuse) -->
+    <item component="ComponentInfo{com.jingyao.easybike/com.hellobike.atlas.business.portal.MainActivityRealDefaultIcon}" drawable="hellobike" />
+    <!-- 哈啰 (reuse) -->
+    <item component="ComponentInfo{com.jingyao.easybike/com.hellobike.atlas.business.portal.PortalActivity}" drawable="hellobike" />
+    <!-- 风味相机 (reuse) -->
+    <item component="ComponentInfo{com.kobbin.leica.wmrebuild/app.fangse.capture.CameraEntry}" drawable="fengwei_camera" />
+    <!-- 百度网盘 (reuse) -->
+    <item component="ComponentInfo{com.baidu.drive.app/com.baidu.netdisk.ui.DefaultMainActivity}" drawable="baidu_netdisk" />
+    <!-- 网易云音乐 (reuse) -->
+    <item component="ComponentInfo{com.hihonor.cloudmusic/com.netease.cloudmusic.activity.MainActivity}" drawable="netease_cloudmusic" />
+    <!-- 影视仓 (reuse) -->
+    <item component="ComponentInfo{com.huawei.himovceie/com.github.tvbox.osc.ui.activity.HomeActivity}" drawable="yingshicang" />
+    <!-- 李跳跳 (reuse) -->
+    <item component="ComponentInfo{com.litiaotiao.app/com.litiaotiao.app.MainActivity}" drawable="li__tiao__tiao" />
+    <!-- 抖音 (reuse) -->
+    <item component="ComponentInfo{com.ss.android.ugc.aweme.mobile/com.ss.android.ugc.aweme.splash.SplashActivity}" drawable="douyin" />
+    <!-- 水果忍者经典版 (reuse) -->
+    <item component="ComponentInfo{com.halfbrick.fruitninjaclassicplusandroid/com.unity3d.player.UnityPlayerActivity}" drawable="fruit_ninja" />
+    <!-- I国网 (reuse) -->
+    <item component="ComponentInfo{com.dlxx.mam.Internal/com.tencent.wework.launch.WwMainActivity}" drawable="state_grid" />
+
+    <!-- 2026-12-30 direct alias batch (39 entries) -->
+    <!-- 江苏银行 (reuse) -->
+    <item component="ComponentInfo{cn.jsb.china/com.yitong.mobile.biz.launcher.app.SplashActivity}" drawable="bank_jiangsu" />
+    <!-- 应用商店 (reuse) -->
+    <item component="ComponentInfo{com.app.market/com.app.market.LauncherClassic}" drawable="app_market_orange" />
+    <!-- 小熊油耗 (reuse) -->
+    <item component="ComponentInfo{com.firebear.androil/com.firebear.androil.app.home.MainActivity}" drawable="xiaoxiong_fuel" />
+    <!-- 游戏助手 (reuse) -->
+    <item component="ComponentInfo{com.oplus.games/com.oplus.assistant.activity.StartActivity}" drawable="oppo_game_space_alt" />
+    <!-- 搜狐视频 (reuse) -->
+    <item component="ComponentInfo{com.sohu.sohuvideo/com.sohu.sohuvideo.ui.homepage.MainActivity}" drawable="souhu_video" />
+    <!-- 腾讯视频 (reuse) -->
+    <item component="ComponentInfo{com.tencent.qqlive/com.tencent.qqlive.ona.activity.origin.OriginIconHomeActivity}" drawable="tencent_video" />
+    <!-- 游戏中心 (reuse) -->
+    <item component="ComponentInfo{com.xiaomi.gamecenter/com.xiaomi.gamecenter.SplashActivity}" drawable="miui_game_center" />
+    <!-- 灵境 (reuse) -->
+    <item component="ComponentInfo{io.github.wy.themecarousel/io.github.wy.themecarousel.LauncherColor02}" drawable="lingjing_theme" />
+    <!-- Apktool M (reuse) -->
+    <item component="ComponentInfo{ru.maximoff.apktool/ru.maximoff.apktool.SplashActivity}" drawable="apktool_m" />
+    <!-- Image Toolbox (reuse) -->
+    <item component="ComponentInfo{ru.tech.imageresizershrinker/ru.tech.imageresizershrinker.app.presentation.AppActivity}" drawable="image_toolbox" />
+    <!-- C001apk (reuse) -->
+    <item component="ComponentInfo{app.awavenue.c001apk/app.awavenue.c001apk.MainActivity}" drawable="c001apk" />
+    <!-- 音乐 (reuse) -->
+    <item component="ComponentInfo{app.smartisanmusic.revived/com.smartisan.music.launcher.OriginalIconAlias}" drawable="music" />
+    <!-- OneUI 7 (reuse) -->
+    <item component="ComponentInfo{cn.kenzo.oneui7iconpack/cn.ommiao.iconpacktemplate.SplashActivity}" drawable="oneui7_hd_iconpack" />
+    <!-- Adobe Photoshop Express (reuse) -->
+    <item component="ComponentInfo{com.adobe.psmobile/com.adobe.psmobile.SplashScreen}" drawable="pstouch" />
+    <!-- 徕卡一瞬 接入版 (reuse) -->
+    <item component="ComponentInfo{com.codex.leica.rawbridge/com.codex.bridge.BridgeActivity}" drawable="leica_moment" />
+    <!-- Bangumi (reuse) -->
+    <item component="ComponentInfo{com.czy0729.bangumi/com.czy0729.bangumi.MainActivity}" drawable="bangumi" />
+    <!-- 番茄小说 (reuse) -->
+    <item component="ComponentInfo{com.dragon.read.oversea.gp/com.dragon.read.pages.splash.SplashActivity}" drawable="fan__qie__mian__fei__xiao__shuo" />
+    <!-- Venera Miuix (reuse) -->
+    <item component="ComponentInfo{com.github.w13630039663bit.venera.miuix/com.venera.compose.MainActivity}" drawable="venera_comic" />
+    <!-- Google (reuse) -->
+    <item component="ComponentInfo{com.gty.google/com.template.iconpack.MainActivity}" drawable="google" />
+    <!-- 蓝奏云优享版 (reuse) -->
+    <item component="ComponentInfo{com.ilanzou.app.disk/com.ilanzou.app.disk.MainActivity}" drawable="lanyun_disk" />
+    <!-- 可可影视 (reuse) -->
+    <item component="ComponentInfo{com.kkdyC1V261012.T000236/com.salmon.film.main.ui.SplashActivity}" drawable="keke_video" />
+    <!-- 相机 (reuse) -->
+    <item component="ComponentInfo{com.kobbin.leica/com.android.camera.Camera}" drawable="miui_camera" />
+    <!-- 徕卡一瞬 (reuse) -->
+    <item component="ComponentInfo{com.kobbin.leica.compat17u/com.android.camera.Camera}" drawable="leica_moment" />
+    <!-- 徕卡一瞬 (reuse) -->
+    <item component="ComponentInfo{com.kobbin.leica.compatccc/com.android.camera.Camera}" drawable="leica_moment" />
+    <!-- Smartisan (reuse) -->
+    <item component="ComponentInfo{com.smartisan.iconpack/cn.ommiao.iconpacktemplate.SplashActivity}" drawable="smartisan_ribbon_pack" />
+    <!-- 数据备份 (reuse) -->
+    <item component="ComponentInfo{com.xayah.databackup.premium/com.xayah.databackup.SplashActivity}" drawable="databackup" />
+    <!-- Dock壁纸 (reuse) -->
+    <item component="ComponentInfo{com.xiaomi.dockwalls/com.along.dockwalls.activity.MainActivity}" drawable="dock_walls" />
+    <!-- MiNO (reuse) -->
+    <item component="ComponentInfo{com.yize.yzqns.cn/com.bwsofa.bwandroidvideo.MainActivity}" drawable="mino_app" />
+    <!-- 115 (reuse) -->
+    <item component="ComponentInfo{com.yyw.wangpan/com.main.partner.user.activity.LogActivity}" drawable="d115" />
+    <!-- 芝麻粒 F (reuse) -->
+    <item component="ComponentInfo{io.github.daqinshihuang.sesame/io.github.daqinshihuang.sesame.ui.MainActivityAlias}" drawable="sesame_m" />
+    <!-- 阅读 (reuse) -->
+    <item component="ComponentInfo{io.legado.app.Archive/io.legado.app.ui.welcome.WelcomeActivity}" drawable="monkeybook" />
+    <!-- 阅读C (reuse) -->
+    <item component="ComponentInfo{io.legado.app.c/io.legado.app.ui.welcome.WelcomeActivity}" drawable="monkeybook" />
+    <!-- 阅读T (reuse) -->
+    <item component="ComponentInfo{io.legado.app.releaseT/io.legado.app.ui.welcome.WelcomeActivity}" drawable="monkeybook" />
+    <!-- 阅读 (reuse) -->
+    <item component="ComponentInfo{io.legado.app.yuedu.release/io.legado.app.ui.welcome.WelcomeActivity}" drawable="monkeybook" />
+    <!-- 阅读M (reuse) -->
+    <item component="ComponentInfo{io.legado.miss.app.release/io.legado.app.ui.welcome.WelcomeActivity}" drawable="monkeybook" />
+    <!-- 应用商店 (reuse) -->
+    <item component="ComponentInfo{org.hyper.market/com.hyper.market.MainActivity}" drawable="app_market_orange" />
+    <!-- Telegram (reuse) -->
+    <item component="ComponentInfo{org.telegram.messenger.web/org.telegram.messenger.DefaultIcon}" drawable="telegram" />
+    <!-- ShizukuX (reuse) -->
+    <item component="ComponentInfo{xyz.shizuku.extra.api/af.shizuku.manager.LauncherAlias}" drawable="shizuku" />
+    <!-- 广西农信 (reuse) -->
+    <item component="ComponentInfo{com.gx966888.pmbank/com.gx966888.pmbank.MainActivity}" drawable="guangxinongxin" />
+
+    <!-- 2026-12-31 new icons batch (32 entries) -->
+    <!-- 一刻相册 -->
+    <item component="ComponentInfo{com.baidu.youavideo/com.baidu.youavideo.app.ui.SplashActivity}" drawable="yike_album" />
+    <!-- 彩云天气 -->
+    <item component="ComponentInfo{com.nowcasting.activity/com.nowcasting.activity.SplashActivity}" drawable="caiyun_weather" />
+    <!-- CASIO WATCHES -->
+    <item component="ComponentInfo{com.casio.wac_app/com.casio.wac_app.MainActivityDefault}" drawable="casio_watches" />
+    <!-- 移动钱包 -->
+    <item component="ComponentInfo{com.cmcc.hebao/com.cmcc.wallet.LoadingActivity}" drawable="cmcc_hebao" />
+    <!-- PikPak -->
+    <item component="ComponentInfo{com.pikcloud.pikpak/com.pikcloud.app.SplashActivity}" drawable="pikpak" />
+    <!-- 小米智能存储 -->
+    <item component="ComponentInfo{com.xiaomi.station/com.xiaomi.xm046.WelcomeActivity}" drawable="xiaomi_station" />
+    <!-- 迅雷浏览器 -->
+    <item component="ComponentInfo{com.xunlei.browser/com.xunlei.browser.app.ui.LaunchActivity}" drawable="xunlei_browser" />
+    <!-- XPlayer -->
+    <item component="ComponentInfo{video.player.videoplayer/com.inshot.xplayer.activities.SplashActivity}" drawable="xplayer" />
+    <!-- 图凌 -->
+    <item component="ComponentInfo{com.chan.cwallpaper/com.chan.cwallpaper.module.launch.LaunchActivity}" drawable="tuling_wallpaper" />
+    <!-- 引力域 -->
+    <item component="ComponentInfo{com.changan.uni/com.changan.uni.SplashActivity}" drawable="changan_uni" />
+    <!-- I国开 -->
+    <item component="ComponentInfo{cn.edu.ouchn.app/com.rlstech.ui.view.splash.SplashActivity}" drawable="ouchn_app" />
+    <!-- 通知滤盒 -->
+    <item component="ComponentInfo{com.catchingnow.np/com.catchingnow.np.E$W}" drawable="filterbox_notif" />
+    <!-- TeraBox -->
+    <item component="ComponentInfo{com.dubox.drive/com.dubox.drive.ui.Logo0LauncherActivity}" drawable="terabox" />
+    <!-- EDIFIER Connect -->
+    <item component="ComponentInfo{com.edifier.edifierconnect/com.edifier.edifierconnect.page.common.launcher.LauncherAc}" drawable="edifier_connect" />
+    <!-- AIDA64 -->
+    <item component="ComponentInfo{com.finalwire.aida64/com.finalwire.aida64.HHMainActivity}" drawable="aida64" />
+    <!-- 贴吧 Lite -->
+    <item component="ComponentInfo{com.huanchengfly.tieba.post/com.huanchengfly.tieba.post.MainActivityV2}" drawable="tieba_lite" />
+    <!-- 掌上海关 -->
+    <item component="ComponentInfo{cn.gov.customs.zshg/com.emp.manager.business.channel.ui.ChannelMainActivity}" drawable="china_customs" />
+    <!-- 嘀嗒出行 -->
+    <item component="ComponentInfo{com.didapinche.booking/com.didapinche.booking.home.activity.StartActivity}" drawable="dida_travel" />
+    <!-- 广西人社 -->
+    <item component="ComponentInfo{com.example.gxcs_app/com.neusoft.guangxi.init.InitialActivity}" drawable="guangxi_hrss" />
+    <!-- 店长直聘 -->
+    <item component="ComponentInfo{com.hpbr.directhires/com.hpbr.directhires.DefaultAct}" drawable="dianzhang_zhipin" />
+    <!-- KMPlayer Plus Divx -->
+    <item component="ComponentInfo{com.kmplayer.d/com.kmplayer.SplashActivity}" drawable="kmplayer_plus" />
+    <!-- 民政通 -->
+    <item component="ComponentInfo{com.neusoft.jmggfw/io.dcloud.PandoraEntry}" drawable="mca_minzhengtong" />
+    <!-- 奥维互动地图 -->
+    <item component="ComponentInfo{com.ovital.ovitalMap/com.ovital.ovitalMap.LaunchActivity}" drawable="ovital_map" />
+    <!-- 抖音直播伴侣 -->
+    <item component="ComponentInfo{com.ss.android.ugc.livepro/com.ss.android.ugc.aweme.splash.SplashActivityLauncher}" drawable="douyin_livepro" />
+    <!-- 东风日产 -->
+    <item component="ComponentInfo{com.szlanyou.nissaniov/com.szlanyou.scattered.ui.StartActivity}" drawable="dongfeng_nissan" />
+    <!-- Chatterfly -->
+    <item component="ComponentInfo{com.tencent.chatterfly.input/com.tencent.chatterfly.input.AppHomeActivity}" drawable="chatterfly_ime" />
+    <!-- 掌上12333 -->
+    <item component="ComponentInfo{com.ylzinfo.chinahrss/com.ylzinfo.chinahrss.ui.activity.SplashActivity}" drawable="china_12333" />
+    <!-- 鱼泡直聘 -->
+    <item component="ComponentInfo{io.dcloud.H576E6CC7/io.dcloud.H576E6CC7.launch.LaunchActivity}" drawable="yupao_zhipin" />
+    <!-- BatteryRecorder -->
+    <item component="ComponentInfo{yangfentuozi.batteryrecorder/yangfentuozi.batteryrecorder.app.MainActivity}" drawable="battery_recorder" />
+    <!-- QQ阅读 -->
+    <item component="ComponentInfo{com.qq.reader/com.qq.reader.activity.Summer2026AliasActivity}" drawable="qq_reader" />
+    <!-- 异环 -->
+    <item component="ComponentInfo{com.hottagames.yh.laohu/com.epicgames.ue.LaunchActivity}" drawable="neverness_to_everness" />
+    <!-- 火影忍者 -->
+    <item component="ComponentInfo{com.tencent.KiHan/com.itop.gcloud.msdk.core.policy.MSDKPolicyActivity.Substitute0}" drawable="naruto_mobile" />
+
+    <!-- Smartisan OS 锤子系统套件 -->
+    <item component="ComponentInfo{com.smartisanos.appstore/com.smartisanos.common.ui.SplashActivity}" drawable="apk_store" />
+    <item component="ComponentInfo{com.smartisanos.recorder/com.smartisanos.recorder.activity.RecorderRecordActivity}" drawable="sound_recorder" />
+    <item component="ComponentInfo{com.smartisanos.gamestore/com.smartisanos.common.ui.SplashActivity}" drawable="you__xi__zhong__xin" />
+    <item component="ComponentInfo{com.smartisanos.compass/com.smartisanos.compass.view.CompassActivity}" drawable="smartisan_compass" />
+    <item component="ComponentInfo{com.smartisanos.security/com.smartisanos.securitycenter.MainActivity}" drawable="smartisan_security" />
+    <item component="ComponentInfo{com.smartisanos.sidebar/com.smartisanos.sidebar.setting.SettingActivity}" drawable="smartisan_onestep" />
+    <item component="ComponentInfo{com.smartisanos.screenrecorder/com.smartisanos.screenrecorder.EmptyActivity}" drawable="smartisan_screen_recorder" />
+    <item component="ComponentInfo{com.smartisanos.smartfolder.aoa/com.smartisanos.smartfolder.aoa.MainActivity}" drawable="smartisan_handshaker" />
+    <item component="ComponentInfo{com.smartisanos.quicksearch/com.android.quicksearchbox.SearchActivity}" drawable="smartisan_search" />
+    <item component="ComponentInfo{com.smartisanos.cloudsync/com.smartisanos.cloudsync.AccountsActivityLauncher}" drawable="smartisan_cloud" />
+    <item component="ComponentInfo{com.smartisanos.handinhand/com.smartisanos.handinhand.activity.HomeActivity}" drawable="smartisan_remote_assist" />
+    <item component="ComponentInfo{com.smartisanos.perspective/com.smartisanos.perspective.settings.SettingActivity}" drawable="smartisan_infinite_screen" />
 
 </resources>

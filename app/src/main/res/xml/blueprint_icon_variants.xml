@@ -43,6 +43,7 @@
         <component name="com.android.contacts/com.android.contacts.activities.TwelveKeyDialer" />
         <component name="com.android.contacts/com.android.contacts.activities.WtDialerActivity" />
         <component name="com.android.contacts/com.android.dialer.DialtactsActivity" />
+        <component name="com.android.contacts/com.android.dialer.TwelveKeyDialer" />
         <component name="com.android.contacts/com.oneplus.contacts.activities.OPDialtactsActivity" />
         <component name="com.android.dialer/com.android.dialer.DialtactsActivity" />
         <component name="com.android.dialer/com.android.dialer.TwelveKeyDialer" />
@@ -58,6 +59,7 @@
         <component name="com.sonymobile.android.dialer/com.android.dialer.DialtactsActivity" />
         <component name="com.sonymobile.android.dialer/com.android.dialer.app.DialtactsActivity" />
         <component name="com.zui.contacts/com.android.newcontact.vl.activity.DialpadShutcut" />
+        <component name="com.hihonor.contacts/com.android.contacts.activities.DialtactsActivity" />
     </slot>
 
     <slot id="contacts" alias="ob_slot_contacts" standard="contacts">
@@ -74,6 +76,7 @@
         <component name="com.sonyericsson.android.socialphonebook/com.sonyericsson.android.socialphonebook.LaunchActivity" />
         <component name="com.sonymobile.android.contacts/com.android.contacts.activities.PeopleActivity" />
         <component name="com.samsung.android.app.contacts/com.samsung.android.contacts.contactslist.PeopleActivity" />
+        <component name="com.hihonor.contacts/com.android.contacts.activities.PeopleActivity" />
     </slot>
 
     <slot id="message" alias="ob_slot_message" standard="message">
@@ -90,6 +93,7 @@
         <component name="com.samsung.android.messaging/com.android.mms.ui.ConversationComposer" />
         <component name="com.sonyericsson.conversations/com.sonyericsson.conversations.ui.ConversationListActivity" />
         <component name="com.zui.mms/com.fancymaker.mms.ui.XuiMmsMainActivity" />
+        <component name="com.hihonor.mms/com.android.mms.ui.ConversationList" />
     </slot>
 
     <slot id="browser" alias="ob_slot_browser" standard="browser">
@@ -105,6 +109,7 @@
         <component name="com.lenovo.browser/com.lenovo.browser.BrowserActivity" />
         <component name="com.mokee.yubrowser/com.google.android.apps.chrome.Main" />
         <component name="com.nearme.browser/com.android.browser.BrowserActivity" />
+        <component name="com.vivo.browser/com.vivo.browser.BrowserActivity" />
         <component name="com.zui.browser/com.zui.browser.BrowserActivity" />
         <component name="org.cyanogenmod.gello.browser/com.android.browser.BrowserLauncher" />
         <component name="org.lineageos.jelly/org.lineageos.jelly.MainActivity" />
@@ -140,6 +145,7 @@
         <component name="org.lineageos.aperture/org.lineageos.aperture.CameraLauncher" />
         <component name="org.lineageos.snap/com.android.camera.CameraLauncher" />
         <component name="org.mokee.snap/com.android.camera.CameraLauncher" />
+        <component name="com.hihonor.camera/com.hihonor.camera" />
     </slot>
 
     <slot id="gallery" alias="ob_slot_gallery" standard="gallery">
@@ -168,6 +174,7 @@
         <component name="org.codeaurora.gallery/com.android.gallery3d.app.GalleryActivity" />
         <component name="org.lineageos.glimpse/org.lineageos.glimpse.MainActivity" />
         <component name="org.mokee.venus/com.android.gallery3d.app.GalleryActivity" />
+        <component name="com.hihonor.photos/com.hihonor.gallery.app.GalleryMain" />
     </slot>
 
     <slot id="clock" alias="ob_slot_clock" standard="clock">
@@ -195,6 +202,7 @@
         <component name="com.zui.deskclock/com.zui.deskclock.DeskClock" />
         <component name="net.oneplus.deskclock/net.oneplus.deskclock.DeskClock" />
         <component name="zte.com.cn.alarmclock/zte.com.cn.alarmclock.AlarmClock" />
+        <component name="com.hihonor.deskclock/com.android.deskclock.AlarmsMainActivity" />
     </slot>
 
     <slot id="calendar" alias="ob_slot_calendar" standard="calendar_dynamic"
@@ -220,6 +228,7 @@
         <component name="com.yulong.android.calendar/com.yulong.android.calendar.ui.MenuAnimationActivity" calendar="true" />
         <component name="com.zui.calendar/com.zui.calendar.MainActivity" calendar="true" />
         <component name="org.lineageos.etar/com.android.calendar.AllInOneActivity" calendar="true" />
+        <component name="com.hihonor.calendar/com.android.calendar.AllInOneActivity" calendar="true" />
     </slot>
 
     <slot id="calculator" alias="ob_slot_calculator" standard="calculator">
@@ -239,6 +248,7 @@
         <component name="com.tct.calculator.bb/com.tct.calculator.Calculator" />
         <component name="com.zui.calculator/com.zui.calculator.Calculator" />
         <component name="jp.co.sharp.android.calc/jp.co.sharp.android.calc.CalculatorActivity" />
+        <component name="com.hihonor.calculator/com.hihonor.calculator.Calculator" />
     </slot>
 
     <slot id="weather" alias="ob_slot_weather" standard="weather">
@@ -256,6 +266,7 @@
         <component name="com.vivo.weather/com.vivo.weather.WeatherMain" />
         <component name="net.oneplus.weather/net.oneplus.weather.app.MainActivity" />
         <component name="com.sec.android.daemonapp/com.samsung.android.weather.app.AppLauncherActivity" />
+        <component name="com.hihonor.android.totemweather/com.hihonor.android.totemweather.WeatherHome" />
     </slot>
 
     <slot id="files" alias="ob_slot_files" standard="files">
@@ -287,6 +298,7 @@
         <component name="org.mokee.filemanager/com.amaze.filemanager.activities.MainActivity" />
         <component name="zte.com.cn.filer/zte.com.cn.filer.FilerActivity" />
         <component name="com.sec.android.app.myfiles/com.sec.android.app.myfiles.ui.ForMyFilesAppIconInHomeScreenActivity" />
+        <component name="com.hihonor.filemanager/com.hihonor.filemanager.common.view.activity.SplashActivity" />
     </slot>
 
     <slot id="settings" alias="ob_slot_settings" standard="settings">
@@ -300,6 +312,7 @@
 
     <slot id="sound_recorder" alias="ob_slot_recorder" standard="sound_recorder">
         <component name="cn.nubia.soundrecorder.preset/cn.nubia.soundrecorder.SoundRecorderBrowserActivity" />
+        <component name="com.android.bbksoundrecorder/com.android.activity.ReclistActivity" />
         <component name="com.android.bbksoundrecorder/com.android.bbksoundrecorder.SoundRecorder" />
         <component name="com.android.soundrecorder/com.android.soundrecorder.MzRecorderActivity" />
         <component name="com.android.soundrecorder/com.android.soundrecorder.SoundRecorder" />
@@ -311,15 +324,18 @@
         <component name="com.oneplus.soundrecorder/com.oneplus.soundrecorder.SoundRecorder" source="oneplus_soundrecorder" />
         <component name="com.sec.android.app.voicenote/com.sec.android.app.voicenote.main.VNMainActivity" />
         <component name="com.smartisanos.recorder/com.smartisanos.recorder.activity.EmptyActivity" />
+        <component name="com.smartisanos.recorder/com.smartisanos.recorder.activity.RecorderRecordActivity" />
         <component name="com.yulong.android.soundrecorder/com.yulong.android.soundrecorder.CP_SoundRecorder" />
         <component name="com.zui.recorder/com.zui.recorder.SoundRecorder" />
         <component name="org.lineageos.recorder/org.lineageos.recorder.RecorderActivity" />
         <component name="org.mokee.recorder/org.lineageos.recorder.RecorderActivity" />
+        <component name="com.hihonor.soundrecorder/com.android.soundrecorder.RecordListActivity" />
     </slot>
 
     <slot id="themes" alias="ob_slot_themes" standard="themes">
         <component name="cn.nubia.thememanager/cn.nubia.thememanager.ui.activity.MainActivity" />
         <component name="com.android.thememanager/com.android.thememanager.ThemeResourceTabActivity" />
+        <component name="com.bbk.theme/com.bbk.theme.Theme" />
         <component name="com.gionee.change/com.gionee.change.activity.ChangeGridActivity" />
         <component name="com.heytap.themestore/com.nearme.themespace.activities.ThemeActivity" />
         <component name="com.huawei.android.thememanager/com.huawei.android.thememanager.HwThemeManagerActivity" />
@@ -333,6 +349,8 @@
         <component name="com.yulong.android.coolshow/com.yulong.android.coolshow.app.CoolShowActivity" />
         <component name="com.yunos.theme.thememanager/com.yunos.theme.thememanager.ThemeLogoActivity" />
         <component name="org.cyanogenmod.theme.chooser/org.cyanogenmod.theme.chooser.ChooserActivity" />
+        <component name="com.hihonor.android.thememanager/com.hihonor.android.thememanager.PageActivity" />
+        <component name="com.android.thememanager/com.android.thememanager.activity.ThemeTabActivity" />
     </slot>
 
     <slot id="email" alias="ob_slot_email" standard="email">
@@ -350,6 +368,7 @@
         <component name="com.sonymobile.email/com.sonymobile.email.activity.Welcome" />
         <component name="com.vivo.email/com.vivo.email.activity.Welcome" />
         <component name="com.zui.email/com.kingsoft.email.activity.Welcome" />
+        <component name="com.hihonor.email/com.android.email.activity.Welcome" />
     </slot>
 
     <slot id="app_store" alias="ob_slot_store" standard="apk_store">
@@ -364,14 +383,18 @@
         <component name="com.oppo.market/com.oppo.market.activity.MainActivity" source="oppo_app_store" />
         <component name="com.sec.android.app.samsungapps/com.sec.android.app.samsungapps.SamsungAppsMainActivity" />
         <component name="com.smartisanos.appstore/com.smartisanos.appstore.AppStoreActivity" />
+        <component name="com.smartisanos.appstore/com.smartisanos.common.ui.SplashActivity" />
         <component name="com.xiaomi.market/com.xiaomi.market.ui.DefaultLauncherIcon" source="miui_market" />
         <component name="com.xiaomi.market/com.xiaomi.market.ui.MarketTabActivity" source="miui_market" />
+        <component name="com.hihonor.appmarket/com.hihonor.appmarket.module.splash.Splash" />
     </slot>
 
     <slot id="scanner" alias="ob_slot_scanner" standard="erweima">
         <component name="cn.nubia.scanner/cn.nubia.scanner.activity.WelcomeActivity" />
         <component name="com.coloros.ocrscanner/com.oplus.scanner.ui.main.CameraActivity" />
+        <component name="com.hupo.scanner/com.wibo.bigbang.ocr.ui.SplashActivity" />
         <component name="com.meizu.flyme.scanner/com.meizu.flyme.scanner.activity.ScannerActivity" />
+        <component name="com.vivo.vtouch/com.wibo.bigbang.ocr.ui.SplashActivity" />
         <component name="com.xiaomi.scanner/com.xiaomi.scanner.app.ScanActivity" />
     </slot>
 
@@ -387,9 +410,11 @@
     <slot id="translate" alias="ob_slot_translate" standard="translate">
         <component name="com.coloros.translate/com.coloros.translate.ui.main.NewMainActivity" />
         <component name="com.coloros.translate/com.coloros.translate.ui.MainActivity" />
+        <component name="com.vivo.translator/com.vivo.translator.view.activity.MainActivity" />
         <component name="com.xiaomi.aiasst.vision/com.xiaomi.aiasst.vision.intent.DesktopShortcutRouterActivity" source="miui_translate" />
         <component name="com.xiaomi.aiasst.vision/com.xiaomi.aiasst.vision.intent.IntentAiTranslateServiceActivity" source="miui_translate" />
         <component name="com.xiaomi.aiasst.vision/com.xiaomi.aiasst.vision.ui.MainActivity" source="miui_translate" />
+        <component name="com.hihonor.magictranslate/com.hihonor.magictranslate.facetoface.ui.activity.FaceToFaceMainActivity" />
     </slot>
 
     <slot id="sim_toolkit" alias="ob_slot_sim_toolkit" standard="sim_toolkit">
@@ -421,6 +446,9 @@
             alias="ob_slot_notes_smartisan" standard="smartisan_notes" />
         <component name="com.samsung.android.app.notes/com.samsung.android.app.notes.memolist.MemoListActivity"
             alias="ob_slot_notes_samsung" standard="samsung_notes" />
+        <component name="com.android.notes/com.android.notes.Notes"
+            alias="ob_slot_notes_vivo" standard="vivo_notes" />
+        <component name="com.hihonor.notepad/com.hihonor.notes.NotePadActivity" alias="ob_slot_notes_miui" standard="miui_note" />
     </slot>
 
     <slot id="compass">
@@ -428,6 +456,11 @@
             alias="ob_slot_compass_miui" standard="miui_compass" />
         <component name="com.coloros.compass2/com.coloros.compass.flat.FlatCompass"
             alias="ob_slot_compass_oppo" standard="oppo_compass" />
+        <component name="com.vivo.compass/com.vivo.compass.CalibrationActivity"
+            alias="ob_slot_compass_vivo" standard="vivo_compass" />
+        <component name="com.smartisanos.compass/com.smartisanos.compass.view.CompassActivity"
+            alias="ob_slot_compass_smartisan" standard="smartisan_compass" />
+        <component name="com.hihonor.compass/com.hihonor.compass.MainActivity" alias="ob_slot_compass_miui" standard="miui_compass" />
     </slot>
 
     <slot id="security">
@@ -447,6 +480,11 @@
             alias="ob_slot_security_oppo" standard="oppo_security" />
         <component name="com.huawei.systemmanager/com.huawei.systemmanager.mainscreen.MainScreenActivity"
             alias="ob_slot_security_emui" standard="emui_systemmanager" />
+        <component name="com.iqoo.secure/com.iqoo.secure.MainActivity"
+            alias="ob_slot_security_vivo" standard="vivo_security" />
+        <component name="com.smartisanos.security/com.smartisanos.securitycenter.MainActivity"
+            alias="ob_slot_security_smartisan" standard="smartisan_security" />
+        <component name="com.hihonor.devicemanager/com.hihonor.devicemanager.mainscreen.MainScreenActivity" alias="ob_slot_security_emui" standard="emui_systemmanager" />
     </slot>
 
     <slot id="video">
@@ -454,6 +492,8 @@
             alias="ob_slot_video_oppo" standard="oppo_video" />
         <component name="com.huawei.hwvplayer/com.huawei.hwvplayer.framework.MainActivity"
             alias="ob_slot_video_emui" standard="emui_hwvplayer" />
+        <component name="com.android.VideoPlayer/com.android.VideoPlayer.VideoPlayer"
+            alias="ob_slot_video_vivo" standard="vivo_video" />
     </slot>
 
     <slot id="remote">
@@ -461,6 +501,9 @@
             alias="ob_slot_remote_miui" standard="miui_remote" />
         <component name="com.oplus.consumerIRApp/com.oplus.consumerIRApp.navigation.LauncherActivity"
             alias="ob_slot_remote_oppo" standard="oppo_remote" />
+        <component name="com.vivo.smartremote/com.vivo.smartremote.ui.MainActivity"
+            alias="ob_slot_remote_vivo" standard="vivo_remote" />
+        <component name="com.hihonor.android.remotecontroller/com.hihonor.android.remotecontroller.app.RemoteControllerActivity" alias="ob_slot_remote_miui" standard="miui_remote" />
     </slot>
 
     <slot id="wallet">
@@ -472,6 +515,9 @@
             alias="ob_slot_wallet_oppo" standard="oppo_wallet" />
         <component name="com.samsung.android.spay/com.samsung.android.spay.ui.SpayMainActivity"
             alias="ob_slot_wallet_samsung" standard="samsung_pay" />
+        <component name="com.vivo.wallet/com.vivo.wallet.StartPageActivity"
+            alias="ob_slot_wallet_vivo" standard="vivo_wallet" />
+        <component name="com.hihonor.wallet/com.hihonor.wallet.WalletSplashActivity" alias="ob_slot_wallet_miui" standard="miui_wallet" />
     </slot>
 
     <slot id="game_space">
@@ -485,10 +531,14 @@
             alias="ob_slot_game_oneplus" standard="game_space" />
         <component name="com.smartisanos.gamestore/com.smartisanos.gamestore.GameStoreActivity"
             alias="ob_slot_game_smartisan" standard="you__xi__zhong__xin" />
+        <component name="com.smartisanos.gamestore/com.smartisanos.common.ui.SplashActivity"
+            alias="ob_slot_game_smartisan" standard="you__xi__zhong__xin" />
         <component name="com.samsung.android.game.gamehome/com.samsung.android.game.gamehome.activity.StartActivity"
             alias="ob_slot_game_samsung" standard="samsung_game_launcher" />
         <component name="com.samsung.android.game.gamehome/com.samsung.android.game.gamehome.activity.StartActivityCN"
             alias="ob_slot_game_samsung" standard="samsung_game_launcher" />
+        <component name="com.vivo.game/com.vivo.game.ui.LogoActivity"
+            alias="ob_slot_game_vivo" standard="vivo_game_space" />
     </slot>
 
     <slot id="phone_clone">
@@ -502,6 +552,9 @@
             alias="ob_slot_clone_oneplus" standard="oneplus_switch" />
         <component name="com.sec.android.easyMover/com.sec.android.easyMover.ui.launch.LauncherActivity"
             alias="ob_slot_clone_samsung" standard="samsung_smart_switch" />
+        <component name="com.vivo.easyshare/com.vivo.easyshare.activity.SplashScreenActivity"
+            alias="ob_slot_clone_vivo" standard="easy_share" />
+        <component name="com.hihonor.android.clone/com.hihonor.android.clone.activity.sender.ChooseReceiveSendActivity" alias="ob_slot_clone_oppo" standard="oppo_phone_clone" />
     </slot>
 
     <!-- ========================================================================= -->
@@ -621,10 +674,25 @@
     </system>
 
     <system key="smartisan" title="@string/icon_system_smartisan" subtitle="Smartisan OS" brands="smartisan"
-        preview="music file_manager dian__zi__you__jian smartisan_notes you__xi__zhong__xin smartisan_idearpills">
+        preview="smartisan_phone smartisan_message smartisan_camera smartisan_gallery smartisan_calendar smartisan_clock smartisan_weather smartisan_app_store smartisan_settings">
+        <override slot="music" variant="smartisan_music" />
+        <override slot="phone" variant="smartisan_phone" />
+        <override slot="message" variant="smartisan_message" />
+        <override slot="browser" variant="smartisan_browser" />
+        <override slot="camera" variant="smartisan_camera" />
+        <override slot="gallery" variant="smartisan_gallery" />
+        <override slot="clock" variant="smartisan_clock" />
+        <override slot="calendar" variant="smartisan_calendar" calendar_prefix="smartisan_calendar_d" />
+        <override slot="calculator" variant="smartisan_calculator" />
+        <override slot="weather" variant="smartisan_weather" />
         <override slot="files" variant="file_manager" />
+        <override slot="settings" variant="smartisan_settings" />
+        <override slot="sound_recorder" variant="smartisan_sound_recorder" />
         <override slot="email" variant="dian__zi__you__jian" />
+        <override slot="app_store" variant="smartisan_app_store" />
         <override slot="notes" variant="smartisan_notes" />
+        <override slot="compass" variant="smartisan_compass" />
+        <override slot="security" variant="smartisan_security" />
         <override slot="game_space" variant="you__xi__zhong__xin" />
     </system>
 
@@ -659,6 +727,35 @@
     </system>
     <system key="sony" title="@string/icon_system_sony" subtitle="Xperia" brands="sony"
         preview="sony_support" />
-    <system key="vivo" title="vivo" subtitle="OriginOS" brands="vivo iqoo" preview="easy_share" />
+    <system key="vivo" title="vivo" subtitle="OriginOS" brands="vivo iqoo"
+        preview="vivo_phone vivo_message vivo_camera vivo_gallery vivo_calendar vivo_clock vivo_weather vivo_app_store vivo_settings">
+        <override slot="music" variant="vivo_music" />
+        <override slot="phone" variant="vivo_phone" />
+        <override slot="contacts" variant="vivo_contacts" />
+        <override slot="message" variant="vivo_message" />
+        <override slot="browser" variant="vivo_browser" />
+        <override slot="camera" variant="vivo_camera" />
+        <override slot="gallery" variant="vivo_gallery" />
+        <override slot="clock" variant="vivo_clock" />
+        <override slot="calendar" variant="vivo_calendar" calendar_prefix="vivo_calendar_d" />
+        <override slot="calculator" variant="vivo_calculator" />
+        <override slot="weather" variant="vivo_weather" />
+        <override slot="files" variant="vivo_files" />
+        <override slot="settings" variant="vivo_settings" />
+        <override slot="sound_recorder" variant="vivo_sound_recorder" />
+        <override slot="themes" variant="vivo_themes" />
+        <override slot="email" variant="vivo_email" />
+        <override slot="app_store" variant="vivo_app_store" />
+        <override slot="scanner" variant="vivo_scanner" />
+        <override slot="translate" variant="vivo_translate" />
+        <override slot="notes" variant="vivo_notes" />
+        <override slot="compass" variant="vivo_compass" />
+        <override slot="security" variant="vivo_security" />
+        <override slot="video" variant="vivo_video" />
+        <override slot="remote" variant="vivo_remote" />
+        <override slot="wallet" variant="vivo_wallet" />
+        <override slot="game_space" variant="vivo_game_space" />
+        <override slot="phone_clone" variant="easy_share" />
+    </system>
     <system key="nothing" title="Nothing" subtitle="Nothing OS" brands="nothing" preview="nothing_glyph_composer" />
 </variants>

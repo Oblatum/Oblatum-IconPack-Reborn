@@ -27,6 +27,9 @@ import androidx.lifecycle.lifecycleScope
 import androidx.recyclerview.widget.RecyclerView
 import com.github.javiersantos.piracychecker.PiracyChecker
 import com.google.android.material.dialog.MaterialAlertDialogBuilder
+import com.oblatum.iconpack.ui.community.MaterialDonateBottomSheet
+import com.oblatum.iconpack.ui.community.loadOblatumCommunitySection
+import com.oblatum.iconpack.ui.community.loadOblatumDonateConfig
 import com.oblatum.iconpack.ui.miuix.AppStyle
 import com.oblatum.iconpack.ui.miuix.HyperOsDialogModel
 import com.oblatum.iconpack.ui.miuix.HyperOsStyle
@@ -35,6 +38,7 @@ import com.oblatum.iconpack.ui.miuix.MiuixMainShell
 import com.oblatum.iconpack.ui.miuix.MiuixMainShellState
 import com.oblatum.iconpack.ui.miuix.OblatumAboutActivity
 import com.oblatum.iconpack.ui.miuix.OblatumHelpActivity
+import com.oblatum.iconpack.ui.miuix.OblatumPaperTextures
 import com.oblatum.iconpack.ui.miuix.OblatumSettingsActivity
 import com.oblatum.iconpack.ui.miuix.OblatumTheme
 import com.oblatum.iconpack.ui.miuix.OblatumVellumPreset
@@ -47,6 +51,9 @@ import com.oblatum.iconpack.variants.InstalledIcons
 import dev.jahir.blueprint.R as BlueprintR
 import dev.jahir.blueprint.data.models.ChangelogContentBlock
 import dev.jahir.blueprint.data.models.ChangelogImageLoader
+import dev.jahir.blueprint.data.models.HomeCommunityItem
+import dev.jahir.blueprint.data.models.HomeCommunitySection
+import dev.jahir.blueprint.data.models.HomeDonationCard
 import dev.jahir.blueprint.data.models.Launcher
 import dev.jahir.blueprint.data.models.loadChangelogReleases
 import dev.jahir.blueprint.data.requests.RequestState
@@ -244,6 +251,7 @@ class MainActivity : BottomNavigationBlueprintActivity() {
         refreshHyperOsWallpaperAsync()
         refreshActiveIconSystem()
         observeViewModelsForHyperOs()
+        OblatumPaperTextures.prewarmAsync()
 
         setContentView(
             ComposeView(this).apply {
@@ -253,6 +261,7 @@ class MainActivity : BottomNavigationBlueprintActivity() {
                         appStyle = activeStyle,
                         oledBackdrop = activeOled,
                         vellumPreset = activeVellum,
+                        animationsEnabled = shellState.animationsEnabled,
                         syncSystemBars = true,
                     ) {
                         MiuixMainShell(
@@ -772,6 +781,16 @@ class MainActivity : BottomNavigationBlueprintActivity() {
 
     override fun createIconsHeader(): RecyclerView.Adapter<*>? =
         if (IconUpdates.consent(this)) IconStylesHeader() else null
+
+    override fun createHomeCommunitySection(): HomeCommunitySection? =
+        loadOblatumCommunitySection().takeIf { it.isNotEmpty }
+
+    override fun createHomeDonationCard(): HomeDonationCard? =
+        loadOblatumDonateConfig().toBlueprintCard()
+
+    override fun onHomeDonationCardClicked(card: HomeDonationCard) {
+        MaterialDonateBottomSheet.show(supportFragmentManager)
+    }
 
     override fun onResume() {
         val baseWillRestart = amoledAtCreate != preferences.usesAmoledTheme ||

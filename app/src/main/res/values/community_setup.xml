@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- =========================================================================
+         Home · Official Community section (single source of truth for all 3 styles)
+         - Add/remove items freely by keeping the 5 arrays aligned in order.
+         - home_community_images: drawable resource name (drawable/ or drawable-nodpi/).
+         - home_community_image_modes:
+             "icon"  -> FIT_CENTER (best for transparent app/brand icons)
+             "photo" -> CENTER_CROP with rounded corners (best for group avatars/photos)
+         - Layout automatically uses 2 columns and makes an odd last item full width.
+         ========================================================================= -->
+    <string name="home_community_section_title">Official community</string>
+    <string-array name="home_community_titles">
+        <item>QQ Group</item>
+        <item>Telegram</item>
+    </string-array>
+    <string-array name="home_community_subtitles">
+        <item>Feedback &amp; updates</item>
+        <item>Community group</item>
+    </string-array>
+    <string-array name="home_community_images" translatable="false">
+        <item>qq</item>
+        <item>telegram</item>
+    </string-array>
+    <string-array name="home_community_image_modes" translatable="false">
+        <item>icon</item>
+        <item>icon</item>
+    </string-array>
+    <string-array name="home_community_links" translatable="false">
+        <item>https://qm.qq.com/q/hEzYZz86wU</item>
+        <item>https://t.me/oblatumgroup</item>
+    </string-array>
+
+    <!-- =========================================================================
+         Home · Support / Donate entry & dual QR code sheet (shared across all 3 styles)
+         - Replace res/drawable-nodpi/qr_donate_wechat.png and qr_donate_alipay.png
+           with your real payment QR images (or leave either resource name blank to hide it).
+         - Optional home_donate_alipay_url: e.g. https://qr.alipay.com/... to jump directly
+           to Alipay payment on tap; leave blank to save QR and open Alipay scanner.
+         ========================================================================= -->
+    <string name="home_donate_title">Support Oblatum</string>
+    <string name="home_donate_subtitle">Buy the author a coffee</string>
+    <string name="home_donate_action">Tip</string>
+    <string name="home_donate_sheet_title">Buy the author a coffee</string>
+    <string name="home_donate_sheet_subtitle">Your support keeps Oblatum free and hand-crafted</string>
+
+    <string name="home_donate_wechat_label">WeChat Pay</string>
+    <string name="home_donate_alipay_label">Alipay</string>
+    <string name="home_donate_wechat_hint">Save QR to Gallery, then scan from Album in WeChat</string>
+    <string name="home_donate_alipay_hint">Scan in Alipay, or save QR to scan from Album</string>
+    <string name="home_donate_alipay_direct_hint">Tap below to open Alipay directly, or scan the QR code</string>
+
+    <string name="home_donate_save_qr">Save QR</string>
+    <string name="home_donate_saving_qr">Saving…</string>
+    <string name="home_donate_open_wechat">WeChat Scan</string>
+    <string name="home_donate_open_alipay">Open Alipay</string>
+    <string name="home_donate_saved_toast">Saved to Pictures/Oblatum — open Scan and pick from Album</string>
+    <string name="home_donate_save_failed">Could not save QR code</string>
+    <string name="home_donate_wechat_missing">WeChat not detected — QR saved to Gallery</string>
+    <string name="home_donate_alipay_missing">Alipay not detected — QR saved to Gallery</string>
+    <string name="home_donate_share_chooser">Save or share QR code</string>
+
+    <string name="home_donate_wechat_qr" translatable="false">qr_donate_wechat</string>
+    <string name="home_donate_alipay_qr" translatable="false">qr_donate_alipay</string>
+    <string name="home_donate_alipay_url" translatable="false"></string>
+</resources>

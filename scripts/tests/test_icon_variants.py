@@ -84,13 +84,14 @@ class IconMappingsTest(unittest.TestCase):
 
     def test_each_layer_replaces_the_whole_previous_system(self):
         self.assertEqual(
-            {"standard", "miui", "coloros", "coloros_alt", "oneplus", "smartisan", "samsung"},
+            {"standard", "miui", "coloros", "coloros_alt", "oneplus", "smartisan", "samsung", "vivo"},
             set(self.profiles),
         )
         defaults = self.profiles["standard"]
         self.assertEqual("browser", defaults["ob_slot_browser"])
         self.assertEqual("miui_browser", self.profiles["miui"]["ob_slot_browser"])
-        self.assertEqual("clock", self.profiles["smartisan"]["ob_slot_clock"])
+        self.assertEqual("clock", self.profiles["oneplus"]["ob_slot_clock"])
+        self.assertEqual("smartisan_clock", self.profiles["smartisan"]["ob_slot_clock"])
         self.assertEqual("miui_clock", self.profiles["miui"]["ob_slot_clock"])
 
         # Every selectable system must completely cover every alias so switching overwrites prior systems.

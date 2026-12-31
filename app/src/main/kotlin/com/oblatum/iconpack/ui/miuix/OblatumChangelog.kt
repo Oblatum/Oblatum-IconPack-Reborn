@@ -90,25 +90,21 @@ internal fun MiuixChangelogSheet(
     onViewVersionIcons: (ChangelogRelease) -> Unit = {},
     onDismiss: () -> Unit,
 ) {
-    val context = LocalContext.current
     val colors = MiuixTheme.colorScheme
     val isPaper = LocalAppStyle.current == AppStyle.OBLATUM_PAPER
-    val actionShape = remember { RoundedCornerShape(12.dp) }
-    var lightboxMedia by remember { mutableStateOf<Pair<ChangelogImageEntry, Bitmap>?>(null) }
+    val motionEnabled = animationsEnabled && LocalOblatumMotionConfig.current.enabled
     val gentleEasing = remember { CubicBezierEasing(0.22f, 1f, 0.36f, 1f) }
-    val revealAnim = remember { Animatable(if (show || !animationsEnabled) 1f else 0f) }
+    val revealAnim = remember { Animatable(if (show || !motionEnabled || isPaper) 1f else 0f) }
     var lastShow by remember { mutableStateOf(show) }
-    LaunchedEffect(show, animationsEnabled) {
+    LaunchedEffect(show, motionEnabled, isPaper) {
         val openedNow = show && !lastShow
         lastShow = show
-        if (!show) {
-            lightboxMedia = null
-            if (animationsEnabled) {
-                delay(360L)
-                revealAnim.snapTo(0f)
-            }
-        } else if (!animationsEnabled) {
+        if (isPaper || !motionEnabled) {
+            // Oblatum Paper: eliminate legacy 90ms+480ms laggy reveal completely!
             revealAnim.snapTo(1f)
+        } else if (!show) {
+            delay(360L)
+            revealAnim.snapTo(0f)
         } else if (openedNow) {
             revealAnim.snapTo(0f)
             delay(90L)
@@ -140,21 +136,62 @@ internal fun MiuixChangelogSheet(
     ) { sheetPadding ->
         val navBottom = WindowInsets.navigationBars.asPaddingValues().calculateBottomPadding()
         val bottomPad = maxOf(sheetPadding.calculateBottomPadding(), navBottom) + 14.dp
-        Column(
-            modifier = Modifier
-                .fillMaxWidth()
-                .graphicsLayer {
-                    val p = revealAnim.value
-                    alpha = p
-                    translationY = (1f - p) * slideOffsetPx
-                }
-                .verticalScroll(rememberScrollState())
-                .padding(
-                    top = sheetPadding.calculateTopPadding() + 8.dp,
-                    bottom = bottomPad,
-                ),
-            verticalArrangement = Arrangement.spacedBy(18.dp),
-        ) {
+        ChangelogSheetBody(
+            active = show,
+            versions = versions,
+            catalogByResId = catalogByResId,
+            shapeIndex = shapeIndex,
+            contentPadding = PaddingValues(
+                top = sheetPadding.calculateTopPadding() + 8.dp,
+                bottom = bottomPad,
+            ),
+            modifier = if (isPaper) {
+                Modifier.fillMaxWidth()
+            } else {
+                Modifier
+                    .fillMaxWidth()
+                    .graphicsLayer {
+                        val p = revealAnim.value
+                        alpha = p
+                        translationY = (1f - p) * slideOffsetPx
+                    }
+            },
+            onIconClick = onIconClick,
+            onViewVersionIcons = onViewVersionIcons,
+        )
+    }
+}
+
+/**
+ * Scrollable changelog content displayed inside [MiuixChangelogSheet].
+ */
+@Composable
+internal fun ChangelogSheetBody(
+    active: Boolean,
+    versions: List<ChangelogRelease>,
+    catalogByResId: Map<Int, Icon> = emptyMap(),
+    shapeIndex: Int = 0,
+    contentPadding: PaddingValues = PaddingValues(top = 8.dp, bottom = 14.dp),
+    modifier: Modifier = Modifier,
+    onIconClick: (Icon, String?) -> Unit = { _, _ -> },
+    onViewVersionIcons: (ChangelogRelease) -> Unit = {},
+) {
+    val context = LocalContext.current
+    val colors = MiuixTheme.colorScheme
+    val isPaper = LocalAppStyle.current == AppStyle.OBLATUM_PAPER
+    val actionShape = remember { RoundedCornerShape(12.dp) }
+    var lightboxMedia by remember { mutableStateOf<Pair<ChangelogImageEntry, Bitmap>?>(null) }
+
+    LaunchedEffect(active) {
+        if (!active) lightboxMedia = null
+    }
+
+    Column(
+        modifier = modifier
+            .verticalScroll(rememberScrollState())
+            .padding(contentPadding),
+        verticalArrangement = Arrangement.spacedBy(18.dp),
+    ) {
             if (versions.isEmpty()) {
                 MiuixEmptyState(stringResource(R.string.oblatum_changelog_empty))
             } else {
@@ -348,10 +385,9 @@ internal fun MiuixChangelogSheet(
                 }
             }
         }
-    }
 
     val activeLightbox = lightboxMedia
-    if (show && activeLightbox != null && !activeLightbox.second.isRecycled) {
+    if (active && activeLightbox != null && !activeLightbox.second.isRecycled) {
         ChangelogIllustrationLightbox(
             entry = activeLightbox.first,
             bitmap = activeLightbox.second,

@@ -18,6 +18,7 @@ import androidx.compose.ui.platform.LocalView
 import androidx.core.view.WindowCompat
 import com.google.android.material.R as MaterialR
 import com.google.android.material.color.MaterialColors
+import dev.jahir.blueprint.extensions.PaperTiltSensorController
 import top.yukonga.miuix.kmp.theme.ColorSchemeMode
 import top.yukonga.miuix.kmp.theme.Colors
 import top.yukonga.miuix.kmp.theme.MiuixTheme
@@ -25,10 +26,15 @@ import top.yukonga.miuix.kmp.theme.ThemeController
 import top.yukonga.miuix.kmp.theme.darkColorScheme
 import top.yukonga.miuix.kmp.theme.lightColorScheme
 
+internal data class OblatumMotionConfig(
+    val enabled: Boolean = true,
+)
+
 internal val LocalAppStyle = staticCompositionLocalOf { AppStyle.OBLATUM_PAPER }
 internal val LocalOblatumDark = staticCompositionLocalOf { false }
 internal val LocalOblatumOled = staticCompositionLocalOf { false }
 internal val LocalOblatumVellumPreset = staticCompositionLocalOf { OblatumVellumPreset.COTTON_WHISPER }
+internal val LocalOblatumMotionConfig = staticCompositionLocalOf { OblatumMotionConfig() }
 
 /**
  * Applies the active parallel appearance style:
@@ -43,6 +49,7 @@ internal fun OblatumTheme(
     hyperOsEnabled: Boolean? = null,
     oledBackdrop: Boolean? = null,
     vellumPreset: OblatumVellumPreset? = null,
+    animationsEnabled: Boolean = true,
     syncSystemBars: Boolean = false,
     content: @Composable () -> Unit,
 ) {
@@ -59,6 +66,11 @@ internal fun OblatumTheme(
     }
     val resolvedOled = oledBackdrop ?: HyperOsStyle.oledBackdrop(context)
     val resolvedVellum = vellumPreset ?: HyperOsStyle.vellumPreset(context)
+    val resolvedMotion = remember(context, configuration, animationsEnabled) {
+        OblatumMotionConfig(
+            enabled = animationsEnabled && PaperTiltSensorController.areSystemAnimatorsEnabled(context),
+        )
+    }
 
     if (syncSystemBars) {
         val view = LocalView.current
@@ -76,6 +88,7 @@ internal fun OblatumTheme(
         LocalOblatumDark provides isNight,
         LocalOblatumOled provides resolvedOled,
         LocalOblatumVellumPreset provides resolvedVellum,
+        LocalOblatumMotionConfig provides resolvedMotion,
     ) {
         if (resolvedStyle.usesMiuixShell) {
             val mode = if (isNight) ColorSchemeMode.Dark else ColorSchemeMode.Light

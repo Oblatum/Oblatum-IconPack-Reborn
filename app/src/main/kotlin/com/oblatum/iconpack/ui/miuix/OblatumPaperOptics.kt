@@ -7,6 +7,7 @@ import android.graphics.Shader
 import android.util.LruCache
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.graphics.toArgb
+import java.util.concurrent.atomic.AtomicBoolean
 import kotlin.math.abs
 import kotlin.math.atan2
 import kotlin.math.cbrt
@@ -1269,6 +1270,35 @@ internal object OblatumPaperTextures {
         }
         return BitmapShader(bmp, Shader.TileMode.REPEAT, Shader.TileMode.CLAMP).apply {
             setLocalMatrix(Matrix().apply { setScale(1f, safeFallbackScaleY(scrimHeightPx)) })
+        }
+    }
+
+    private val prewarmStarted = AtomicBoolean(false)
+
+    /**
+     * Offloads procedural Blue-Noise LUTs (`sandblastLuts`), cotton fibers, and organic pulp
+     * bitmap baking to a low-priority background thread so first-frame Compose rendering stays
+     * stall-free on mid-range hardware.
+     */
+    fun prewarmAsync() {
+        if (!prewarmStarted.compareAndSet(false, true)) return
+        Thread(
+            {
+                runCatching {
+                    stockBitmap
+                    faceBitmap
+                    pulpRankBitmap
+                    pulpBitmaps
+                    sandblastLutABitmap
+                    sandblastLutBBitmap
+                    sandblastLutCBitmap
+                }
+            },
+            "oblatum-optics-prewarm",
+        ).apply {
+            isDaemon = true
+            priority = Thread.NORM_PRIORITY - 1
+            start()
         }
     }
 

@@ -66,6 +66,8 @@ class IconRecommendationTest {
         val notesOppoAsOnePlus = notesOppoAsMiui.copy(variant = "oneplus_note")
         val notesMiuiAsSmartisan = notesMiuiAsMiui.copy(variant = "smartisan_notes")
         val notesOppoAsSmartisan = notesOppoAsMiui.copy(variant = "smartisan_notes")
+        val notesMiuiAsVivo = notesMiuiAsMiui.copy(variant = "vivo_notes")
+        val notesOppoAsVivo = notesOppoAsMiui.copy(variant = "vivo_notes")
 
         val universal = listOf(
             IconSystem("standard", "Default", "Android", emptyList(), emptyList(), emptyList()),
@@ -84,6 +86,10 @@ class IconRecommendationTest {
             IconSystem(
                 "smartisan", "Smartisan", "Smartisan OS", listOf("smartisan"), emptyList(),
                 listOf(notesMiuiAsSmartisan, notesOppoAsSmartisan)
+            ),
+            IconSystem(
+                "vivo", "vivo", "OriginOS", listOf("vivo", "iqoo"), emptyList(),
+                listOf(miuiMusic.copy(variant = "vivo_music"), oppoMusic.copy(variant = "vivo_music"), notesMiuiAsVivo, notesOppoAsVivo)
             ),
         )
 
@@ -116,7 +122,14 @@ class IconRecommendationTest {
         active["ob_slot_notes_oppo"] = "smartisan_notes"
         assertEquals("smartisan", current())
 
+        active["ob_slot_music"] = "vivo_music"
+        active["ob_slot_notes_miui"] = "vivo_notes"
+        active["ob_slot_notes_oppo"] = "vivo_notes"
+        assertEquals("vivo", current())
+
         assertEquals("coloros", universal.recommended("Realme", "realme")?.key)
         assertEquals("oneplus", universal.recommended("OnePlus", "OnePlus")?.key)
+        assertEquals("vivo", universal.recommended("vivo", "vivo")?.key)
+        assertEquals("vivo", universal.recommended("vivo", "iQOO")?.key)
     }
 }

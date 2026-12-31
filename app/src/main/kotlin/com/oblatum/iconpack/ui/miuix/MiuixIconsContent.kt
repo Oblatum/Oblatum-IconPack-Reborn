@@ -28,6 +28,7 @@ import androidx.compose.foundation.gestures.detectTapGestures
 import androidx.compose.foundation.isSystemInDarkTheme
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
+import androidx.compose.foundation.layout.BoxWithConstraints
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.ExperimentalLayoutApi
 import androidx.compose.foundation.layout.FlowRow
@@ -45,6 +46,7 @@ import androidx.compose.foundation.layout.heightIn
 import androidx.compose.foundation.layout.navigationBars
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.size
+import androidx.compose.foundation.layout.width
 import androidx.compose.foundation.layout.widthIn
 import androidx.compose.foundation.rememberScrollState
 import androidx.compose.foundation.verticalScroll
@@ -67,6 +69,7 @@ import androidx.compose.runtime.SideEffect
 import androidx.compose.runtime.derivedStateOf
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableFloatStateOf
+import androidx.compose.runtime.mutableIntStateOf
 import androidx.compose.runtime.mutableLongStateOf
 import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.produceState
@@ -84,6 +87,7 @@ import androidx.compose.ui.draw.drawWithCache
 import androidx.compose.ui.draw.drawWithContent
 import androidx.compose.ui.draw.shadow
 import androidx.compose.ui.geometry.Offset
+import androidx.compose.ui.geometry.Rect
 import androidx.compose.ui.graphics.BlendMode
 import androidx.compose.ui.graphics.Brush
 import androidx.compose.ui.graphics.Color
@@ -91,15 +95,20 @@ import androidx.compose.ui.graphics.CompositingStrategy
 import androidx.compose.ui.graphics.ShaderBrush
 import androidx.compose.ui.graphics.asImageBitmap
 import androidx.compose.ui.graphics.graphicsLayer
+import androidx.compose.ui.graphics.rememberGraphicsLayer
 import androidx.compose.ui.graphics.toArgb
+import androidx.compose.ui.hapticfeedback.HapticFeedbackType
 import androidx.core.graphics.drawable.toBitmap
 import androidx.compose.ui.input.pointer.pointerInput
 import androidx.compose.ui.input.pointer.positionChanged
 import androidx.compose.ui.layout.ContentScale
+import androidx.compose.ui.layout.boundsInWindow
+import androidx.compose.ui.layout.onGloballyPositioned
 import androidx.compose.ui.layout.onSizeChanged
 import androidx.compose.ui.platform.LocalConfiguration
 import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.platform.LocalDensity
+import androidx.compose.ui.platform.LocalHapticFeedback
 import androidx.compose.ui.platform.LocalView
 import androidx.compose.ui.res.booleanResource
 import androidx.compose.ui.res.integerResource
@@ -158,10 +167,14 @@ import dev.jahir.frames.R as FramesR
 import dev.jahir.frames.extensions.context.drawable
 import java.text.NumberFormat
 import java.util.Locale
+import kotlin.math.PI
 import kotlin.math.abs
 import kotlin.math.hypot
+import kotlin.math.roundToInt
+import kotlin.math.sin
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.Job
+import kotlinx.coroutines.delay
 import kotlinx.coroutines.launch
 import kotlinx.coroutines.withContext
 import top.yukonga.miuix.kmp.basic.ButtonDefaults
@@ -443,12 +456,16 @@ internal fun MiuixIconsTabContent(
     bottomExtraPadding: Dp,
     gridState: LazyGridState = rememberLazyGridState(),
     chipListState: LazyListState = rememberLazyListState(),
+    hiddenSourceIconResId: Int = 0,
     onOpenSystemStyles: () -> Unit,
     onOpenChangelog: () -> Unit,
-    onIconClick: (Icon, String?) -> Unit,
+    onIconClick: (Icon, String?, Rect?) -> Unit,
 ) {
     val context = LocalContext.current
     val colors = MiuixTheme.colorScheme
+    val isPaperStyle = LocalAppStyle.current == AppStyle.OBLATUM_PAPER
+    val motionEnabled = LocalOblatumMotionConfig.current.enabled
+    val density = LocalDensity.current
     val columns = integerResource(BlueprintR.integer.icons_columns_count).coerceAtLeast(4)
     val showNames = booleanResource(BlueprintR.bool.icon_name_in_grid_list)
     val showBreakdown = booleanResource(BlueprintR.bool.show_icon_library_breakdown)
@@ -539,6 +556,33 @@ internal fun MiuixIconsTabContent(
             else -> activeCategory?.getIcons().orEmpty()
         }
     }
+
+    // Directional cotton-card slide when switching category chips in Oblatum Paper (never while typing search!)
+    val subIndex = remember(catalogState.systemSubCategories, activeSystemSub) {
+        catalogState.systemSubCategories.indexOf(activeSystemSub).coerceAtLeast(0)
+    }
+    val catCompositeKey = "${activeCategory?.title.orEmpty()}_${if (isSystemCategory) activeSystemSub?.title.orEmpty() else ""}"
+    val catCompositeOrder = activeCategoryIndex * 100 + if (isSystemCategory) subIndex else 0
+    val catSwapAnim = remember { Animatable(1f) }
+    var lastCatKey by remember { mutableStateOf(catCompositeKey) }
+    var lastCatOrder by remember { mutableIntStateOf(catCompositeOrder) }
+    var catSwapDir by remember { mutableFloatStateOf(1f) }
+
+    LaunchedEffect(catCompositeKey, isPaperStyle, motionEnabled) {
+        if (catCompositeKey != lastCatKey) {
+            val prevOrder = lastCatOrder
+            lastCatKey = catCompositeKey
+            lastCatOrder = catCompositeOrder
+            if (isPaperStyle && motionEnabled && trimmed.isEmpty()) {
+                catSwapDir = if (catCompositeOrder >= prevOrder) 1f else -1f
+                catSwapAnim.snapTo(0f)
+                catSwapAnim.animateTo(1f, OblatumMotionSpecs.ExtractDeck, initialVelocity = 0.8f)
+            } else {
+                catSwapAnim.snapTo(1f)
+            }
+        }
+    }
+    val catSlideMaxPx = with(density) { 14.dp.toPx() }
 
     val totalForHint = remember(iconCount, allUniqueIcons.size) {
         val count = if (iconCount > 0) iconCount else allUniqueIcons.size
@@ -645,7 +689,19 @@ internal fun MiuixIconsTabContent(
                         icon = icon,
                         shapeIndex = shapeIndex,
                         showName = showNames,
-                        onClick = {
+                        hiddenForFlight = false,
+                        modifier = if (isPaperStyle && motionEnabled) {
+                            Modifier.graphicsLayer {
+                                val t = catSwapAnim.value.coerceIn(0f, 1f)
+                                if (t < 0.999f) {
+                                    translationX = (1f - t) * catSwapDir * catSlideMaxPx
+                                    alpha = 0.78f + 0.22f * t
+                                }
+                            }
+                        } else {
+                            Modifier
+                        },
+                        onClick = { bounds ->
                             val activeCatTitle = when {
                                 trimmed.isNotEmpty() -> null
                                 isSystemCategory -> activeSystemSub?.title?.takeIf {
@@ -653,7 +709,7 @@ internal fun MiuixIconsTabContent(
                                 } ?: iconCategoryLookup[icon.resId]
                                 else -> activeCategory?.title?.takeIf { !isAllCategoryTitle(it) }
                             }
-                            onIconClick(icon, activeCatTitle ?: iconCategoryLookup[icon.resId])
+                            onIconClick(icon, activeCatTitle ?: iconCategoryLookup[icon.resId], bounds)
                         },
                     )
                 }
@@ -1054,13 +1110,15 @@ private fun IconGridCell(
     icon: Icon,
     shapeIndex: Int,
     showName: Boolean,
-    onClick: () -> Unit,
+    hiddenForFlight: Boolean = false,
+    onClick: (Rect?) -> Unit,
     modifier: Modifier = Modifier,
 ) {
+    var iconBounds by remember(icon.resId) { mutableStateOf<Rect?>(null) }
     Column(
         modifier = modifier
             .clip(RoundedCornerShape(16.dp))
-            .clickable(onClick = onClick)
+            .clickable { onClick(iconBounds) }
             .padding(2.dp),
         horizontalAlignment = Alignment.CenterHorizontally,
         verticalArrangement = Arrangement.spacedBy(4.dp),
@@ -1070,7 +1128,9 @@ private fun IconGridCell(
             shapeIndex = shapeIndex,
             modifier = Modifier
                 .fillMaxWidth()
-                .aspectRatio(1f),
+                .aspectRatio(1f)
+                .onGloballyPositioned { iconBounds = it.boundsInWindow() }
+                .graphicsLayer { alpha = if (hiddenForFlight) 0f else 1f },
         )
         if (showName) {
             val cellContext = LocalContext.current
@@ -1140,6 +1200,7 @@ internal fun MiuixIconDetailDialog(
     wallpaper: Drawable? = null,
     shapeIndex: Int,
     animationsEnabled: Boolean = true,
+    flightState: OblatumSharedIconFlightState? = null,
     onDismiss: () -> Unit,
 ) {
     val context = LocalContext.current
@@ -1148,6 +1209,7 @@ internal fun MiuixIconDetailDialog(
     val density = LocalDensity.current
     val colors = MiuixTheme.colorScheme
     val isPaperStyle = LocalAppStyle.current == AppStyle.OBLATUM_PAPER
+    val motionEnabled = animationsEnabled && LocalOblatumMotionConfig.current.enabled
     val dark = if (isPaperStyle) LocalOblatumDark.current else isSystemInDarkTheme()
     val appName = stringResource(R.string.app_name)
     val installedStatusLabel = stringResource(BlueprintR.string.icon_status_installed)
@@ -1155,13 +1217,18 @@ internal fun MiuixIconDetailDialog(
     val stageWallpaper = remember(wallpaper, configuration) {
         wallpaper?.detachedCopy(context.resources)
     }
+    val stageWallpaperBitmap = if (isPaperStyle) {
+        rememberDrawableAsImageBitmap(stageWallpaper, maxDimensionPx = 960)
+    } else {
+        null
+    }
     val packGeneration = PackIconCache.generation
 
     var lastShownIcon by remember { mutableStateOf<Icon?>(null) }
     var lastCategoryTitle by remember { mutableStateOf<String?>(null) }
     val isVisible = icon != null
     val latestVisible by rememberUpdatedState(isVisible)
-    val latestAnimationsEnabled by rememberUpdatedState(animationsEnabled)
+    val latestAnimationsEnabled by rememberUpdatedState(motionEnabled)
     SideEffect {
         if (icon != null) {
             lastShownIcon = icon
@@ -1172,6 +1239,20 @@ internal fun MiuixIconDetailDialog(
     val activeCategory = if (icon != null) categoryTitle else lastCategoryTitle
 
     var showOriginal by remember(activeIcon?.resId, sessionId) { mutableStateOf(false) }
+    val stageEntranceScale = remember(activeIcon?.resId, sessionId) { Animatable(if (isPaperStyle && motionEnabled) 0.94f else 1f) }
+
+    LaunchedEffect(activeIcon?.resId, sessionId, motionEnabled) {
+        if (isPaperStyle && motionEnabled) {
+            stageEntranceScale.snapTo(0.94f)
+            stageEntranceScale.animateTo(1f, OblatumMotionSpecs.TapCrisp)
+        } else {
+            stageEntranceScale.snapTo(1f)
+        }
+    }
+
+    val handleDismiss: () -> Unit = {
+        onDismiss()
+    }
     var backdropMode by remember(activeIcon?.resId, sessionId, wallpaper != null, dark) {
         mutableStateOf(
             IconPreviewBackdropPrefs.load(
@@ -1406,7 +1487,7 @@ internal fun MiuixIconDetailDialog(
     HyperOsFullBottomSheet(
         show = isVisible,
         title = null,
-        onDismissRequest = onDismiss,
+        onDismissRequest = handleDismiss,
         insideMargin = DpSize(20.dp, 0.dp),
     ) { sheetPadding ->
         val info = details?.takeIf { it.resId == activeIcon?.resId }
@@ -1517,7 +1598,7 @@ internal fun MiuixIconDetailDialog(
                 }
                 if (isPaperSheet) {
                     OblatumDieCutCircleButton(
-                        onClick = onDismiss,
+                        onClick = handleDismiss,
                         size = 34.dp,
                     ) {
                         Symbol(
@@ -1533,7 +1614,7 @@ internal fun MiuixIconDetailDialog(
                             .size(34.dp)
                             .clip(CircleShape)
                             .background(colors.onSurface.copy(alpha = if (dark) 0.11f else 0.065f))
-                            .clickable(onClick = onDismiss),
+                            .clickable(onClick = handleDismiss),
                         contentAlignment = Alignment.Center,
                     ) {
                         Symbol(
@@ -1547,6 +1628,11 @@ internal fun MiuixIconDetailDialog(
             }
 
             // 2. Thin 3D Wallpaper Card Pedestal + Floating Thin Icon (Proposal A Passe-partout cotton frame in Oblatum Paper)
+            val setDetailOriginalSide: (Boolean) -> Unit = { toOriginal ->
+                flightState?.cancelTargetHide()
+                showOriginal = toOriginal
+            }
+
             Box(
                 modifier = Modifier
                     .fillMaxWidth()
@@ -1801,48 +1887,11 @@ internal fun MiuixIconDetailDialog(
                         },
                     contentAlignment = Alignment.Center,
                 ) {
-                    // Wallpaper layer (ultra-calm 1.04x subtle depth anchor inside card)
-                    if (backdropMode == IconPreviewBackdropMode.WALLPAPER && stageWallpaper != null) {
-                        AndroidView(
-                            factory = { ImageView(it).apply { scaleType = ImageView.ScaleType.CENTER_CROP } },
-                            modifier = Modifier
-                                .fillMaxSize()
-                                .graphicsLayer {
-                                    val factor = PaperStageTransform.tiltConvergenceFactor(liveZoom())
-                                    val wallShift = wallParallaxBasePx * factor
-                                    scaleX = 1.04f
-                                    scaleY = 1.04f
-                                    translationX = -tiltXState.floatValue * wallShift
-                                    translationY = -tiltYState.floatValue * wallShift
-                                },
-                            update = { view ->
-                                if (view.tag !== stageWallpaper) {
-                                    view.tag = stageWallpaper
-                                    view.setImageDrawable(stageWallpaper)
-                                }
-                            },
-                        )
-                    }
+                    val themedImage = remember(info?.themedBitmap) { info?.themedBitmap?.asImageBitmap() }
+                    val originalImage = remember(info?.originalBitmap) { info?.originalBitmap?.asImageBitmap() }
+                    val themedShadowImg = remember(info?.themedShadow) { info?.themedShadow?.asImageBitmap() }
+                    val originalShadowImg = remember(info?.originalShadow) { info?.originalShadow?.asImageBitmap() }
 
-                    // Bottom-up 1:1 black progressive sandblast on Oblatum Paper wallpaper stage
-                    if (isPaperSheet && backdropMode == IconPreviewBackdropMode.WALLPAPER) {
-                        Box(
-                            modifier = Modifier
-                                .fillMaxWidth()
-                                .height(72.dp)
-                                .align(Alignment.BottomCenter)
-                                .oblatumBlackSandblastScrim(
-                                    fallbackBrush = Brush.verticalGradient(
-                                        listOf(Color.Transparent, Color(0x700A0E16)),
-                                    ),
-                                    baseMaxAlpha = 0.20f,
-                                    sandMaxAlpha = 0.36f,
-                                    fadeEnd = 0.90f,
-                                ),
-                        )
-                    }
-
-                    // Quiet background softbox wash (keeps visual focus on the floating icon)
                     val sheenAlpha = when (backdropMode) {
                         IconPreviewBackdropMode.LIGHT -> 0.10f
                         IconPreviewBackdropMode.DARK -> 0.04f
@@ -1855,34 +1904,125 @@ internal fun MiuixIconDetailDialog(
                             Color.Transparent,
                         )
                     }
-                    Box(
-                        modifier = Modifier
-                            .fillMaxSize()
-                            .drawBehind {
-                                if (size.width > 0f && size.height > 0f) {
-                                    val tx = tiltXState.floatValue
-                                    val ty = tiltYState.floatValue
-                                    val center = Offset(
-                                        x = size.width * (0.48f - tx * 0.18f),
-                                        y = size.height * (0.34f - ty * 0.16f),
+
+                    @Composable
+                    fun StageSurfaceBackground() {
+                        Box(
+                            modifier = Modifier
+                                .fillMaxSize()
+                                .then(
+                                    when (backdropMode) {
+                                        IconPreviewBackdropMode.LIGHT -> Modifier.background(
+                                            if (isPaperSheet) Color(0xFFF5F5F5) else Color(0xFFF3F5F9),
+                                        )
+                                        IconPreviewBackdropMode.DARK -> Modifier.background(
+                                            if (isPaperSheet) OblatumPaperPalette.DarkSurface else Color(0xFF14171D),
+                                        )
+                                        IconPreviewBackdropMode.WALLPAPER -> Modifier.background(stageFallbackBrush)
+                                    },
+                                )
+                                .then(
+                                    if (isPaperSheet && backdropMode != IconPreviewBackdropMode.WALLPAPER && stageGrainBrush != null) {
+                                        Modifier.drawBehind {
+                                            drawRect(
+                                                brush = stageGrainBrush,
+                                                alpha = if (backdropMode == IconPreviewBackdropMode.DARK) 0.22f else 0.28f,
+                                            )
+                                        }
+                                    } else {
+                                        Modifier
+                                    },
+                                ),
+                        ) {
+                            if (backdropMode == IconPreviewBackdropMode.WALLPAPER && stageWallpaper != null) {
+                                if (isPaperSheet && stageWallpaperBitmap != null) {
+                                    Image(
+                                        bitmap = stageWallpaperBitmap,
+                                        contentDescription = null,
+                                        contentScale = ContentScale.Crop,
+                                        modifier = Modifier
+                                            .fillMaxSize()
+                                            .graphicsLayer {
+                                                val factor = PaperStageTransform.tiltConvergenceFactor(liveZoom())
+                                                val wallShift = wallParallaxBasePx * factor
+                                                scaleX = 1.04f
+                                                scaleY = 1.04f
+                                                translationX = -tiltXState.floatValue * wallShift
+                                                translationY = -tiltYState.floatValue * wallShift
+                                            },
                                     )
-                                    val radius = maxOf(size.width, size.height) * 0.78f
-                                    drawRect(
-                                        brush = Brush.radialGradient(
-                                            colors = sheenColors,
-                                            center = center,
-                                            radius = radius,
-                                        ),
+                                } else {
+                                    AndroidView(
+                                        factory = { ImageView(it).apply { scaleType = ImageView.ScaleType.CENTER_CROP } },
+                                        modifier = Modifier
+                                            .fillMaxSize()
+                                            .graphicsLayer {
+                                                val factor = PaperStageTransform.tiltConvergenceFactor(liveZoom())
+                                                val wallShift = wallParallaxBasePx * factor
+                                                scaleX = 1.04f
+                                                scaleY = 1.04f
+                                                translationX = -tiltXState.floatValue * wallShift
+                                                translationY = -tiltYState.floatValue * wallShift
+                                            },
+                                        update = { view ->
+                                            if (view.tag !== stageWallpaper) {
+                                                view.tag = stageWallpaper
+                                                view.setImageDrawable(stageWallpaper)
+                                            }
+                                        },
                                     )
                                 }
-                            },
-                    )
+                            }
+
+                            if (isPaperSheet && backdropMode == IconPreviewBackdropMode.WALLPAPER) {
+                                Box(
+                                    modifier = Modifier
+                                        .fillMaxWidth()
+                                        .height(72.dp)
+                                        .align(Alignment.BottomCenter)
+                                        .oblatumBlackSandblastScrim(
+                                            fallbackBrush = Brush.verticalGradient(
+                                                listOf(Color.Transparent, Color(0x700A0E16)),
+                                            ),
+                                            baseMaxAlpha = 0.20f,
+                                            sandMaxAlpha = 0.36f,
+                                            fadeEnd = 0.90f,
+                                        ),
+                                )
+                            }
+
+                            Box(
+                                modifier = Modifier
+                                    .fillMaxSize()
+                                    .drawBehind {
+                                        if (size.width > 0f && size.height > 0f) {
+                                            val tx = tiltXState.floatValue
+                                            val ty = tiltYState.floatValue
+                                            val center = Offset(
+                                                x = size.width * (0.48f - tx * 0.18f),
+                                                y = size.height * (0.34f - ty * 0.16f),
+                                            )
+                                            val radius = maxOf(size.width, size.height) * 0.78f
+                                            drawRect(
+                                                brush = Brush.radialGradient(
+                                                    colors = sheenColors,
+                                                    center = center,
+                                                    radius = radius,
+                                                ),
+                                            )
+                                        }
+                                    },
+                            )
+                        }
+                    }
+
+                    StageSurfaceBackground()
 
                     // Floating Thin Icon + Dynamic Contour Cast Shadow on Calm Pedestal
                     Box(
                         modifier = Modifier
                             .graphicsLayer {
-                                val z = liveZoom()
+                                val z = liveZoom() * stageEntranceScale.value
                                 scaleX = z
                                 scaleY = z
                                 translationX = liveOffsetX()
@@ -1890,9 +2030,7 @@ internal fun MiuixIconDetailDialog(
                             },
                         contentAlignment = Alignment.Center,
                     ) {
-                        // True-contour soft cast shadow sliding strongly opposite to tilt
-                        val activeShadow = if (showingOriginal) info.originalShadow else info?.themedShadow
-                        val shadowImage = remember(activeShadow) { activeShadow?.asImageBitmap() }
+                        val shadowImage = if (showingOriginal) originalShadowImg else themedShadowImg
                         if (shadowImage != null) {
                             val shadowAlpha = when (backdropMode) {
                                 IconPreviewBackdropMode.LIGHT -> if (showingOriginal) 0.16f else 0.25f
@@ -1921,13 +2059,9 @@ internal fun MiuixIconDetailDialog(
                             )
                         }
 
-                        // Floating paper icon face: independent 3D perspective tilt + strong float parallax
-                        // + silhouette-clipped softbox paper sheen (BlendMode.SrcAtop)
-                        val themedImage = remember(info?.themedBitmap) { info?.themedBitmap?.asImageBitmap() }
-                        val originalImage = remember(info?.originalBitmap) { info?.originalBitmap?.asImageBitmap() }
                         Crossfade(
                             targetState = showingOriginal,
-                            animationSpec = tween(if (animationsEnabled) 180 else 0),
+                            animationSpec = tween(if (motionEnabled) 180 else 0),
                             label = "FullSheetIconSwap",
                             modifier = Modifier.graphicsLayer {
                                 val tx = tiltXState.floatValue
@@ -1943,78 +2077,78 @@ internal fun MiuixIconDetailDialog(
                                 cameraDistance = 9.5f * density.density
                             },
                         ) { isOriginal ->
-                            val targetImage = if (isOriginal) originalImage else themedImage
-                            val targetDrawable = if (isOriginal) info?.originalDrawable else info?.themedDrawable
-                            if (targetImage != null) {
-                                Box(
-                                    modifier = Modifier
-                                        .size(iconBaseSizeDp)
-                                        .graphicsLayer {
-                                            compositingStrategy = CompositingStrategy.Offscreen
-                                        }
-                                        .drawWithContent {
-                                            drawContent()
-                                            val tx = tiltXState.floatValue
-                                            val ty = tiltYState.floatValue
-                                            val factor = PaperStageTransform.tiltConvergenceFactor(liveZoom())
-                                            val mag = hypot(tx.toDouble(), ty.toDouble()).toFloat().coerceIn(0f, 1f)
-                                            val peakAlpha =
-                                                (if (isOriginal) 0.09f else 0.24f) * (0.12f + 0.88f * mag) * factor
-                                            if (peakAlpha > 0.005f && size.width > 0f && size.height > 0f) {
-                                                val cx = size.width * (0.5f - tx * 0.58f)
-                                                val cy = size.height * (0.42f - ty * 0.58f)
-                                                drawRect(
-                                                    brush = Brush.radialGradient(
-                                                        colors = listOf(
-                                                            Color.White.copy(alpha = peakAlpha),
-                                                            Color.White.copy(alpha = peakAlpha * 0.28f),
-                                                            Color.Transparent,
-                                                        ),
-                                                        center = Offset(cx, cy),
-                                                        radius = maxOf(size.width, size.height) * 0.92f,
-                                                    ),
-                                                    blendMode = BlendMode.SrcAtop,
-                                                )
-                                                val shadeAlpha = (if (isOriginal) 0.04f else 0.11f) * mag * factor
-                                                if (shadeAlpha > 0.004f) {
-                                                    val sx = size.width * (0.5f + tx * 0.62f)
-                                                    val sy = size.height * (0.5f + ty * 0.62f)
+                                val targetImage = if (isOriginal) originalImage else themedImage
+                                val targetDrawable = if (isOriginal) info?.originalDrawable else info?.themedDrawable
+                                if (targetImage != null) {
+                                    Box(
+                                        modifier = Modifier
+                                            .size(iconBaseSizeDp)
+                                            .graphicsLayer {
+                                                compositingStrategy = CompositingStrategy.Offscreen
+                                            }
+                                            .drawWithContent {
+                                                drawContent()
+                                                val tx = tiltXState.floatValue
+                                                val ty = tiltYState.floatValue
+                                                val factor = PaperStageTransform.tiltConvergenceFactor(liveZoom())
+                                                val mag = hypot(tx.toDouble(), ty.toDouble()).toFloat().coerceIn(0f, 1f)
+                                                val peakAlpha =
+                                                    (if (isOriginal) 0.09f else 0.24f) * (0.12f + 0.88f * mag) * factor
+                                                if (peakAlpha > 0.005f && size.width > 0f && size.height > 0f) {
+                                                    val cx = size.width * (0.5f - tx * 0.58f)
+                                                    val cy = size.height * (0.42f - ty * 0.58f)
                                                     drawRect(
                                                         brush = Brush.radialGradient(
                                                             colors = listOf(
-                                                                Color.Black.copy(alpha = shadeAlpha),
+                                                                Color.White.copy(alpha = peakAlpha),
+                                                                Color.White.copy(alpha = peakAlpha * 0.28f),
                                                                 Color.Transparent,
                                                             ),
-                                                            center = Offset(sx, sy),
-                                                            radius = maxOf(size.width, size.height) * 0.78f,
+                                                            center = Offset(cx, cy),
+                                                            radius = maxOf(size.width, size.height) * 0.92f,
                                                         ),
                                                         blendMode = BlendMode.SrcAtop,
                                                     )
+                                                    val shadeAlpha = (if (isOriginal) 0.04f else 0.11f) * mag * factor
+                                                    if (shadeAlpha > 0.004f) {
+                                                        val sx = size.width * (0.5f + tx * 0.62f)
+                                                        val sy = size.height * (0.5f + ty * 0.62f)
+                                                        drawRect(
+                                                            brush = Brush.radialGradient(
+                                                                colors = listOf(
+                                                                    Color.Black.copy(alpha = shadeAlpha),
+                                                                    Color.Transparent,
+                                                                ),
+                                                                center = Offset(sx, sy),
+                                                                radius = maxOf(size.width, size.height) * 0.78f,
+                                                            ),
+                                                            blendMode = BlendMode.SrcAtop,
+                                                        )
+                                                    }
                                                 }
+                                            },
+                                        contentAlignment = Alignment.Center,
+                                    ) {
+                                        Image(
+                                            bitmap = targetImage,
+                                            contentDescription = null,
+                                            contentScale = ContentScale.Fit,
+                                            modifier = Modifier.fillMaxSize(),
+                                        )
+                                    }
+                                } else {
+                                    AndroidView(
+                                        factory = { ImageView(it).apply { scaleType = ImageView.ScaleType.FIT_CENTER } },
+                                        modifier = Modifier.size(iconBaseSizeDp),
+                                        update = { view ->
+                                            if (view.tag !== targetDrawable) {
+                                                view.tag = targetDrawable
+                                                view.setImageDrawable(targetDrawable)
                                             }
                                         },
-                                    contentAlignment = Alignment.Center,
-                                ) {
-                                    Image(
-                                        bitmap = targetImage,
-                                        contentDescription = null,
-                                        contentScale = ContentScale.Fit,
-                                        modifier = Modifier.fillMaxSize(),
                                     )
                                 }
-                            } else {
-                                AndroidView(
-                                    factory = { ImageView(it).apply { scaleType = ImageView.ScaleType.FIT_CENTER } },
-                                    modifier = Modifier.size(iconBaseSizeDp),
-                                    update = { view ->
-                                        if (view.tag !== targetDrawable) {
-                                            view.tag = targetDrawable
-                                            view.setImageDrawable(targetDrawable)
-                                        }
-                                    },
-                                )
                             }
-                        }
                     }
 
                     val paperChipShape = remember { OblatumSquircleShape(10.dp) }
@@ -2078,8 +2212,12 @@ internal fun MiuixIconDetailDialog(
                     }
                     Row(
                         modifier = Modifier
-                            .align(Alignment.BottomEnd)
-                            .padding(end = 10.dp, bottom = 10.dp)
+                            .align(if (isPaperSheet) Alignment.TopEnd else Alignment.BottomEnd)
+                            .padding(
+                                end = 10.dp,
+                                top = if (isPaperSheet) 10.dp else 0.dp,
+                                bottom = if (isPaperSheet) 0.dp else 10.dp,
+                            )
                             .alpha(if (isInspecting) 0.65f else 1f)
                             .then(
                                 if (isPaperSheet) {
@@ -2137,56 +2275,48 @@ internal fun MiuixIconDetailDialog(
                 }
             }
 
-            // 3. Compact Centered Switcher (Proposal A: Plan C Laminated Rice-Paper dual chips in recessed cotton tray)
+            // 3. Compact Centered Switcher
             if (hasOriginal) {
-                val trayShape = remember(isPaperSheet) {
-                    if (isPaperSheet) OblatumSquircleShape(15.dp) else CircleShape
-                }
-                val trayBg = when {
-                    isPaperSheet && dark -> Color(0xFF171B23)
-                    isPaperSheet -> Color(0xFFE7EAF0)
-                    else -> colors.onSurface.copy(alpha = if (dark) 0.10f else 0.055f)
-                }
-                Row(
-                    modifier = Modifier
-                        .padding(top = 14.dp)
-                        .widthIn(min = 218.dp, max = 304.dp)
-                        .heightIn(min = 38.dp)
-                        .clip(trayShape)
-                        .background(trayBg)
-                        .then(
-                            if (isPaperSheet) {
-                                Modifier.drawWithCache {
-                                    val innerShadow = Brush.verticalGradient(
-                                        0f to Color.Black.copy(alpha = if (dark) 0.34f else 0.065f),
-                                        0.28f to Color.Transparent,
-                                    )
-                                    onDrawBehind {
-                                        drawRect(brush = innerShadow)
-                                    }
-                                }
-                            } else {
-                                Modifier
-                            },
+                if (isPaperSheet) {
+                    OblatumDetailXuanSegmentTray(
+                        themedDrawable = info.themedDrawable,
+                        originalDrawable = info.originalDrawable,
+                        themedLabel = appName,
+                        originalLabel = stringResource(BlueprintR.string.icon_preview_original_label),
+                        showingOriginal = showingOriginal,
+                        dark = dark,
+                        motionEnabled = motionEnabled,
+                        onSelectOriginal = { toOrig -> setDetailOriginalSide(toOrig) },
+                    )
+                } else {
+                    val trayShape = CircleShape
+                    val trayBg = colors.onSurface.copy(alpha = if (dark) 0.10f else 0.055f)
+                    Row(
+                        modifier = Modifier
+                            .padding(top = 14.dp)
+                            .widthIn(min = 218.dp, max = 304.dp)
+                            .heightIn(min = 38.dp)
+                            .clip(trayShape)
+                            .background(trayBg)
+                            .padding(3.5.dp),
+                        horizontalArrangement = Arrangement.spacedBy(4.dp),
+                        verticalAlignment = Alignment.CenterVertically,
+                    ) {
+                        TopPreviewSegment(
+                            drawable = info.themedDrawable,
+                            label = appName,
+                            selected = !showingOriginal,
+                            onClick = { showOriginal = false },
+                            modifier = Modifier.weight(1f),
                         )
-                        .padding(3.5.dp),
-                    horizontalArrangement = Arrangement.spacedBy(4.dp),
-                    verticalAlignment = Alignment.CenterVertically,
-                ) {
-                    TopPreviewSegment(
-                        drawable = info.themedDrawable,
-                        label = appName,
-                        selected = !showingOriginal,
-                        onClick = { showOriginal = false },
-                        modifier = Modifier.weight(1f),
-                    )
-                    TopPreviewSegment(
-                        drawable = info.originalDrawable,
-                        label = stringResource(BlueprintR.string.icon_preview_original_label),
-                        selected = showingOriginal,
-                        onClick = { showOriginal = true },
-                        modifier = Modifier.weight(1f),
-                    )
+                        TopPreviewSegment(
+                            drawable = info.originalDrawable,
+                            label = stringResource(BlueprintR.string.icon_preview_original_label),
+                            selected = showingOriginal,
+                            onClick = { showOriginal = true },
+                            modifier = Modifier.weight(1f),
+                        )
+                    }
                 }
             }
 
@@ -2279,6 +2409,286 @@ internal fun MiuixIconDetailDialog(
                             colors = ButtonDefaults.textButtonColorsPrimary(),
                         )
                     }
+                }
+            }
+        }
+    }
+}
+
+@Composable
+private fun OblatumDetailXuanSegmentTray(
+    themedDrawable: Drawable?,
+    originalDrawable: Drawable?,
+    themedLabel: String,
+    originalLabel: String,
+    showingOriginal: Boolean,
+    dark: Boolean,
+    motionEnabled: Boolean,
+    onSelectOriginal: (Boolean) -> Unit,
+) {
+    val context = LocalContext.current
+    val configuration = LocalConfiguration.current
+    val colors = MiuixTheme.colorScheme
+    val density = LocalDensity.current
+    val haptic = LocalHapticFeedback.current
+    val scope = rememberCoroutineScope()
+
+    val themedThumb = remember(themedDrawable, configuration) { themedDrawable?.detachedCopy(context.resources) }
+    val origThumb = remember(originalDrawable, configuration) { originalDrawable?.detachedCopy(context.resources) }
+    val trayShape = remember { OblatumSquircleShape(15.dp) }
+    val chipRadius = 11.dp
+    val chipShape = remember { OblatumSquircleShape(chipRadius) }
+    val trayBg = if (dark) Color(0xFF171B23) else Color(0xFFE7EAF0)
+    val baseFill = if (dark) OblatumPaperPalette.DarkPrimaryFill else colors.primary
+    val shadowTint = if (dark) OblatumPaperPalette.DarkVellumShadow else Color(0x32086C90)
+    val liftedFill = if (dark) Color(0x8A21242C) else Color(0x7AFBF9F4)
+    val liftedEdge = if (dark) Color(0x38CEDAF0) else Color(0xE0FFFFFF)
+    val liftedCore = if (dark) Color(0xC706090E) else Color(0x9EA8A092)
+    val pulpBrush = remember(density.density) {
+        ShaderBrush(OblatumPaperTextures.pulpMaskShader(PulpDensity.FINE, density.density))
+    }
+
+    val posAnim = remember { Animatable(if (showingOriginal) 1f else 0f) }
+    val liftAnim = remember { Animatable(0f) }
+    var isScrubbing by remember { mutableStateOf(false) }
+    val dragPosState = remember { mutableFloatStateOf(if (showingOriginal) 1f else 0f) }
+
+    val latestShowingOriginal by rememberUpdatedState(showingOriginal)
+    val latestMotionEnabled by rememberUpdatedState(motionEnabled)
+    val latestOnSelect by rememberUpdatedState(onSelectOriginal)
+
+    LaunchedEffect(showingOriginal, motionEnabled) {
+        if (!isScrubbing) {
+            val target = if (showingOriginal) 1f else 0f
+            dragPosState.floatValue = target
+            if (motionEnabled) {
+                posAnim.animateTo(target, OblatumMotionSpecs.TapCrisp)
+            } else {
+                posAnim.snapTo(target)
+            }
+        }
+    }
+
+    Box(
+        modifier = Modifier
+            .padding(top = 14.dp)
+            .widthIn(min = 218.dp, max = 304.dp)
+            .height(40.dp)
+            .clip(trayShape)
+            .background(trayBg)
+            .drawWithCache {
+                val innerShadow = Brush.verticalGradient(
+                    0f to Color.Black.copy(alpha = if (dark) 0.34f else 0.065f),
+                    0.28f to Color.Transparent,
+                )
+                onDrawBehind { drawRect(brush = innerShadow) }
+            }
+            .padding(3.5.dp),
+    ) {
+        BoxWithConstraints(modifier = Modifier.fillMaxSize()) {
+            val slotW = maxWidth / 2
+            val slotWPx = with(density) { slotW.toPx() }.coerceAtLeast(1f)
+            val slopPx = with(density) { 6.dp.toPx() }
+            val liftYPx = with(density) { 2.5.dp.toPx() }
+
+            Box(
+                modifier = Modifier
+                    .fillMaxSize()
+                    .pointerInput(slotWPx) {
+                        awaitEachGesture {
+                            val down = awaitFirstDown(requireUnconsumed = false)
+                            val startX = down.position.x
+                            val hitOrig = startX >= slotWPx
+                            var scrubbing = false
+                            var lastX = startX
+                            var lastT = down.uptimeMillis
+                            var velX = 0f
+
+                            var holdJob: Job? = if (latestMotionEnabled) {
+                                scope.launch {
+                                    delay(130L)
+                                    dragPosState.floatValue = posAnim.value
+                                    scrubbing = true
+                                    isScrubbing = true
+                                    haptic.performHapticFeedback(HapticFeedbackType.TextHandleMove)
+                                    liftAnim.animateTo(1f, OblatumMotionSpecs.XuanLift)
+                                }
+                            } else {
+                                null
+                            }
+
+                            try {
+                                while (true) {
+                                    val event = awaitPointerEvent()
+                                    val change = event.changes.firstOrNull { it.id == down.id } ?: break
+                                    if (!change.pressed) {
+                                        holdJob?.cancel()
+                                        if (scrubbing) {
+                                            val curPos = dragPosState.floatValue
+                                            val toOrig = curPos >= 0.5f
+                                            scope.launch {
+                                                posAnim.snapTo(curPos)
+                                                isScrubbing = false
+                                                launch { liftAnim.animateTo(0f, OblatumMotionSpecs.XuanLift) }
+                                                posAnim.animateTo(
+                                                    if (toOrig) 1f else 0f,
+                                                    OblatumMotionSpecs.TapCrisp,
+                                                )
+                                            }
+                                            latestOnSelect(toOrig)
+                                        } else {
+                                            haptic.performHapticFeedback(HapticFeedbackType.TextHandleMove)
+                                            latestOnSelect(hitOrig)
+                                        }
+                                        break
+                                    }
+                                    val dx = change.position.x - startX
+                                    if (!scrubbing && latestMotionEnabled && abs(dx) > slopPx) {
+                                        holdJob?.cancel()
+                                        dragPosState.floatValue = posAnim.value
+                                        scrubbing = true
+                                        isScrubbing = true
+                                        haptic.performHapticFeedback(HapticFeedbackType.TextHandleMove)
+                                        scope.launch { liftAnim.animateTo(1f, OblatumMotionSpecs.XuanLift) }
+                                    }
+                                    if (scrubbing) {
+                                        change.consume()
+                                        val now = change.uptimeMillis
+                                        val dt = ((now - lastT) / 1000f).coerceAtLeast(0.004f)
+                                        velX = 0.65f * velX + 0.35f * ((change.position.x - lastX) / dt)
+                                        lastX = change.position.x
+                                        lastT = now
+                                        val raw = ((change.position.x / slotWPx) - 0.5f).coerceIn(0f, 1f)
+                                        dragPosState.floatValue = raw
+                                    }
+                                }
+                            } finally {
+                                holdJob?.cancel()
+                                if (scrubbing && isScrubbing) {
+                                    val curPos = dragPosState.floatValue
+                                    scope.launch {
+                                        posAnim.snapTo(curPos)
+                                        isScrubbing = false
+                                        launch { liftAnim.animateTo(0f, OblatumMotionSpecs.XuanLift) }
+                                        posAnim.animateTo(
+                                            if (latestShowingOriginal) 1f else 0f,
+                                            OblatumMotionSpecs.TapCrisp,
+                                        )
+                                    }
+                                }
+                            }
+                        }
+                    },
+            ) {
+                // Rest solid laminated cotton pill (behind labels)
+                Box(
+                    modifier = Modifier
+                        .graphicsLayer {
+                            val livePos = if (isScrubbing) dragPosState.floatValue else posAnim.value
+                            translationX = livePos * slotWPx
+                            val l = if (motionEnabled) liftAnim.value else 0f
+                            alpha = (1f - l * 1.45f).coerceIn(0f, 1f)
+                        }
+                        .width(slotW)
+                        .fillMaxHeight()
+                        .shadow(
+                            elevation = 2.5.dp,
+                            shape = chipShape,
+                            clip = false,
+                            ambientColor = shadowTint,
+                            spotColor = shadowTint,
+                        )
+                        .clip(chipShape)
+                        .oblatumLaminatedChipBackground(
+                            cornerRadius = chipRadius,
+                            selected = true,
+                            baseFill = baseFill,
+                            dark = dark,
+                        ),
+                )
+
+                // Middle layer: segment labels & tiny icon previews
+                Row(
+                    modifier = Modifier.fillMaxSize(),
+                    verticalAlignment = Alignment.CenterVertically,
+                ) {
+                    listOf(
+                        Triple(themedThumb, themedLabel, !showingOriginal),
+                        Triple(origThumb, originalLabel, showingOriginal),
+                    ).forEach { (thumb, lbl, selected) ->
+                        val textColor = when {
+                            selected && dark -> OblatumPaperPalette.DarkOnAccent
+                            selected -> Color.White
+                            else -> colors.onSurfaceSecondary
+                        }
+                        Row(
+                            modifier = Modifier
+                                .weight(1f)
+                                .fillMaxHeight()
+                                .padding(horizontal = 10.dp),
+                            horizontalArrangement = Arrangement.spacedBy(6.dp, Alignment.CenterHorizontally),
+                            verticalAlignment = Alignment.CenterVertically,
+                        ) {
+                            if (thumb != null) {
+                                AndroidView(
+                                    factory = { ImageView(it).apply { scaleType = ImageView.ScaleType.FIT_CENTER } },
+                                    modifier = Modifier
+                                        .size(18.dp)
+                                        .clip(RoundedCornerShape(4.5.dp)),
+                                    update = { view ->
+                                        if (view.tag !== thumb) {
+                                            view.tag = thumb
+                                            view.setImageDrawable(thumb)
+                                        }
+                                    },
+                                )
+                            }
+                            Text(
+                                text = lbl,
+                                style = MiuixTheme.textStyles.footnote2,
+                                fontWeight = if (selected) FontWeight.SemiBold else FontWeight.Medium,
+                                color = textColor,
+                                maxLines = 1,
+                                overflow = TextOverflow.Ellipsis,
+                            )
+                        }
+                    }
+                }
+
+                // Top layer (scrub/hold ONLY): zero-backdrop translucent Xuan fiber capsule!
+                if (motionEnabled) {
+                    Box(
+                        modifier = Modifier
+                            .graphicsLayer {
+                                val l = liftAnim.value.coerceIn(0f, 1f)
+                                val livePos = if (isScrubbing) dragPosState.floatValue else posAnim.value
+                                translationX = livePos * slotWPx
+                                translationY = -l * liftYPx
+                                scaleX = 1f + l * 0.07f
+                                scaleY = 1f + l * 0.14f
+                                alpha = (l * 1.25f).coerceIn(0f, 1f)
+                            }
+                            .width(slotW)
+                            .fillMaxHeight()
+                            .clip(chipShape)
+                            .drawWithCache {
+                                val strokePx = 1.2.dp.toPx()
+                                val rPx = chipRadius.toPx()
+                                val edgePath = buildOblatumPath(size.width, size.height, rPx, false, insetPx = strokePx * 0.5f)
+                                onDrawBehind {
+                                    drawRect(color = liftedFill)
+                                    drawRect(brush = pulpBrush, alpha = if (dark) 0.14f else 0.20f)
+                                    drawCutPaperEdge(
+                                        path = edgePath,
+                                        cornerRadiusPx = rPx,
+                                        topColor = liftedEdge,
+                                        sideColor = liftedEdge.copy(alpha = if (dark) 0.12f else 0.45f),
+                                        bottomColor = liftedCore,
+                                        strokeWidthPx = strokePx,
+                                    )
+                                }
+                            },
+                    )
                 }
             }
         }
