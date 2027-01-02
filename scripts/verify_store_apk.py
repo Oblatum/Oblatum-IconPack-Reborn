@@ -62,13 +62,27 @@ def check_dex(apk: Path) -> list[str]:
     return errors
 
 
+def check_changelog_assets(apk: Path) -> list[str]:
+    errors: list[str] = []
+    with zipfile.ZipFile(apk, "r") as zf:
+        for name in sorted(zf.namelist()):
+            lower = name.lower()
+            if lower.startswith("assets/changelog/") and "donate" in lower:
+                errors.append(f"forbidden static donate banner in changelog assets: {name}")
+    return errors
+
+
 def main() -> int:
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--tools", type=Path, required=True, help="Android SDK build-tools directory")
     parser.add_argument("apk", type=Path, help="Store-channel APK to verify")
     args = parser.parse_args()
 
-    errors = check_permissions(args.apk, args.tools) + check_dex(args.apk)
+    errors = (
+        check_permissions(args.apk, args.tools)
+        + check_dex(args.apk)
+        + check_changelog_assets(args.apk)
+    )
     if errors:
         for err in errors:
             print(f"FAIL [{args.apk.name}]: {err}", file=sys.stderr)

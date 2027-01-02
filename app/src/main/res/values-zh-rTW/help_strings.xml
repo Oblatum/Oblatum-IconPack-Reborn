@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- 分組標題 -->
+    <string name="oblatum_faq_section_install">安裝與套用</string>
+    <string name="oblatum_faq_section_system">系統圖示與重新整理</string>
+    <string name="oblatum_faq_section_display">顯示與適配申請</string>
+    <string name="oblatum_faq_section_privacy">外觀、隱私與權限</string>
+
+    <!-- 展開態輕膠囊動作 -->
+    <string name="oblatum_faq_action_open_apply">前往「套用」頁</string>
+    <string name="oblatum_faq_action_open_system_styles">開啟「系統圖示」</string>
+    <string name="oblatum_faq_action_open_request">前往「申請」頁</string>
+    <string name="oblatum_faq_action_open_privacy">檢視隱私保護政策</string>
+    <string name="oblatum_faq_action_open_settings">開啟「設定」</string>
+
+    <!-- 1. 各品牌套用方式 -->
+    <string name="oblatum_faq_apply_pack_q">各品牌手機如何套用糯米紙圖示包？</string>
+    <string name="oblatum_faq_apply_pack_a">能否直接套用取決於手機內建桌面是否支援第三方圖示包：\n• OPPO / 一加 / realme（ColorOS / OxygenOS）：系統桌面原生支援。可在本應用底部「套用」頁跳轉，或返回桌面雙指捏合 →「圖示」→ 選用「糯米紙」。\n• vivo / iQOO（OriginOS）：系統桌面原生支援。返回桌面雙指捏合 →「變形器 → 圖示風格」（或系統設定 → 桌面設定 → 圖示風格）→ 選用「糯米紙」。\n• 小米 / Redmi（HyperOS / MIUI）：系統桌面暫未原生開放第三方圖示包，可搭配第三方桌面，或前往底部「套用」頁檢視系統適配方案（如 HyperChanger、全域圖示包）；官方主題商店適配正在計畫中。\n• 三星（One UI）：可透過三星 Good Lock 中的 Theme Park 套用，或搭配第三方桌面。\n• 華為 / 榮耀 / Pixel 及其他機型：系統預設桌面暫不支援直接載入圖示包，請安裝 Nova、Lawnchair、Niagara、Smart 等第三方桌面後，在「套用」頁或對應桌面設定中啟用。</string>
+    <string name="oblatum_faq_apply_pack_kw">怎麼用 使用 啟用 開啟 桌面 啟動器 換不了 換不掉 小米 紅米 澎湃 hyperos miui hyperchanger 全域圖示包 gip oppo 一加 realme coloros oxygenos vivo iqoo originos 三星 one ui good lock theme park 華為 榮耀 鴻蒙 pixel nova lawnchair niagara smart 主題商店</string>
+
+    <!-- 2. 能否解除安裝或凍結 -->
+    <string name="oblatum_faq_keep_installed_q">套用圖示包後，可以解除安裝或凍結糯米紙嗎？</string>
+    <string name="oblatum_faq_keep_installed_a">請勿解除安裝或凍結。絕大多數桌面會在執行時直接讀取圖示包內的圖片資源；一旦解除安裝、停用或凍結，重新啟動手機或重新整理桌面後圖示就會恢復預設。\n日常可正常滑掉背景，糯米紙不會常駐背景或額外耗電，留在手機中即可。若未解除安裝卻自動還原，通常是系統更新、主題商店重設或試用主題到期所致，重新套用一次糯米紙即可。</string>
+    <string name="oblatum_faq_keep_installed_kw">解除安裝 卸載 刪除 凍結 停用 恢復預設 還原 重開機 重啟 消失 背景 耗電 滑掉 清理 主題重設</string>
+
+    <!-- 3. 單圖示替換與備選 -->
+    <string name="oblatum_faq_single_icon_edit_q">如何單獨替換某個圖示，或使用備選圖示？</string>
+    <string name="oblatum_faq_single_icon_edit_a">若您使用的桌面支援單圖示編輯（如 Nova、Lawnchair、Niagara、Smart 等多數第三方桌面）：在桌面長按目標圖示 → 編輯 → 點擊圖示縮圖 → 選擇「糯米紙」，即可搜尋並替換為任意備選圖示。\n部分手機內建系統桌面暫不支援單獨替換單個圖示，此類情況可透過「系統圖示」頁整套切換系統風格，或在「申請」頁回饋未匹配的應用程式。</string>
+    <string name="oblatum_faq_single_icon_edit_kw">單換 單獨改 單獨換 替換 備選 樣式 長按 編輯 換圖示 手動挑</string>
+
+    <!-- 4. 系統圖示範圍、短暫關閉排隊與升級自動恢復 -->
+    <string name="oblatum_faq_system_icons_scope_q">「系統圖示」切換能改哪些應用？更新後會重設嗎？</string>
+    <string name="oblatum_faq_system_icons_scope_a">在主頁或「圖示」頁進入「系統圖示」，可將任意品牌手機的內建系統應用程式（電話、訊息、相機、相簿、時鐘、日曆、設定等）統一切換為通用、小米、OPPO、一加、錘子、三星、vivo、iOS 等多套風格。\n• 不影響獨立應用：從應用商店跨品牌下載的獨立應用程式會保留各自專屬圖示，不會被誤改。\n• 切換過程說明：套用資源時系統可能會短暫關閉糯米紙，屬正常流程；短時間內連續切換可能觸發約半分鐘的預約等待。\n• 升級後自動恢復：覆蓋更新糯米紙會重設附加風格資源，建議保持開啟「升級後自動恢復」，更新後開啟應用會提示一鍵恢復上次所選風格。</string>
+    <string name="oblatum_faq_system_icons_scope_kw">系統圖示 系統風格 品牌風格 分包 跨品牌 閃退 關閉 排隊 預約 等待 升級 更新 重設 變回通用 自動恢復 錘子 ios</string>
+
+    <!-- 5. 切換或更新後桌面沒變化 -->
+    <string name="oblatum_faq_oem_refresh_q">切換系統圖示或更新版本後，桌面圖示沒有變化怎麼辦？</string>
+    <string name="oblatum_faq_oem_refresh_a">系統桌面通常不會自動清除舊圖示快取，需手動重新套用一次以重新整理（也可在「系統圖示」頁點擊「重新整理桌面圖示」直達對應頁面）：\n• 小米 / Redmi（HyperOS / MIUI）：前往 HyperChanger、全域圖示包等目前使用的圖示套用工具，重新套用一次糯米紙。\n• OPPO / 一加 / realme（ColorOS）：返回桌面雙指捏合 →「圖示」，先切換其他風格並點選套用，再選回糯米紙並套用。\n• vivo / iQOO（OriginOS）：返回桌面雙指捏合 →「變形器 → 圖示風格」（或系統設定 → 桌面設定 → 圖示風格），先切回預設並點選套用，再選回糯米紙。\n• 第三方桌面：在對應桌面設定中重新選擇一次糯米紙，或清理桌面圖示快取即可。</string>
+    <string name="oblatum_faq_oem_refresh_kw">沒變化 沒生效 不變 沒更新 舊圖示 快取 重新整理 刷新 換不掉 小米 紅米 澎湃 hyperos miui hyperchanger 全域圖示包 gip oppo 一加 realme coloros vivo iqoo originos</string>
+
+    <!-- 6. 圖庫能搜到但未自動換 -->
+    <string name="oblatum_faq_icon_not_applied_q">圖示庫裡能搜到某個應用，為什麼桌面上沒有自動替換？</string>
+    <string name="oblatum_faq_icon_not_applied_a">常見原因有三種：\n1. 套件名或啟動項不同：應用的地區版 / 國際版 / 通路版、應用分身，或更新改版後的啟動入口與圖示庫收錄不一致。\n2. 屬於系統圖示或備選樣式：內建系統應用需在「系統圖示」頁切換對應風格，備選圖示需手動單換。\n3. 桌面快取未更新：可先按上方重新整理步驟重新套用一次圖示包。\n如桌面支援單圖示編輯，可長按該圖示手動挑選；同時建議前往「申請」頁勾選提交，以便依您本機的真實啟動項補齊適配。</string>
+    <string name="oblatum_faq_icon_not_applied_kw">有圖示 沒換上 未生效 不自動替換 沒適配 分身 雙開 通路版 國際版 元件 套件名 匹配詳情</string>
+
+    <!-- 7. 未適配遮罩、裁剪與模糊 -->
+    <string name="oblatum_faq_mask_crop_blur_q">未適配圖示風格不統一，或圖示被裁剪 / 模糊怎麼辦？</string>
+    <string name="oblatum_faq_mask_crop_blur_a">• 未適配圖示：糯米紙內建了紙質底板與紙紋遮罩，支援遮罩協定的桌面會自動統一未適配應用質感；部分內建系統桌面不支援第三方遮罩，未適配圖示會保持原樣，歡迎到「申請」頁提交。\n• 不規則輪廓被裁成圓 / 方：糯米紙採用手工不規則輪廓，若被強行套框或裁剪，請在桌面設定中關閉「圖示規範化 / 統一形狀」，或將圖示形狀設為「跟隨圖示包 / 原始形狀」。\n• 顯示模糊或偏小：圖示均以高解析度光學規格匯出，模糊通常來自桌面舊快取或縮放設定，重新套用圖示包或調整桌面圖示大小即可。</string>
+    <string name="oblatum_faq_mask_crop_blur_kw">失真 模糊 發虛 裁剪 裁切 圓角 方形 形狀 套框 遮罩 未適配 大小不一 規範化 醜 鋸齒</string>
+
+    <!-- 8. 動態日曆與時鐘 -->
+    <string name="oblatum_faq_dynamic_icons_q">動態日曆與動態時鐘為什麼不會隨時間變化？</string>
+    <string name="oblatum_faq_dynamic_icons_a">糯米紙為通用及多套系統風格內建了 31 天動態日曆與動態時鐘，但是否即時變動取決於所用桌面是否支援對應動態圖示協定（Nova、Lawnchair 等多數第三方桌面通常可用，部分內建系統桌面僅顯示靜態圖示）。\n• vivo / iQOO（OriginOS）說明：因 OriginOS 桌面暫不相容第三方動態時鐘圖層且會裁切指標，糯米紙已為 vivo 時鐘專門採用清晰完整的靜態版圖示，屬正常相容設計。</string>
+    <string name="oblatum_faq_dynamic_icons_kw">日曆 日期不對 不動 時鐘 時間不對 指標 靜態時鐘 originos vivo iqoo 動態圖示</string>
+
+    <!-- 9. 缺圖申請、免費與 7 天冷卻 -->
+    <string name="oblatum_faq_request_icons_q">如何申請未適配的圖示？免費嗎？多久可以申請一次？</string>
+    <string name="oblatum_faq_request_icons_a">開啟底部「申請」頁，應用會自動列出本機未適配的應用程式並顯示「本機適配度」。勾選需要適配的應用後點擊送出按鈕即可（優先透過申請介面提交，也可回退由本機郵件用戶端寄送至 %1$s）。\n• 申請規則：單次勾選數量不限，為便於整理排程，每 7 天可提交一次。\n• 完全免費與套件名庫協助：糯米紙完全免費，日常申請會依熱門程度與排程陸續精繪；如需協助補充應用套件名與啟動項資料庫，可使用「申請」頁底部的 App Tracker。</string>
+    <string name="oblatum_faq_request_icons_kw">缺圖 申請不了 投稿 冷卻 限制 幾天 7天 收費 免費 付費 買 價格 郵件 app tracker</string>
+
+    <!-- 10. 安裝應用權限專項解釋 -->
+    <string name="oblatum_faq_install_permission_q">切換「系統圖示」為什麼要申請「安裝應用程式」權限？安全嗎？</string>
+    <string name="oblatum_faq_install_permission_a">安全，且預設不會申請。僅當您主動在「系統圖示」頁切換需要替換資源的風格時，頁面會先彈窗說明，再由您手動前往系統設定開啟授權。\n• 該權限僅用於為糯米紙自身安裝隨包內建、同簽章的系統圖示資源分包，不會聯網下載，也不會安裝任何其他第三方應用程式。\n• 如不需要切換系統圖示，完全可以拒絕授權；已授權也可隨時在系統設定中撤銷，不影響圖示包其他功能使用。</string>
+    <string name="oblatum_faq_install_permission_kw">安裝應用 安裝未知應用 未知來源 權限 安全 病毒 報毒 風險 惡意 彈窗 授權 撤銷 request_install_packages</string>
+
+    <!-- 11. 隱私與權限總覽 -->
+    <string name="oblatum_faq_privacy_permissions_q">糯米紙會申請哪些權限？為什麼不申請儲存空間權限？會上傳應用清單嗎？</string>
+    <string name="oblatum_faq_privacy_permissions_a">• 無儲存與敏感權限：本應用已移除外部儲存空間讀寫權限，不申請相簿、聯絡人、定位、相機、簡訊、錄音或電話權限。\n• 本機應用清單僅本機處理：僅在您同意《隱私保護政策》後於本機讀取已安裝應用與桌面資訊，用於統計「本機適配度」、支援「套用」跳轉與產生「申請」清單，絕不自動上傳；僅在您主動提交缺圖申請時，才傳送所選應用的套件名、元件名與圖示。\n• 網路與常規功能能力：聯網僅在您主動提交缺圖申請、瀏覽「桌布」頁、檢視未安裝應用的「原版」圖示預覽或開啟主動點擊的外連時使用；設定桌布與系統基礎任務能力僅在對應功能觸發時按需使用，絕無背景常駐、偷跑蒐集或廣告推播。</string>
+    <string name="oblatum_faq_privacy_permissions_kw">隱私 隱私政策 權限 儲存權限 儲存空間 檔案權限 讀寫 照片 相簿 網路 聯網 蒐集 上傳 資料 資訊安全 桌布 應用清單</string>
+
+    <!-- 12. 介面風格與預覽桌布 -->
+    <string name="oblatum_faq_appearance_preview_wallpaper_q">如何切換介面風格，或更換主頁的預覽桌布？</string>
+    <string name="oblatum_faq_appearance_preview_wallpaper_a">• 切換介面風格：點擊主頁右上角選單 →「設定 → 介面風格」，可在糯米紙藝（預設）、HyperOS 與 Material 三套介面間隨時切換；在「糯米紙藝」模式下還可調整浮空宣紙質感與深色模式純黑畫布。\n• 更換預覽桌布：Android 13 及以上系統禁止第三方應用直接讀取桌面桌布原圖，無法讀取時主頁會展示糯米紙預設桌布。您可以在「設定 → 預覽桌布」透過系統照片選擇器手動選取單張圖片用於預覽（無需儲存權限，僅存於應用私有目錄），也可隨時「恢復跟隨桌面」。</string>
+    <string name="oblatum_faq_appearance_preview_wallpaper_kw">介面 風格 主題 面板 糯米紙藝 hyperos material 宣紙 純黑 oled 深色 暗黑 桌布 預覽桌布 背景 換桌布 照片選擇器 android 13</string>
+</resources>

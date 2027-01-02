@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- v4.0.0-beta2 -->
+    <string name="cl_400b2_summary">591 new icons · 3 system suites</string>
+
+    <string name="cl_400b2_sec_showcase">New Icon Highlights · 2,388 Total</string>
+    <string name="cl_400b2_cap_showcase">662 newly adapted apps · Browse all 667 icons below</string>
+
+    <string name="cl_400b2_sec_systems">Smartisan, vivo &amp; iOS Suites</string>
+    <string name="cl_400b2_cap_systems">Switch in System Icons · Dynamic calendar &amp; clock</string>
+
+    <string name="cl_400b2_sec_redesign">Redesigned Before &amp; After</string>
+    <string name="cl_400b2_cap_redesign">True 1:1 pairs: die-cut contours, inversion &amp; redesigns</string>
+
+    <string name="cl_400b2_sec_craft">Paper Craft &amp; Contours</string>
+    <string name="cl_400b2_cap_craft">1 Smooth corners · 2 Calibrated margins · 3 Light &amp; frost</string>
+
+    <string name="cl_400b2_sec_experience">App Experience</string>
+    <string name="cl_400b2_exp_refresh_title">Launcher Refresh</string>
+    <string name="cl_400b2_exp_refresh_text">Prompts for Xiaomi, OPPO &amp; vivo; fixed Xiaomi cancel bug</string>
+    <string name="cl_400b2_exp_help_title">Redesigned Help</string>
+    <string name="cl_400b2_exp_help_text">12 FAQs with keyword search and direct shortcuts</string>
+    <string name="cl_400b2_exp_community_title">Community &amp; Support</string>
+    <string name="cl_400b2_exp_community_text">Added community links and WeChat / Alipay donation on Home</string>
+
+    <string name="cl_400b2_sec_polish">Polish &amp; Fixes</string>
+    <string name="cl_400b2_polish_1">Smoother icon sheet transitions and back gestures</string>
+    <string name="cl_400b2_polish_2">Refined bottom bar response and top blur smoothness</string>
+    <string name="cl_400b2_polish_3">Added an anti-clip system clock tailored for vivo OriginOS</string>
+    <string name="cl_400b2_polish_4">Fixed delayed status updates after switching suites</string>
+
+    <!-- v4.0.0-beta1 -->
+    <string name="cl_400b1_summary">New paper style, 1,797 icons &amp; 3 themes</string>
+    <string name="cl_400b1_lead">Rebuilt from icon craft to app interface around Oblatum 4.0’s translucent cut-paper aesthetic.</string>
+
+    <string name="cl_400b1_sec_icons">Craft &amp; Library</string>
+    <string name="cl_400b1_icons_paper_title">Cut-Paper Material</string>
+    <string name="cl_400b1_icons_paper_text">Unified corner geometry and layered paper lighting with frosted solid bases, growing to 1,797 icons with 936 added or refreshed.</string>
+    <string name="cl_400b1_icons_mask_title">Redesigned Icon Mask</string>
+    <string name="cl_400b1_icons_mask_text">Unadapted icons now receive a matching paper backing and subtle grain so your home screen stays cohesive.</string>
+
+    <string name="cl_400b1_sec_systems">System Icons &amp; Dynamic Support</string>
+    <string name="cl_400b1_systems_text">Switch between Xiaomi, OPPO, Samsung, and other OEM styles, with dynamic clocks and upgraded 31-day dynamic calendars.</string>
+
+    <string name="cl_400b1_sec_app">Interface &amp; Browsing</string>
+    <string name="cl_400b1_app_themes_title">Three App Styles</string>
+    <string name="cl_400b1_app_themes_text">Introduces the default Oblatum Paper style alongside switchable HyperOS and Material 3 themes in Settings.</string>
+    <string name="cl_400b1_app_preview_title">Preview &amp; Search</string>
+    <string name="cl_400b1_app_preview_text">Large previews support tilt and pinch-to-zoom, paired with device coverage tracking and improved search.</string>
+
+    <!-- v3.0.25.8.2 -->
+    <string name="cl_3025_summary">6 new and updated app icons</string>
+    <string name="cl_3025_item_1">Added and updated icons for CCPlay, 4399 Game Box, Kazumi, SuperImage, X Icon Changer, and F-Droid.</string>
+</resources>

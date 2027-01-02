@@ -45,9 +45,9 @@
     <string name="oblatum_icp_title">ICP Filing</string>
     <string name="oblatum_icp_number" translatable="false">蜀ICP备2024061249号-2A</string>
     <string name="oblatum_help_search_hint">Search help topics</string>
-    <string name="oblatum_help_no_results">No matching questions</string>
+    <string name="oblatum_help_no_results">No matching questions. Try different keywords or reach out below.</string>
     <string name="oblatum_help_support_section">Need more help</string>
-    <string name="oblatum_help_email_title">Send email</string>
+    <string name="oblatum_help_email_title">Send feedback email</string>
     <string name="oblatum_open_source_title">Open source libraries</string>
     <string name="oblatum_open_source_summary">Built with Blueprint, Frames, and MIUIX</string>
     <string name="oblatum_changelog_empty">No changelog entries yet</string>

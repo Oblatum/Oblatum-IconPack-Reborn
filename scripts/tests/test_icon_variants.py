@@ -84,21 +84,59 @@ class IconMappingsTest(unittest.TestCase):
 
     def test_each_layer_replaces_the_whole_previous_system(self):
         self.assertEqual(
-            {"standard", "miui", "coloros", "coloros_alt", "oneplus", "smartisan", "samsung", "vivo"},
+            {"standard", "miui", "coloros", "coloros_alt", "oneplus", "smartisan", "samsung", "vivo", "ios"},
             set(self.profiles),
         )
         defaults = self.profiles["standard"]
         self.assertEqual("browser", defaults["ob_slot_browser"])
         self.assertEqual("miui_browser", self.profiles["miui"]["ob_slot_browser"])
+        self.assertEqual("ios_browser", self.profiles["ios"]["ob_slot_browser"])
+        self.assertEqual("ios_calendar_d27", self.profiles["ios"]["ob_slot_calendar_d27"])
         self.assertEqual("clock", self.profiles["oneplus"]["ob_slot_clock"])
         self.assertEqual("smartisan_clock", self.profiles["smartisan"]["ob_slot_clock"])
         self.assertEqual("miui_clock", self.profiles["miui"]["ob_slot_clock"])
+        self.assertEqual("clock_static", self.profiles["standard"]["ob_slot_clock_static"])
+        self.assertEqual("clock_static", self.profiles["oneplus"]["ob_slot_clock_static"])
+        self.assertEqual("vivo_clock_static", self.profiles["vivo"]["ob_slot_clock_static"])
+        self.assertEqual("miui_clock_static", self.profiles["miui"]["ob_slot_clock_static"])
+        self.assertEqual("oppo_clock_static", self.profiles["coloros"]["ob_slot_clock_static"])
+        self.assertEqual("oppo_clock_alt_static", self.profiles["coloros_alt"]["ob_slot_clock_static"])
+        self.assertEqual("smartisan_clock_static", self.profiles["smartisan"]["ob_slot_clock_static"])
+        self.assertEqual("samsung_clock_static", self.profiles["samsung"]["ob_slot_clock_static"])
+        self.assertEqual("ios_clock_static", self.profiles["ios"]["ob_slot_clock_static"])
 
         # Every selectable system must completely cover every alias so switching overwrites prior systems.
         for first in self.profiles.values():
             for second in self.profiles.values():
                 self.assertEqual(set(defaults), set(first))
                 self.assertEqual(second, {**first, **second})
+
+    def test_bbk_clock_uses_static_single_png_while_other_clocks_stay_dynamic(self):
+        self.assertEqual(
+            "ob_slot_clock_static",
+            self.components["com.android.BBKClock/com.android.BBKClock.Timer"]["alias"],
+        )
+        self.assertEqual(
+            "ob_slot_clock",
+            self.components["com.android.deskclock/com.android.deskclock.DeskClock"]["alias"],
+        )
+        for profile, targets in self.profiles.items():
+            target = targets["ob_slot_clock_static"]
+            self.assertTrue(
+                (variants.RES / "drawable-nodpi" / f"{target}.png").is_file(),
+                f"{profile} -> {target} must be a static PNG",
+            )
+            self.assertFalse(
+                (variants.RES / "drawable" / f"{target}.xml").is_file(),
+                f"{profile} -> {target} must not be a layer-list XML",
+            )
+        dynamic_drawables = {
+            n.get("drawable")
+            for n in ET.fromstring(self.result).iter("dynamic-clock")
+        }
+        self.assertIn("ob_slot_clock", dynamic_drawables)
+        self.assertNotIn("ob_slot_clock_static", dynamic_drawables)
+        self.assertNotIn("clock_static", dynamic_drawables)
 
     def test_unknown_or_special_mapping_stops_generation(self):
         sample_key = next(iter(self.components))
@@ -117,7 +155,7 @@ class IconMappingsTest(unittest.TestCase):
             variants.mapped_filter(self.source, unreviewed)
 
     def test_previews_are_originals_and_at_most_nine(self):
-        self.assertEqual(12, len(self.systems))
+        self.assertEqual(13, len(self.systems))
         picker_names = {n.get("drawable") for n in ET.parse(variants.RES / "xml/drawable.xml").iter("item")}
 
         def has_drawable(name):

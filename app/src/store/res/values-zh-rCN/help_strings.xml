@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- store 渠道原子覆写：小米应用与刷新改为中性表述，并同步净化隐藏检索词 -->
+    <string name="oblatum_faq_apply_pack_a">能否直接应用取决于手机自带桌面是否支持第三方图标包：\n• OPPO / 一加 / realme（ColorOS / OxygenOS）：系统桌面原生支持。可在本应用底部「应用」页跳转，或返回桌面双指捏合 →「图标」→ 选用「糯米纸」。\n• vivo / iQOO（OriginOS）：系统桌面原生支持。返回桌面双指捏合 →「变形器 → 图标风格」（或系统设置 → 桌面设置 → 图标风格）→ 选用「糯米纸」。\n• 小米 / Redmi（HyperOS / MIUI）：系统默认桌面暂未原生开放第三方图标包，可配合第三方桌面使用；官方主题商店适配正在计划中。\n• 三星（One UI）：可通过三星 Good Lock 中的 Theme Park 应用，或配合第三方桌面。\n• 华为 / 荣耀 / Pixel 及其他机型：系统默认桌面暂不支持直接加载图标包，请安装 Nova、Lawnchair、Niagara、Smart 等第三方桌面后，在「应用」页或对应桌面设置中启用。</string>
+    <string name="oblatum_faq_apply_pack_kw">怎么用 使用 启用 开启 桌面 启动器 换不了 换不掉 小米 红米 澎湃 hyperos miui oppo 一加 realme coloros oxygenos vivo iqoo originos 三星 one ui good lock theme park 华为 荣耀 鸿蒙 pixel nova lawnchair niagara smart 主题商店</string>
+
+    <string name="oblatum_faq_oem_refresh_a">系统桌面通常不会自动清除旧图标缓存，需手动重新应用一次以刷新（也可在「系统图标」页点击「刷新桌面图标」直达对应页面）：\n• OPPO / 一加 / realme（ColorOS）：返回桌面双指捏合 →「图标」，先切换到其他风格并点应用，再选回糯米纸并应用。\n• vivo / iQOO（OriginOS）：返回桌面双指捏合 →「变形器 → 图标风格」（或系统设置 → 桌面设置 → 图标风格），先切回默认并点应用，再选回糯米纸。\n• 小米 / Redmi 及第三方桌面：在当前使用的桌面或图标设置中重新选择一次糯米纸，或清理桌面图标缓存即可。</string>
+    <string name="oblatum_faq_oem_refresh_kw">没变化 没生效 不变 没更新 旧图标 缓存 刷新 换不掉 不刷新 小米 红米 澎湃 hyperos miui oppo 一加 realme coloros vivo iqoo originos</string>
+</resources>

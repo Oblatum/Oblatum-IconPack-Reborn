@@ -27,7 +27,7 @@ jobs:
       - uses: actions/checkout@v4
         with:
           repository: Oblatum/Blueprint
-          ref: ${{ vars.OBLATUM_BLUEPRINT_REF || '17ea4c4bdf0e1286057fb4dcf6cdb9e3b5e7fe45' }}
+          ref: ${{ vars.OBLATUM_BLUEPRINT_REF || 'c8a91727dd74630b1c5aad2802c7062dc0e4121e' }}
           path: Blueprint
           persist-credentials: false
 
@@ -52,6 +52,11 @@ jobs:
           fi
           yes | "$SDKMANAGER" --sdk_root="$SDK_ROOT" --licenses >/dev/null || true
           "$SDKMANAGER" --sdk_root="$SDK_ROOT" 'platforms;android-37.0' 'platforms;android-37.2' 'build-tools;37.0.0'
+
+      - name: Verify changelog sync and scripts before assemble
+        run: |
+          python3 utils/sync_changelog_drawable.py --check
+          python3 -m unittest discover -s scripts/tests
 
       - name: Assemble branch preview
         if: env.RELEASE_BUILD != 'true'
@@ -111,9 +116,22 @@ jobs:
     permissions:
       contents: write
     steps:
+      - uses: actions/checkout@v4
+        with:
+          path: code
+          persist-credentials: false
+      - name: Render release notes from changelog.xml
+        run: |
+          python3 code/scripts/render_release_notes.py \
+            --root code \
+            --tag "${GITHUB_REF_NAME}" \
+            --repo "${GITHUB_REPOSITORY}" \
+            --out "${RUNNER_TEMP}/release-notes.md"
       - uses: actions/download-artifact@v4
         with:
           name: Signed APKs
       - uses: softprops/action-gh-release@v2
         with:
+          body_path: ${{ runner.temp }}/release-notes.md
+          prerelease: ${{ contains(github.ref_name, '-') }}
           files: "**/*.apk"

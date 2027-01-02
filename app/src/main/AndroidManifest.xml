@@ -16,13 +16,22 @@
     <uses-permission android:name="android.permission.REQUEST_INSTALL_PACKAGES" />
     <uses-permission android:name="android.permission.UPDATE_PACKAGES_WITHOUT_USER_ACTION" />
 
-    <!-- Package visibility for one-tap WeChat / Alipay donation scanner launch on Android 11+. -->
+    <!-- Package visibility for donation scanner launch, default launcher detection,
+         and OEM icon-style settings pages on Android 11+. -->
     <queries>
         <package android:name="com.tencent.mm" />
         <package android:name="com.eg.android.AlipayGphone" />
+        <package android:name="com.oplus.uxdesign" />
+        <package android:name="com.bbk.launcher2" />
+        <package android:name="btm.m.os4.systemuihook" />
+        <package android:name="com.richardluo.globalIconPack" />
         <intent>
             <action android:name="android.intent.action.VIEW" />
             <data android:scheme="alipays" />
+        </intent>
+        <intent>
+            <action android:name="android.intent.action.MAIN" />
+            <category android:name="android.intent.category.HOME" />
         </intent>
     </queries>
 

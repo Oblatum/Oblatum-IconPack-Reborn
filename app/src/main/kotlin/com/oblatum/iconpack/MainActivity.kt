@@ -12,6 +12,7 @@ import android.os.Looper
 import android.view.MenuItem
 import androidx.activity.OnBackPressedCallback
 import androidx.activity.enableEdgeToEdge
+import androidx.activity.result.contract.ActivityResultContracts
 import androidx.annotation.Keep
 import androidx.annotation.RequiresApi
 import androidx.appcompat.app.AlertDialog
@@ -132,6 +133,33 @@ class MainActivity : BottomNavigationBlueprintActivity() {
         override fun handleOnBackPressed() {
             if (shellState.selectedTab != HyperOsTab.HOME) {
                 updateShell { copy(selectedTab = HyperOsTab.HOME) }
+            }
+        }
+    }
+
+    private val helpActivityLauncher =
+        registerForActivityResult(ActivityResultContracts.StartActivityForResult()) { result ->
+            if (result.resultCode != RESULT_OK || pickerKey != 0) return@registerForActivityResult
+            when (result.data?.getStringExtra(OblatumHelpActivity.EXTRA_NAVIGATE_TAB)) {
+                OblatumHelpActivity.TAB_APPLY -> navigateToMainTab(HyperOsTab.APPLY, BlueprintR.id.apply)
+                OblatumHelpActivity.TAB_REQUEST -> navigateToMainTab(HyperOsTab.REQUEST, BlueprintR.id.request)
+            }
+        }
+
+    private fun launchHelpActivity() {
+        helpActivityLauncher.launch(
+            OblatumHelpActivity.createIntent(this, canNavigateTab = pickerKey == 0),
+        )
+    }
+
+    private fun navigateToMainTab(hyperOsTab: HyperOsTab, materialItemId: Int) {
+        if (useHyperOsShell) {
+            updateShell { copy(selectedTab = hyperOsTab) }
+        } else {
+            bottomNavigation?.post {
+                if (!isFinishing && !isDestroyed) {
+                    bottomNavigation?.setSelectedItemId(materialItemId, true)
+                }
             }
         }
     }
@@ -297,7 +325,7 @@ class MainActivity : BottomNavigationBlueprintActivity() {
                             onSendRequest = { triggerSendIconRequest() },
                             onOpenTemplates = { openTemplatesActivity() },
                             onOpenHelp = {
-                                startActivity(Intent(this@MainActivity, OblatumHelpActivity::class.java))
+                                launchHelpActivity()
                             },
                             onOpenAbout = {
                                 startActivity(Intent(this@MainActivity, OblatumAboutActivity::class.java))
@@ -903,7 +931,7 @@ class MainActivity : BottomNavigationBlueprintActivity() {
                 true
             }
             BlueprintR.id.help -> {
-                startActivity(Intent(this, OblatumHelpActivity::class.java))
+                launchHelpActivity()
                 true
             }
             else -> super.onOptionsItemSelected(item)

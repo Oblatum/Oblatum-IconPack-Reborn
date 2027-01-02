@@ -40,6 +40,7 @@
 		<calendar component="ComponentInfo{ws.xsoh.etar/com.android.calendar.AllInOneActivity}" prefix="calendar_d" />
 		<calendar component="ComponentInfo{org.lineageos.etar/com.android.calendar.AllInOneActivity}" prefix="calendar_d" />
 		<calendar component="ComponentInfo{com.coloros.calendar/com.android.calendar.AllInOneActivity}" prefix="calendar_d" />
+		<calendar component="ComponentInfo{com.oplus.calendar/com.android.calendar.AllInOneActivity}" prefix="calendar_d" />
 
 		<calendar component="ComponentInfo{com.hihonor.calendar/com.android.calendar.AllInOneActivity}" prefix="calendar_d" />
 		<!-- 给不支持动态日历的启动器的静态日历图标 -->
@@ -109,7 +110,6 @@
 		<item component="ComponentInfo{com.oneplus.filemanager/com.oneplus.filemanager.HomePageActivity}" drawable="oneplus_filemanager" />
 		<item component="ComponentInfo{com.sec.android.app.myfiles/com.sec.android.app.myfiles.common.MainActivity}" drawable="files" />
 		<item component="ComponentInfo{com.sec.android.app.myfiles/com.sec.android.app.myfiles.MainActivity}" drawable="files" />
-		<item component="ComponentInfo{com.smartisanos.filemanager/com.smartisan.filemanager.MainActivity}" drawable="files" />
 		<item component="ComponentInfo{com.yulong.android.filebrowser/com.yulong.android.filebrowser.activity.LeadingActivity}" drawable="files" />
 		<item component="ComponentInfo{com.zui.filemanager/com.zui.filemanager.MainActivity}" drawable="files" />
 		<item component="ComponentInfo{org.mokee.filemanager/com.amaze.filemanager.activities.MainActivity}" drawable="files" />
@@ -247,7 +247,7 @@
 		<!-- 时钟 / Clock -->
 		<item component="ComponentInfo{cn.nubia.deskclock.preset/cn.nubia.deskclock.DeskClock}" drawable="clock" />
 		<item component="ComponentInfo{com.android.alarmclock/com.meizu.flyme.alarmclock.DeskClock}" drawable="clock" />
-		<item component="ComponentInfo{com.android.BBKClock/com.android.BBKClock.Timer}" drawable="clock" />
+		<item component="ComponentInfo{com.android.BBKClock/com.android.BBKClock.Timer}" drawable="clock_static" />
 		<item component="ComponentInfo{com.android.deskclock/com.android.deskclock.AlarmClock}" drawable="clock" />
 		<item component="ComponentInfo{com.android.deskclock/com.android.deskclock.AlarmsMainActivity}" drawable="clock" />
 		<item component="ComponentInfo{com.android.deskclock/com.android.deskclock.DeskClock}" drawable="clock" />
@@ -346,6 +346,8 @@
 		<item component="ComponentInfo{com.android.dialer/com.android.dialer.DialtactsActivity}" drawable="phone" />
 		<item component="ComponentInfo{com.android.dialer/com.android.dialer.TwelveKeyDialer}" drawable="phone" />
 		<item component="ComponentInfo{com.android.dialer/com.oneplus.contacts.activities.OPDialtactsActivity}" drawable="phone" />
+		<item component="ComponentInfo{com.oplus.dialer/com.android.dialer.DialtactsActivity}" drawable="phone" />
+		<item component="ComponentInfo{com.oplus.dialer/com.android.dialer.main.impl.MainActivity}" drawable="phone" />
 		<item component="ComponentInfo{com.android.mms/com.yulong.android.contacts.dial.DialActivity}" drawable="phone" />
 		<item component="ComponentInfo{com.google.android.dialer/com.google.android.dialer.extensions.GoogleDialtactsActivity}" drawable="phone" />
 		<item component="ComponentInfo{com.lewa.PIM/com.android.contacts.activities.DialtactsActivity}" drawable="phone" />
@@ -1860,6 +1862,7 @@
 		<!-- IconRequest-20261221_170247 OPPO/ColorOS & apps (103 icons, 123 mappings) -->
 		<!-- 主题商店 (ColorOS variant: oppo_themes) -->
 		<item component="ComponentInfo{com.heytap.themestore/com.nearme.themespace.activities.ThemeActivity}" drawable="themes" />
+		<item component="ComponentInfo{com.oplus.themestore/com.nearme.themespace.activities.ThemeActivity}" drawable="themes" />
 		<!-- 天气 (ColorOS variant: oppo_weather) -->
 		<item component="ComponentInfo{com.coloros.weather2/com.oplus.weather.main.view.WeatherMainActivity}" drawable="weather" />
 		<!-- 录音 (ColorOS variant: oppo_sound_recorder) -->
@@ -1868,10 +1871,13 @@
 		<item component="ComponentInfo{com.coloros.backuprestore/com.oplus.phoneclone.PhoneCloneMainActivity}" drawable="oppo_phone_clone" />
 		<!-- 日历 (ColorOS variant: oppo_calendar) -->
 		<item component="ComponentInfo{com.coloros.calendar/com.android.calendar.AllInOneActivity}" drawable="calendar_dynamic" />
+		<item component="ComponentInfo{com.oplus.calendar/com.android.calendar.AllInOneActivity}" drawable="calendar_dynamic" />
 		<!-- 时钟 (ColorOS variant: oppo_clock) -->
 		<item component="ComponentInfo{com.coloros.alarmclock/com.oplus.alarmclock.AlarmClock}" drawable="clock" />
+		<item component="ComponentInfo{com.oplus.alarmclock/com.oplus.alarmclock.AlarmClock}" drawable="clock" />
 		<!-- 浏览器 (ColorOS variant: oppo_browser) -->
 		<item component="ComponentInfo{com.heytap.browser/com.android.browser.BrowserActivity}" drawable="browser" />
+		<item component="ComponentInfo{com.coloros.browser/com.android.browser.BrowserActivity}" drawable="browser" />
 		<!-- 相册 (ColorOS variant: oppo_gallery) -->
 		<item component="ComponentInfo{com.coloros.gallery3d/com.coloros.gallery3d.app.MainActivity}" drawable="gallery" />
 		<!-- 翻译 (ColorOS variant: oppo_translate) -->
@@ -2594,6 +2600,7 @@
 		<item component="ComponentInfo{com.aide.ui.alhs/com.miao.aide.application.activity.NoDisplayActivity}" drawable="aide" />
 		<!-- 手机管家 -->
 		<item component="ComponentInfo{com.coloros.phonemanager/com.oplus.phonemanager.FakeActivity}" drawable="oppo_security" />
+		<item component="ComponentInfo{com.oplus.phonemanager/com.oplus.phonemanager.FakeActivity}" drawable="oppo_security" />
 		<!-- IOS26 -->
 		<item component="ComponentInfo{com.example.myiconpack/com.template.iconpack.MainActivity}" drawable="ios26_iconpack" />
 		<!-- 书城 -->
@@ -3055,6 +3062,7 @@
 		<dynamic-clock drawable="samsung_clock" hourLayerIndex="1" minuteLayerIndex="2" secondLayerIndex="3" defaultHour="10" defaultMinute="10" defaultSecond="30" />
 		<dynamic-clock drawable="vivo_clock" hourLayerIndex="1" minuteLayerIndex="2" secondLayerIndex="3" defaultHour="10" defaultMinute="10" defaultSecond="30" />
 		<dynamic-clock drawable="smartisan_clock" hourLayerIndex="1" minuteLayerIndex="2" secondLayerIndex="3" defaultHour="10" defaultMinute="10" defaultSecond="30" />
+		<dynamic-clock drawable="ios_clock" hourLayerIndex="1" minuteLayerIndex="2" secondLayerIndex="3" defaultHour="10" defaultMinute="10" defaultSecond="30" />
 		<dynamic-clock drawable="ob_slot_clock" hourLayerIndex="1" minuteLayerIndex="2" secondLayerIndex="3" defaultHour="10" defaultMinute="10" defaultSecond="30" />
 
 	<!-- 2026-12-25/26 QQ 邮箱反馈：补齐缺失 Activity、换肤别名及跨包名直接复用 -->
@@ -4170,7 +4178,7 @@
     <!-- OI Share -->
     <item component="ComponentInfo{com.omdigitalsolutions.oishare/com.omdigitalsolutions.oishare.splash.SplashActivity}" drawable="oi_share" />
     <!-- 小布输入法 -->
-    <item component="ComponentInfo{com.opIus.keyboard/com.oplus.keyboard.LauncherEntry}" drawable="oppo_breeno_keyboard" />
+    <item component="ComponentInfo{com.oplus.keyboard/com.oplus.keyboard.LauncherEntry}" drawable="oppo_breeno_keyboard" />
     <!-- ORVIA -->
     <item component="ComponentInfo{com.orvia.mobile/com.orvia.mobile.MainActivity}" drawable="orvia" />
     <!-- 智家365 -->
@@ -5052,7 +5060,7 @@
     <!-- 小熊油耗 (reuse) -->
     <item component="ComponentInfo{com.firebear.androil/com.firebear.androil.app.home.MainActivity}" drawable="xiaoxiong_fuel" />
     <!-- 游戏助手 (reuse) -->
-    <item component="ComponentInfo{com.oplus.games/com.oplus.assistant.activity.StartActivity}" drawable="oppo_game_space_alt" />
+    <item component="ComponentInfo{com.oplus.games/com.oplus.assistant.activity.StartActivity}" drawable="oppo_game_space" />
     <!-- 搜狐视频 (reuse) -->
     <item component="ComponentInfo{com.sohu.sohuvideo/com.sohu.sohuvideo.ui.homepage.MainActivity}" drawable="souhu_video" />
     <!-- 腾讯视频 (reuse) -->
@@ -5101,8 +5109,8 @@
     <item component="ComponentInfo{com.xiaomi.dockwalls/com.along.dockwalls.activity.MainActivity}" drawable="dock_walls" />
     <!-- MiNO (reuse) -->
     <item component="ComponentInfo{com.yize.yzqns.cn/com.bwsofa.bwandroidvideo.MainActivity}" drawable="mino_app" />
-    <!-- 115 (reuse) -->
-    <item component="ComponentInfo{com.yyw.wangpan/com.main.partner.user.activity.LogActivity}" drawable="d115" />
+    <!-- 115 Lite -->
+    <item component="ComponentInfo{com.yyw.wangpan/com.main.partner.user.activity.LogActivity}" drawable="d115_lite" />
     <!-- 芝麻粒 F (reuse) -->
     <item component="ComponentInfo{io.github.daqinshihuang.sesame/io.github.daqinshihuang.sesame.ui.MainActivityAlias}" drawable="sesame_m" />
     <!-- 阅读 (reuse) -->
@@ -5203,5 +5211,71 @@
     <item component="ComponentInfo{com.smartisanos.cloudsync/com.smartisanos.cloudsync.AccountsActivityLauncher}" drawable="smartisan_cloud" />
     <item component="ComponentInfo{com.smartisanos.handinhand/com.smartisanos.handinhand.activity.HomeActivity}" drawable="smartisan_remote_assist" />
     <item component="ComponentInfo{com.smartisanos.perspective/com.smartisanos.perspective.settings.SettingActivity}" drawable="smartisan_infinite_screen" />
+
+    <!-- 2027-01-01 付费申请新绘与映射更新 -->
+    <!-- GeoGebra -->
+    <item component="ComponentInfo{org.geogebra.android.calculator.suite/org.geogebra.android.android.activity.MainActivity}" drawable="geogebra" />
+    <!-- Geph -->
+    <item component="ComponentInfo{io.geph.android/io.geph.android.MainActivity}" drawable="geph" />
+    <!-- 像素播放器 -->
+    <item component="ComponentInfo{com.r3n011.pixelplay/com.theveloper.pixelplay.MainActivity}" drawable="pixelplay" />
+    <!-- 合肥停车 -->
+    <item component="ComponentInfo{com.hfcb.hfparking/com.hfcb.hfparking.splash.SplashActivity}" drawable="hefei_parking" />
+    <!-- 大众安徽 -->
+    <item component="ComponentInfo{com.dssomobile.oneApp/com.dssomobile.oneapp.app.app.MainActivity}" drawable="vw_anhui" />
+    <!-- CyIME -->
+    <item component="ComponentInfo{com.cyletix.cyime/com.kingzcheung.xime.launcher.IconOriginalBare}" drawable="cyime" />
+    <!-- MAXHUB传屏助手 -->
+    <item component="ComponentInfo{com.cvte.maxhub.maxhubmobile/com.exceedshare.mobile.ui.page.HomeActivity}" drawable="maxhub_cast" />
+    <!-- NFCLOUD -->
+    <item component="ComponentInfo{com.nfcloud.app/com.relaywayx.app.MainActivity}" drawable="nfcloud" />
+    <!-- Readingo -->
+    <item component="ComponentInfo{me.zhj.reading/me.zhj.reading.activity.Launcher5}" drawable="readingo" />
+    <!-- 大成基金 -->
+    <item component="ComponentInfo{com.dl.dacheng/com.dl.dacheng.phone.splash.SplashActivity}" drawable="dacheng_fund" />
+    <!-- 昆山农商银行 -->
+    <item component="ComponentInfo{com.yitong.ksrcb.mbank.android/com.yitong.mobile.biz.launcher.app.SplashActivity}" drawable="kunshan_rcb" />
+    <!-- 移动办公M3 -->
+    <item component="ComponentInfo{com.seeyon.cmp/com.seeyon.cmp.ui.LoadActivity}" drawable="seeyon_m3" />
+    <!-- 第一昆山 -->
+    <item component="ComponentInfo{com.dykunshan.app/com.dykunshan.app.activity.AppSplashLaunchActivity}" drawable="first_kunshan" />
+    <!-- 英语音标 -->
+    <item component="ComponentInfo{com.binfenyinbiao.binfen/com.yigou.universal.ui.activity.LogoActivity}" drawable="binfen_phonetics" />
+    <!-- 麦德龙 -->
+    <item component="ComponentInfo{com.dm.metro/com.wm.dmall.LaunchActivity}" drawable="metro_cn" />
+    <!-- IBKR Mobile -->
+    <item component="ComponentInfo{atws.app/atws.activity.launcher.LauncherActivity}" drawable="ibkr_mobile" />
+    <!-- Moomoo -->
+    <item component="ComponentInfo{com.moomoo.trade.universal/cn.futu.trader.launch.activity.LaunchActivity}" drawable="moomoo" />
+    <!-- Rabby Wallet -->
+    <item component="ComponentInfo{com.debank.rabbymobile/com.debank.rabbymobile.MainActivity}" drawable="rabby_wallet" />
+    <!-- Schwab -->
+    <item component="ComponentInfo{com.schwab.mobile/com.schwab.mobile.activity.SplashScreenActivity}" drawable="charles_schwab" />
+    <!-- 360智慧生活 -->
+    <item component="ComponentInfo{com.qihoo.smart/com.qihoo.main.defaultSplash}" drawable="a_360_smart_life" />
+    <!-- DS File -->
+    <item component="ComponentInfo{com.synology.DSfile/com.synology.DSfile.Splash}" drawable="synology_ds_file" />
+    <!-- Photos -->
+    <item component="ComponentInfo{com.synology.projectkailash/com.synology.projectkailash.ui.splash.SplashActivity}" drawable="synology_photos" />
+    <!-- FluxTie -->
+    <item component="ComponentInfo{com.makise.fluxtie/com.huanchengfly.tieba.post.MainActivityIconLight}" drawable="fluxtie" />
+    <!-- Hi龙信 -->
+    <item component="ComponentInfo{com.wps.koa/com.wps.woa.module.launcher.ui.LauncherActivity}" drawable="hi_longxin" />
+    <!-- LibCyber -->
+    <item component="ComponentInfo{com.libcyber.squid.foss/com.libcyber.squid.MainActivity}" drawable="libcyber" />
+    <!-- Shark -->
+    <item component="ComponentInfo{com.shark.kty/com.shark.kty.MainActivity}" drawable="shark_kty" />
+    <!-- 东福甄选 -->
+    <item component="ComponentInfo{com.dongffl.maxstore/com.dongffl.maxstore.ui.SplashActivity}" drawable="dongfu_select" />
+    <!-- 吉利汽车 -->
+    <item component="ComponentInfo{com.geely.consumer/com.geely.consumer.main.ui.activity.SplashActivity}" drawable="geely_auto" />
+    <!-- 好福利 -->
+    <item component="ComponentInfo{com.paic.yl.health/com.paic.yl.health.platform.ctrlview.AppCommonAliasActivity}" drawable="pingan_haofuli" />
+    <!-- 小组件盒子 -->
+    <item component="ComponentInfo{io.iftech.android.box/io.iftech.android.box.main.SplashActivity}" drawable="widget_box" />
+    <!-- 文析助手 -->
+    <item component="ComponentInfo{com.asterlink.app/com.asterlink.app.MainActivity}" drawable="wenxi_assistant" />
+    <!-- 核协E -->
+    <item component="ComponentInfo{com.cnnc.moa/com.tencent.wework.launch.WwMainActivity}" drawable="hexie_e" />
 
 </resources>

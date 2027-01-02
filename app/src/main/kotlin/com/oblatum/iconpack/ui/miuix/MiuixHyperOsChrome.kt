@@ -87,6 +87,7 @@ internal fun HyperOsFullBottomSheet(
     endAction: (@Composable () -> Unit)? = null,
     sheetMaxWidth: Dp = 640.dp,
     insideMargin: DpSize = DpSize(20.dp, 0.dp),
+    vellumAlpha: Float = 0.76f,
     content: @Composable (PaddingValues) -> Unit,
 ) {
     if (LocalAppStyle.current == AppStyle.OBLATUM_PAPER) {
@@ -99,6 +100,7 @@ internal fun HyperOsFullBottomSheet(
             endAction = endAction,
             sheetMaxWidth = sheetMaxWidth,
             insideMargin = insideMargin,
+            vellumAlpha = vellumAlpha,
             content = content,
         )
         return

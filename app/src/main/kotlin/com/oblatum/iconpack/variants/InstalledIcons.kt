@@ -15,6 +15,7 @@ internal class InstalledIcons(context: Context) {
 
     @Suppress("DEPRECATION")
     val version = info.versionCode
+    val splitNames: Set<String> = info.splitNames.orEmpty().toSet()
     val systems = IconSystem.read(res)
     val byKey = systems.associateBy { it.key }
     val profile = run {
@@ -41,7 +42,7 @@ internal class InstalledIcons(context: Context) {
 
     fun plan(target: String) = SplitPlan.create(
         systems.map { it.profile }.toSet(), byKey.getValue(target).profile,
-        info.splitNames.orEmpty().toSet(), res.getInteger(R.integer.icon_variant_layers),
+        splitNames, res.getInteger(R.integer.icon_variant_layers),
         Build.VERSION.SDK_INT,
         fullInstall = IconUpdates.usesFullInstall()
     )

@@ -50,6 +50,8 @@
         <component name="com.android.dialer/com.android.dialer.app.DialtactsActivity" />
         <component name="com.android.dialer/com.android.dialer.main.impl.MainActivity" />
         <component name="com.android.dialer/com.oneplus.contacts.activities.OPDialtactsActivity" />
+        <component name="com.oplus.dialer/com.android.dialer.DialtactsActivity" />
+        <component name="com.oplus.dialer/com.android.dialer.main.impl.MainActivity" />
         <component name="com.android.mms/com.yulong.android.contacts.dial.DialActivity" />
         <component name="com.google.android.dialer/com.google.android.dialer.extensions.GoogleDialtactsActivity" />
         <component name="com.lewa.PIM/com.android.contacts.activities.DialtactsActivity" />
@@ -105,6 +107,7 @@
         <component name="com.android.browser/com.android.browser.launch.SplashActivity" />
         <component name="com.android.browser/com.google.android.apps.chrome.Main" />
         <component name="com.heytap.browser/com.android.browser.BrowserActivity" />
+        <component name="com.coloros.browser/com.android.browser.BrowserActivity" />
         <component name="com.huawei.browser/com.huawei.browser.Main2" />
         <component name="com.lenovo.browser/com.lenovo.browser.BrowserActivity" />
         <component name="com.mokee.yubrowser/com.google.android.apps.chrome.Main" />
@@ -179,7 +182,6 @@
 
     <slot id="clock" alias="ob_slot_clock" standard="clock">
         <component name="cn.nubia.deskclock.preset/cn.nubia.deskclock.DeskClock" />
-        <component name="com.android.BBKClock/com.android.BBKClock.Timer" />
         <component name="com.android.alarmclock/com.meizu.flyme.alarmclock.DeskClock" />
         <component name="com.android.deskclock.bb/com.android.deskclock.DeskClock" />
         <component name="com.android.deskclock/com.android.deskclock.AlarmClock" />
@@ -188,6 +190,7 @@
         <component name="com.android.deskclock/com.android.deskclock.DeskClockTabActivity" source="clock miui_clock" />
         <component name="com.coloros.alarmclock/com.coloros.alarmclock.AlarmClock" />
         <component name="com.coloros.alarmclock/com.oplus.alarmclock.AlarmClock" />
+        <component name="com.oplus.alarmclock/com.oplus.alarmclock.AlarmClock" />
         <component name="com.google.android.deskclock/com.android.deskclock.DeskClock" />
         <component name="com.htc.android.worldclock/com.htc.android.worldclock.WorldClockTabControl" />
         <component name="com.lenovo.deskclock/com.lenovo.deskclock.DeskClock" />
@@ -205,6 +208,11 @@
         <component name="com.hihonor.deskclock/com.android.deskclock.AlarmsMainActivity" />
     </slot>
 
+    <!-- vivo OriginOS ignores <dynamic-clock> and clips <layer-list> icons; keep BBKClock on single PNGs. -->
+    <slot id="clock_static" alias="ob_slot_clock_static" standard="clock_static">
+        <component name="com.android.BBKClock/com.android.BBKClock.Timer" />
+    </slot>
+
     <slot id="calendar" alias="ob_slot_calendar" standard="calendar_dynamic"
         calendar_prefix="ob_slot_calendar_d" calendar_standard_prefix="calendar_d">
         <component name="cn.nubia.calendar.preset/cn.nubia.calendar.AllInOneActivity" calendar="true" />
@@ -216,6 +224,7 @@
         <component name="com.bbk.calendar/com.bbk.calendar.MainActivity" calendar="true" />
         <component name="com.blackberry.calendar/com.blackberry.calendar.AllInOneActivity" calendar="true" />
         <component name="com.coloros.calendar/com.android.calendar.AllInOneActivity" calendar="true" />
+        <component name="com.oplus.calendar/com.android.calendar.AllInOneActivity" calendar="true" />
         <component name="com.lenovo.android.calendar/com.lenovo.android.calendar.SplashActivity" calendar="true" />
         <component name="com.lenovo.calendar/com.lenovo.calendar.splashpic.SplashActivity" calendar="true" />
         <component name="com.oneplus.calendar/com.android.calendar.AllInOneActivity" calendar="true" />
@@ -292,7 +301,7 @@
         <component name="com.oneplus.filemanager/com.oneplus.filemanager.HomePageActivity" source="oneplus_filemanager" />
         <component name="com.sec.android.app.myfiles/com.sec.android.app.myfiles.MainActivity" />
         <component name="com.sec.android.app.myfiles/com.sec.android.app.myfiles.common.MainActivity" />
-        <component name="com.smartisanos.filemanager/com.smartisan.filemanager.MainActivity" source="files file_manager" />
+        <component name="com.smartisanos.filemanager/com.smartisan.filemanager.MainActivity" source="file_manager" />
         <component name="com.yulong.android.filebrowser/com.yulong.android.filebrowser.activity.LeadingActivity" />
         <component name="com.zui.filemanager/com.zui.filemanager.MainActivity" />
         <component name="org.mokee.filemanager/com.amaze.filemanager.activities.MainActivity" />
@@ -338,6 +347,7 @@
         <component name="com.bbk.theme/com.bbk.theme.Theme" />
         <component name="com.gionee.change/com.gionee.change.activity.ChangeGridActivity" />
         <component name="com.heytap.themestore/com.nearme.themespace.activities.ThemeActivity" />
+        <component name="com.oplus.themestore/com.nearme.themespace.activities.ThemeActivity" />
         <component name="com.huawei.android.thememanager/com.huawei.android.thememanager.HwThemeManagerActivity" />
         <component name="com.lenovo.themecenter/com.lenovo.themecenter.LoadingActivity" />
         <component name="com.letv.android.themestore/com.letv.android.themestore.activity.HomeActivity" />
@@ -478,6 +488,8 @@
             alias="ob_slot_security_oppo" standard="oppo_security" />
         <component name="com.coloros.phonemanager/com.oplus.phonemanager.FakeActivity"
             alias="ob_slot_security_oppo" standard="oppo_security" />
+        <component name="com.oplus.phonemanager/com.oplus.phonemanager.FakeActivity"
+            alias="ob_slot_security_oppo" standard="oppo_security" />
         <component name="com.huawei.systemmanager/com.huawei.systemmanager.mainscreen.MainScreenActivity"
             alias="ob_slot_security_emui" standard="emui_systemmanager" />
         <component name="com.iqoo.secure/com.iqoo.secure.MainActivity"
@@ -488,6 +500,8 @@
     </slot>
 
     <slot id="video">
+        <component name="com.miui.video/com.miui.video.Launcher1"
+            alias="ob_slot_video_miui" standard="miui_video" />
         <component name="com.heytap.yoli/com.heytap.yoli.icon_org"
             alias="ob_slot_video_oppo" standard="oppo_video" />
         <component name="com.huawei.hwvplayer/com.huawei.hwvplayer.framework.MainActivity"
@@ -526,6 +540,8 @@
         <component name="com.coloros.gamespace/com.coloros.gamespace.activity.MainActivity"
             alias="ob_slot_game_oppo" standard="oppo_game_space" />
         <component name="com.oplus.games/com.oplus.assistant.activity.SpeedUpStartActivity"
+            alias="ob_slot_game_oppo" standard="oppo_game_space" />
+        <component name="com.oplus.games/com.oplus.assistant.activity.StartActivity"
             alias="ob_slot_game_oppo" standard="oppo_game_space" />
         <component name="com.oneplus.gamespace/com.oneplus.gamespace.ui.main.MainActivity"
             alias="ob_slot_game_oneplus" standard="game_space" />
@@ -575,6 +591,7 @@
         <override slot="camera" variant="miui_camera" />
         <override slot="gallery" variant="miui_gallery" />
         <override slot="clock" variant="miui_clock" />
+        <override slot="clock_static" variant="miui_clock_static" />
         <override slot="calendar" variant="miui_calendar" calendar_prefix="miui_calendar_d" />
         <override slot="calculator" variant="miui_calculator" />
         <override slot="weather" variant="miui_weather" />
@@ -589,6 +606,7 @@
         <override slot="notes" variant="miui_note" />
         <override slot="compass" variant="miui_compass" />
         <override slot="security" variant="miui_security" />
+        <override slot="video" variant="miui_video" />
         <override slot="remote" variant="miui_remote" />
         <override slot="wallet" variant="miui_wallet" />
         <override slot="game_space" variant="miui_game_booster" />
@@ -605,6 +623,7 @@
         <override slot="camera" variant="oppo_camera" />
         <override slot="gallery" variant="oppo_gallery" />
         <override slot="clock" variant="oppo_clock" />
+        <override slot="clock_static" variant="oppo_clock_static" />
         <override slot="calendar" variant="oppo_calendar" calendar_prefix="oppo_calendar_d" />
         <override slot="calculator" variant="oppo_calculator" />
         <override slot="weather" variant="oppo_weather" />
@@ -638,6 +657,7 @@
         <override slot="camera" variant="oppo_camera_alt" />
         <override slot="gallery" variant="oppo_gallery_alt" />
         <override slot="clock" variant="oppo_clock_alt" />
+        <override slot="clock_static" variant="oppo_clock_alt_static" />
         <override slot="calendar" variant="oppo_calendar_alt" calendar_prefix="oppo_calendar_alt_d" />
         <override slot="calculator" variant="oppo_calculator_alt" />
         <override slot="weather" variant="oppo_weather_alt" />
@@ -682,6 +702,7 @@
         <override slot="camera" variant="smartisan_camera" />
         <override slot="gallery" variant="smartisan_gallery" />
         <override slot="clock" variant="smartisan_clock" />
+        <override slot="clock_static" variant="smartisan_clock_static" />
         <override slot="calendar" variant="smartisan_calendar" calendar_prefix="smartisan_calendar_d" />
         <override slot="calculator" variant="smartisan_calculator" />
         <override slot="weather" variant="smartisan_weather" />
@@ -711,6 +732,7 @@
         <override slot="camera" variant="samsung_camera" />
         <override slot="gallery" variant="samsung_gallery" />
         <override slot="clock" variant="samsung_clock" />
+        <override slot="clock_static" variant="samsung_clock_static" />
         <override slot="calendar" variant="samsung_calendar" calendar_prefix="samsung_calendar_d" />
         <override slot="calculator" variant="samsung_calculator" />
         <override slot="weather" variant="samsung_weather" />
@@ -737,6 +759,7 @@
         <override slot="camera" variant="vivo_camera" />
         <override slot="gallery" variant="vivo_gallery" />
         <override slot="clock" variant="vivo_clock" />
+        <override slot="clock_static" variant="vivo_clock_static" />
         <override slot="calendar" variant="vivo_calendar" calendar_prefix="vivo_calendar_d" />
         <override slot="calculator" variant="vivo_calculator" />
         <override slot="weather" variant="vivo_weather" />
@@ -756,6 +779,34 @@
         <override slot="wallet" variant="vivo_wallet" />
         <override slot="game_space" variant="vivo_game_space" />
         <override slot="phone_clone" variant="easy_share" />
+    </system>
+    <system key="ios" title="iOS" subtitle="Apple iOS 27"
+        preview="ios_phone ios_message ios_browser ios_camera ios_gallery ios_clock ios_calendar ios_weather ios_settings">
+        <override slot="music" variant="ios_music" />
+        <override slot="phone" variant="ios_phone" />
+        <override slot="contacts" variant="ios_contacts" />
+        <override slot="message" variant="ios_message" />
+        <override slot="browser" variant="ios_browser" />
+        <override slot="camera" variant="ios_camera" />
+        <override slot="gallery" variant="ios_gallery" />
+        <override slot="clock" variant="ios_clock" />
+        <override slot="clock_static" variant="ios_clock_static" />
+        <override slot="calendar" variant="ios_calendar" calendar_prefix="ios_calendar_d" />
+        <override slot="calculator" variant="ios_calculator" />
+        <override slot="weather" variant="ios_weather" />
+        <override slot="files" variant="ios_files" />
+        <override slot="settings" variant="ios_settings" />
+        <override slot="sound_recorder" variant="ios_sound_recorder" />
+        <override slot="email" variant="ios_email" />
+        <override slot="app_store" variant="ios_app_store" />
+        <override slot="scanner" variant="ios_scanner" />
+        <override slot="translate" variant="ios_translate" />
+        <override slot="notes" variant="ios_notes" />
+        <override slot="compass" variant="ios_compass" />
+        <override slot="video" variant="ios_video" />
+        <override slot="remote" variant="ios_remote" />
+        <override slot="wallet" variant="ios_wallet" />
+        <override slot="game_space" variant="ios_game_space" />
     </system>
     <system key="nothing" title="Nothing" subtitle="Nothing OS" brands="nothing" preview="nothing_glyph_composer" />
 </variants>

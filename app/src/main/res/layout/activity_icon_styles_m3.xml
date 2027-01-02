@@ -31,6 +31,7 @@
         app:layout_behavior="@string/appbar_scrolling_view_behavior">
 
         <androidx.core.widget.NestedScrollView
+            android:id="@+id/icon_styles_scroll"
             android:layout_width="match_parent"
             android:layout_height="0dp"
             android:layout_weight="1"
@@ -163,6 +164,64 @@
                             android:background="?attr/colorOnSurface" />
 
                         <LinearLayout
+                            android:id="@+id/icon_styles_refresh_row"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:background="?attr/selectableItemBackground"
+                            android:clickable="true"
+                            android:focusable="true"
+                            android:gravity="center_vertical"
+                            android:orientation="horizontal"
+                            android:paddingStart="18dp"
+                            android:paddingTop="14dp"
+                            android:paddingEnd="16dp"
+                            android:paddingBottom="14dp"
+                            android:visibility="gone">
+
+                            <LinearLayout
+                                android:layout_width="0dp"
+                                android:layout_height="wrap_content"
+                                android:layout_marginEnd="12dp"
+                                android:layout_weight="1"
+                                android:orientation="vertical">
+
+                                <com.google.android.material.textview.MaterialTextView
+                                    android:id="@+id/icon_styles_refresh_title"
+                                    style="@style/TextStyle.Frames.Subtitle2"
+                                    android:layout_width="match_parent"
+                                    android:layout_height="wrap_content"
+                                    android:text="@string/icon_refresh_entry_title" />
+
+                                <com.google.android.material.textview.MaterialTextView
+                                    android:id="@+id/icon_styles_refresh_summary"
+                                    style="@style/TextStyle.Frames.Caption"
+                                    android:layout_width="match_parent"
+                                    android:layout_height="wrap_content"
+                                    android:layout_marginTop="2dp"
+                                    android:text="@string/icon_refresh_entry_summary" />
+
+                            </LinearLayout>
+
+                            <androidx.appcompat.widget.AppCompatImageView
+                                android:id="@+id/icon_styles_refresh_chevron"
+                                android:layout_width="20dp"
+                                android:layout_height="20dp"
+                                app:srcCompat="@drawable/ic_m3_chevron_right"
+                                tools:ignore="ContentDescription" />
+
+                        </LinearLayout>
+
+                        <View
+                            android:id="@+id/icon_styles_refresh_divider"
+                            android:layout_width="match_parent"
+                            android:layout_height="1dp"
+                            android:layout_marginStart="18dp"
+                            android:layout_marginEnd="18dp"
+                            android:alpha="0.12"
+                            android:background="?attr/colorOnSurface"
+                            android:visibility="gone" />
+
+                        <LinearLayout
                             android:id="@+id/icon_styles_diagnostics_row"
                             android:layout_width="match_parent"
                             android:layout_height="wrap_content"
@@ -200,6 +259,12 @@
 
         </androidx.core.widget.NestedScrollView>
 
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="1dp"
+            android:alpha="0.08"
+            android:background="?attr/colorOnSurface" />
+
         <FrameLayout
             android:id="@+id/icon_styles_footer"
             android:layout_width="match_parent"
@@ -212,13 +277,94 @@
             <com.google.android.material.button.MaterialButton
                 android:id="@+id/icon_styles_apply_btn"
                 android:layout_width="match_parent"
-                android:layout_height="48dp"
+                android:layout_height="wrap_content"
                 android:insetTop="0dp"
                 android:insetBottom="0dp"
+                android:minHeight="48dp"
+                android:paddingTop="10dp"
+                android:paddingBottom="10dp"
                 android:textAllCaps="false"
                 app:cornerRadius="24dp"
                 app:elevation="0dp"
                 tools:text="切换至 HyperOS" />
+
+            <com.google.android.material.card.MaterialCardView
+                android:id="@+id/icon_styles_refresh_card"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:visibility="gone"
+                app:cardCornerRadius="20dp"
+                app:cardElevation="0dp"
+                app:strokeWidth="0dp">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical"
+                    android:paddingStart="16dp"
+                    android:paddingTop="10dp"
+                    android:paddingEnd="8dp"
+                    android:paddingBottom="14dp">
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:gravity="center_vertical"
+                        android:orientation="horizontal">
+
+                        <com.google.android.material.textview.MaterialTextView
+                            android:id="@+id/icon_styles_refresh_card_title"
+                            style="@style/TextStyle.Frames.Subtitle2"
+                            android:layout_width="0dp"
+                            android:layout_height="wrap_content"
+                            android:layout_marginEnd="4dp"
+                            android:layout_weight="1"
+                            android:maxLines="2"
+                            android:textSize="15sp"
+                            android:textStyle="bold"
+                            tools:text="已更新为小米图标" />
+
+                        <androidx.appcompat.widget.AppCompatImageView
+                            android:id="@+id/icon_styles_refresh_card_dismiss"
+                            android:layout_width="48dp"
+                            android:layout_height="48dp"
+                            android:background="?attr/selectableItemBackgroundBorderless"
+                            android:clickable="true"
+                            android:contentDescription="@string/icon_refresh_dismiss"
+                            android:focusable="true"
+                            android:padding="14dp"
+                            app:srcCompat="@drawable/ic_m3_close" />
+
+                    </LinearLayout>
+
+                    <com.google.android.material.textview.MaterialTextView
+                        android:id="@+id/icon_styles_refresh_card_message"
+                        style="@style/TextStyle.Frames.Caption"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginEnd="8dp"
+                        android:textSize="13sp"
+                        tools:text="如已启用，请先切默认并点应用，再选回糯米纸；首次直接选用即可。" />
+
+                    <com.google.android.material.button.MaterialButton
+                        android:id="@+id/icon_styles_refresh_card_btn"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="10dp"
+                        android:layout_marginEnd="8dp"
+                        android:insetTop="0dp"
+                        android:insetBottom="0dp"
+                        android:minHeight="48dp"
+                        android:paddingTop="10dp"
+                        android:paddingBottom="10dp"
+                        android:textAllCaps="false"
+                        app:cornerRadius="24dp"
+                        app:elevation="0dp"
+                        tools:text="前往系统图标设置" />
+
+                </LinearLayout>
+
+            </com.google.android.material.card.MaterialCardView>
 
         </FrameLayout>
 

@@ -40,6 +40,7 @@ import dev.jahir.blueprint.data.models.Launcher
 import dev.jahir.blueprint.data.models.PlannedThemeApp
 import dev.jahir.blueprint.data.models.buildApplyPageGroups
 import dev.jahir.blueprint.data.models.isSystemIconModule
+import dev.jahir.blueprint.data.models.supportedApplyDescriptionRes
 import top.yukonga.miuix.kmp.basic.HorizontalDivider
 import top.yukonga.miuix.kmp.basic.Text
 import top.yukonga.miuix.kmp.icon.MiuixIcons
@@ -128,15 +129,10 @@ internal fun MiuixApplyTabContent(
                                     }
                                     ApplyUniformRow(
                                         launcher = launcher,
-                                        subtitle = when {
-                                            !launcher.isActuallySupported ->
-                                                stringResource(BlueprintR.string.apply_desc_unsupported)
-                                            launcher == Launcher.HYPERCHANGER ->
-                                                stringResource(BlueprintR.string.apply_desc_hyperchanger, appName)
-                                            launcher == Launcher.GIP ->
-                                                stringResource(BlueprintR.string.apply_desc_gip, appName)
-                                            else ->
-                                                stringResource(BlueprintR.string.apply_desc_launcher, appName)
+                                        subtitle = if (!launcher.isActuallySupported) {
+                                            stringResource(BlueprintR.string.apply_desc_unsupported)
+                                        } else {
+                                            stringResource(launcher.supportedApplyDescriptionRes(), appName)
                                         },
                                         actionLabel = if (launcher.isActuallySupported) {
                                             stringResource(R.string.home_apply_action)
@@ -429,11 +425,7 @@ private fun ApplyHeroCard(
     val description = if (coverage.hasData && coverage.adapted > 0) {
         stringResource(BlueprintR.string.apply_desc_coverage_replace, coverage.adapted, coverage.percent)
     } else {
-        when (launcher) {
-            Launcher.HYPERCHANGER -> stringResource(BlueprintR.string.apply_desc_hyperchanger, appName)
-            Launcher.GIP -> stringResource(BlueprintR.string.apply_desc_gip, appName)
-            else -> stringResource(BlueprintR.string.apply_desc_launcher, appName)
-        }
+        stringResource(launcher.supportedApplyDescriptionRes(), appName)
     }
 
     OblatumSurfaceCard(

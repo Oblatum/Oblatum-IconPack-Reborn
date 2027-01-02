@@ -25,7 +25,7 @@ jobs:
       - uses: actions/checkout@v4
         with:
           repository: Oblatum/Blueprint
-          ref: ${{ vars.OBLATUM_BLUEPRINT_REF || '17ea4c4bdf0e1286057fb4dcf6cdb9e3b5e7fe45' }}
+          ref: ${{ vars.OBLATUM_BLUEPRINT_REF || 'c8a91727dd74630b1c5aad2802c7062dc0e4121e' }}
           path: Blueprint
           persist-credentials: false
 
@@ -53,6 +53,7 @@ jobs:
 
       - name: Check mapping and variant planning
         run: |
+          python3 utils/sync_changelog_drawable.py --check
           python3 -m unittest discover -s scripts/tests
           ./gradlew -PoblatumPreview=true :app:testFullDebugUnitTest :app:testStoreDebugUnitTest :Blueprint:library:testFullDebugUnitTest :Blueprint:library:testStoreDebugUnitTest :app:assembleDebug
           shopt -s nullglob

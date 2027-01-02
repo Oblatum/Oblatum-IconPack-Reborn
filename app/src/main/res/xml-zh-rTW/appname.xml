@@ -6,6 +6,7 @@
     <item drawable="a_1password" name="1Password" />
     <item drawable="a_360_browser" name="360瀏覽器" />
     <item drawable="a_360_dashcam" name="360行車助手" />
+    <item drawable="a_360_smart_life" name="360智慧生活" />
     <item drawable="a_360_wenku" name="360文庫" />
     <item drawable="a_3dm_game" name="3DM遊戲" />
     <item drawable="a_4399__you__xi__he" name="4399遊戲盒" />
@@ -171,6 +172,7 @@
     <item drawable="bilimiao" name="Bilimiao" />
     <item drawable="bilipai" name="BiliPai" />
     <item drawable="binfen_jelly" name="繽紛果凍" />
+    <item drawable="binfen_phonetics" name="英語音標" />
     <item drawable="bing_dict" name="微軟必應詞典" />
     <item drawable="bitwarden" name="Bitwarden" />
     <item drawable="biubiu_jiasuqi" name="BiuBiu加速器" />
@@ -268,6 +270,7 @@
     <item drawable="changzhou_subway" name="常州地鐵" />
     <item drawable="chaoniyuan_iconpack" name="超擬圓 圖示包" />
     <item drawable="chaowujie_pack" name="超無界" />
+    <item drawable="charles_schwab" name="嘉信理財" />
     <item drawable="chatbox" name="Chatbox" />
     <item drawable="chatgpt" name="ChatGPT" />
     <item drawable="chatterfly_ime" name="Chatterfly" />
@@ -361,11 +364,14 @@
     <item drawable="curtayn_duo" name="Curtayn Duo" />
     <item drawable="cute_lifebuoy_pack" name="Cute圖示包" />
     <item drawable="cuto_wallpaper" name="Cuto壁紙" />
+    <item drawable="cyime" name="CyIME" />
     <item drawable="cytus_ii" name="音樂世界 Cytus II" />
     <item drawable="cz_file_manager" name="超卓檔案管理器" />
     <item drawable="cz_texteditor" name="超卓文本編輯器" />
     <item drawable="d115" name="115 網盤" />
+    <item drawable="d115_lite" name="115 Lite" />
     <item drawable="daan_laile" name="答案來了" />
+    <item drawable="dacheng_fund" name="大成基金" />
     <item drawable="daishu_read_lite" name="袋鼠閱讀極速版" />
     <item drawable="damai" name="大麥" />
     <item drawable="damon_ps2" name="呆萌 PS2 模擬器" />
@@ -431,6 +437,7 @@
     <item drawable="dongbao_ygzj" name="員工之家" />
     <item drawable="dongchedi" name="懂車帝" />
     <item drawable="dongfeng_nissan" name="東風日產" />
+    <item drawable="dongfu_select" name="東福甄選" />
     <item drawable="donghuabizhi" name="記得動畫壁紙" />
     <item drawable="dongka_kongjian" name="動卡空間" />
     <item drawable="dongman_gongheguo" name="動漫共和國" />
@@ -560,6 +567,7 @@
     <item drawable="filterbox_notif" name="通知濾盒" />
     <item drawable="firefox" name="Firefox 火狐瀏覽器" />
     <item drawable="firefox_focus" name="Firefox Focus" />
+    <item drawable="first_kunshan" name="第一崑山" />
     <item drawable="fit" name="Google 健身" />
     <item drawable="fk_coloros" name="FKColorOS" />
     <item drawable="flamingo_music" name="Flamingo" />
@@ -574,6 +582,7 @@
     <item drawable="fluffy_free_pack" name="毛茸茸 免費版" />
     <item drawable="fluffy_panda_pack" name="毛茸茸" />
     <item drawable="fluid_n_g" name="Fluid Navigation Gestures" />
+    <item drawable="fluxtie" name="FluxTie" />
     <item drawable="flyme_jihe" name="Flyme 幾何" />
     <item drawable="flyme_qingying" name="Flyme輕影" />
     <item drawable="flyme_temperedglass" name="flyme質感玻璃" />
@@ -618,9 +627,12 @@
     <item drawable="ge__chuang__gong__zuo__tai" name="格窗工作台" />
     <item drawable="geek360" name="360衛士極客版" />
     <item drawable="geektime" name="極客時間" />
+    <item drawable="geely_auto" name="吉利汽車" />
     <item drawable="gei__wei__lai__xie__feng__xin" name="給未來寫封信" />
     <item drawable="generali_china" name="掌上中意" />
+    <item drawable="geogebra" name="GeoGebra" />
     <item drawable="geometric_weather" name="幾何天氣" />
+    <item drawable="geph" name="迷霧通" />
     <item drawable="get" name="毒 / 得物 (舊版)" />
     <item drawable="ghostlock" name="GhostLock" />
     <item drawable="gif_helper" name="GIF 助手" />
@@ -731,6 +743,7 @@
     <item drawable="hdplive" name="HDP直播" />
     <item drawable="hdqwalls_4k" name="4K壁紙HD" />
     <item drawable="hearthstone" name="爐石盒子" />
+    <item drawable="hefei_parking" name="合肥停車" />
     <item drawable="heiyu" name="黑域" />
     <item drawable="hello_voice" name="Hello語音" />
     <item drawable="hellobike" name="哈囉" />
@@ -741,10 +754,12 @@
     <item drawable="hentaipark" name="HentaiPark" />
     <item drawable="heping_yingdi" name="和平營地" />
     <item drawable="hermit" name="Hermit 輕應用" />
+    <item drawable="hexie_e" name="核協E" />
     <item drawable="hexin" name="同花順手機炒股股票軟件" />
     <item drawable="hey_night_iconpack" name="白露透明版" />
     <item drawable="heytap_headset" name="歡律" />
     <item drawable="hghub" name="HGhub" />
+    <item drawable="hi_longxin" name="Hi龍信" />
     <item drawable="hiby_music" name="海貝音樂" />
     <item drawable="hide_my_applist" name="隱藏應用列表" />
     <item drawable="hifox" name="HiFox" />
@@ -830,6 +845,7 @@
     <item drawable="i_reader" name="掌閱" />
     <item drawable="i_shenzhen" name="i深圳" />
     <item drawable="iamachair" name="IamAChair" />
+    <item drawable="ibkr_mobile" name="盈透證券" />
     <item drawable="icbc" name="中國工商銀行" />
     <item drawable="icbc_elife" name="工銀e生活" />
     <item drawable="icbc_im" name="工銀融e聯" />
@@ -872,7 +888,31 @@
     <item drawable="ios27_anthony" name="iOS 27 圖示包" />
     <item drawable="ios27_dark" name="iOS 27 暗色圖示包" />
     <item drawable="ios27_glass_v2" name="iOS 27 玻璃重繪" />
+    <item drawable="ios_app_store" name="iOS App Store" />
+    <item drawable="ios_browser" name="iOS Safari 瀏覽器" />
     <item drawable="ios_c16" name="iOS C16 圖示包" />
+    <item drawable="ios_calculator" name="iOS 計算機" />
+    <item drawable="ios_calendar" name="iOS 行事曆" />
+    <item drawable="ios_camera" name="iOS 相機" />
+    <item drawable="ios_clock" name="iOS 時鐘" />
+    <item drawable="ios_compass" name="iOS 指南針" />
+    <item drawable="ios_contacts" name="iOS 聯絡人" />
+    <item drawable="ios_email" name="iOS 郵件" />
+    <item drawable="ios_files" name="iOS 檔案" />
+    <item drawable="ios_gallery" name="iOS 照片" />
+    <item drawable="ios_game_space" name="iOS 遊戲" />
+    <item drawable="ios_message" name="iOS 訊息" />
+    <item drawable="ios_music" name="iOS 音樂" />
+    <item drawable="ios_notes" name="iOS 備忘錄" />
+    <item drawable="ios_phone" name="iOS 電話" />
+    <item drawable="ios_remote" name="iOS 遙控器" />
+    <item drawable="ios_scanner" name="iOS 代碼掃描器" />
+    <item drawable="ios_settings" name="iOS 設定" />
+    <item drawable="ios_sound_recorder" name="iOS 語音備忘錄" />
+    <item drawable="ios_translate" name="iOS 翻譯" />
+    <item drawable="ios_video" name="iOS 影片" />
+    <item drawable="ios_wallet" name="iOS 錢包" />
+    <item drawable="ios_weather" name="iOS 天氣" />
     <item drawable="iptv_player" name="IPTV" />
     <item drawable="iqiyi" name="愛奇藝VIP版" />
     <item drawable="irenshi" name="I 人事" />
@@ -972,6 +1012,7 @@
     <item drawable="kugou_lite" name="酷狗概念版" />
     <item drawable="kugou_live" name="酷狗直播" />
     <item drawable="kugou_music" name="酷狗音樂" />
+    <item drawable="kunshan_rcb" name="崑山農商銀行" />
     <item drawable="kuro_bbs" name="庫街區" />
     <item drawable="kuwo_music" name="酷我音樂" />
     <item drawable="kysc_fatcat" name="開源證券肥貓" />
@@ -1010,6 +1051,7 @@
     <item drawable="li_auto" name="理想汽車" />
     <item drawable="lianjia" name="鏈家" />
     <item drawable="libchecker" name="LibChecker" />
+    <item drawable="libcyber" name="LibCyber" />
     <item drawable="liepin" name="獵聘" />
     <item drawable="light_beauty" name="輕顏相機" />
     <item drawable="light_start" name="輕啟動" />
@@ -1079,6 +1121,7 @@
     <item drawable="maple_detect" name="Maple檢測" />
     <item drawable="marco_movie" name="Marco Movie" />
     <item drawable="math_formulas" name="數學公式大全" />
+    <item drawable="maxhub_cast" name="MAXHUB傳屏助手" />
     <item drawable="mca_minzhengtong" name="民政通" />
     <item drawable="mcdonalds" name="麥當勞" />
     <item drawable="md3_icon_forge" name="MD3IconForge" />
@@ -1102,6 +1145,7 @@
     <item drawable="memory_zone" name="存儲卡管理器" />
     <item drawable="message" name="短信" />
     <item drawable="metro" name="Metro大都會" />
+    <item drawable="metro_cn" name="麥德龍" />
     <item drawable="mhxy_zxqy" name="夢幻西遊 再續前緣" />
     <item drawable="mhxzx_game" name="夢幻新誅仙" />
     <item drawable="mi_control_center" name="Mi Control Center" />
@@ -1203,6 +1247,7 @@
     <item drawable="monument" name="紀念碑谷" />
     <item drawable="monument2" name="紀念碑谷2" />
     <item drawable="mooda" name="MOODA" />
+    <item drawable="moomoo" name="Moomoo" />
     <item drawable="moonlight" name="Moonlight" />
     <item drawable="moonreader" name="靜讀天下" />
     <item drawable="morphe" name="Morphe" />
@@ -1274,6 +1319,7 @@
     <item drawable="next_light_pack" name="NEXT 沉浸光感" />
     <item drawable="next_player" name="Next Player" />
     <item drawable="nfc_tool" name="NFCTool" />
+    <item drawable="nfcloud" name="NFCLOUD" />
     <item drawable="nga" name="NGA玩家社區" />
     <item drawable="nga_git" name="NGA 玩家社區 (開源版)" />
     <item drawable="niagara_launcher" name="Niagara Launcher" />
@@ -1475,6 +1521,7 @@
     <item drawable="piliplus" name="PiliPlus" />
     <item drawable="ping_vpn" name="Ping VPN" />
     <item drawable="pingan_carowner" name="平安好車主" />
+    <item drawable="pingan_haofuli" name="好福利" />
     <item drawable="pingan_securities" name="平安證券" />
     <item drawable="pingchuan_beautify" name="平川美化" />
     <item drawable="pinterest" name="Pinterest" />
@@ -1483,6 +1530,7 @@
     <item drawable="pixel_art_editor" name="像素畫編輯器" />
     <item drawable="pixel_watch" name="Google Pixel Watch" />
     <item drawable="pixelboard" name="PixelBoard" />
+    <item drawable="pixelplay" name="像素播放器" />
     <item drawable="pixez" name="PixEz" />
     <item drawable="pixiv" name="Pixiv" />
     <item drawable="pixivhelperlite" name="P站助手Lite" />
@@ -1584,11 +1632,13 @@
     <item drawable="qunar" name="去哪兒旅行-酒店.火車" />
     <item drawable="qzone" name="QQ空間" />
     <item drawable="r_installer" name="R-安裝組件" />
+    <item drawable="rabby_wallet" name="Rabby Wallet" />
     <item drawable="radio" name="收音機" />
     <item drawable="radiohub" name="RadioHub" />
     <item drawable="radioinfo" name="RadioInfo" />
     <item drawable="rar" name="RAR" />
     <item drawable="rc_tool" name="RC TOOL" />
+    <item drawable="readingo" name="Readingo" />
     <item drawable="readpad_whiteboard" name="白板" />
     <item drawable="readvibe" name="ReadVibe" />
     <item drawable="ready_iconpack" name="Ready 圖示包" />
@@ -1694,6 +1744,7 @@
     <item drawable="secretinput" name="密碼鍵盤" />
     <item drawable="secure_vpn" name="Secure VPN" />
     <item drawable="seekbooks" name="搜書大師" />
+    <item drawable="seeyon_m3" name="行動辦公M3" />
     <item drawable="sense2_iconpack" name="Sense圖示包2" />
     <item drawable="sense_icon_pack" name="Sense 圖示包" />
     <item drawable="sesame_ag" name="芝麻粒 AG" />
@@ -1711,6 +1762,7 @@
     <item drawable="shansong_rider" name="閃送員" />
     <item drawable="share" name="Share" />
     <item drawable="sharepoint" name="Microsoft SharePoint" />
+    <item drawable="shark_kty" name="Shark" />
     <item drawable="shark_theater" name="鯊魚劇場" />
     <item drawable="shazam" name="Shazam 聽歌識曲" />
     <item drawable="sheepskip" name="羊跳跳" />
@@ -1860,6 +1912,8 @@
     <item drawable="swipegate" name="SwipeGate" />
     <item drawable="syncthing_fork" name="Syncthing Fork" />
     <item drawable="syncthing_fork_debug" name="Syncthing Fork (調試版)" />
+    <item drawable="synology_ds_file" name="DS File" />
+    <item drawable="synology_photos" name="群暉相簿" />
     <item drawable="sz_citizencard" name="智慧蘇州" />
     <item drawable="szfreego" name="蘇e行" />
     <item drawable="szzc" name="神州專車" />
@@ -2076,6 +2130,7 @@
     <item drawable="voice_tmall" name="天貓精靈" />
     <item drawable="vpn_hotspot" name="VPN 熱點" />
     <item drawable="vue" name="VUEVlog" />
+    <item drawable="vw_anhui" name="大眾安徽" />
     <item drawable="w3cschool" name="編程獅" />
     <item drawable="wake_on_lan" name="Wake On Lan" />
     <item drawable="wakeup" name="抬手喚醒" />
@@ -2117,11 +2172,13 @@
     <item drawable="weiyi" name="微醫" />
     <item drawable="welink" name="WeLink" />
     <item drawable="wemeeting" name="華為 WeMeeting" />
+    <item drawable="wenxi_assistant" name="文析助手" />
     <item drawable="wenxin_ai" name="文心" />
     <item drawable="wetype" name="微信輸入法" />
     <item drawable="wetype_hook" name="WeType 美化" />
     <item drawable="whatsapp" name="WhatsApp" />
     <item drawable="white_ehviewer" name="EhViewer 白色版" />
+    <item drawable="widget_box" name="小組件盒子" />
     <item drawable="wifi_helper_jq" name="WiFi助手" />
     <item drawable="wifilocating" name="WiFi 萬能鑰匙" />
     <item drawable="wikihow" name="wikiHow" />

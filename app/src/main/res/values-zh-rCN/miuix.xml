@@ -39,9 +39,9 @@
     <string name="oblatum_credits_section">制作与致谢</string>
     <string name="oblatum_icp_title">备案号</string>
     <string name="oblatum_help_search_hint">搜索常见问题</string>
-    <string name="oblatum_help_no_results">未找到相关问题</string>
+    <string name="oblatum_help_no_results">未找到相关问题，可更换关键词或通过下方方式联系我们</string>
     <string name="oblatum_help_support_section">更多支持</string>
-    <string name="oblatum_help_email_title">发送邮件联系</string>
+    <string name="oblatum_help_email_title">发送反馈邮件</string>
     <string name="oblatum_open_source_title">开源组件</string>
     <string name="oblatum_open_source_summary">基于 Blueprint、Frames 与 MIUIX 构建</string>
     <string name="oblatum_changelog_empty">暂无更新日志</string>

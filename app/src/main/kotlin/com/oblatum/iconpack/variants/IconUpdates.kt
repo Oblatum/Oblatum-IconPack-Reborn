@@ -89,6 +89,27 @@ internal object IconUpdates {
         else c.getString(outcome.text)
     }
 
+    fun hasSuccessStatus(c: Context): Boolean =
+        when (prefs(c).getString("status", null)) {
+            Outcome.APPLIED.name, Outcome.SILENT.name -> true
+            else -> false
+        }
+
+    fun pendingRefreshSeq(c: Context): Long =
+        prefs(c).getLong("pendingRefreshSeq", 0L)
+
+    fun refreshAckSeq(c: Context): Long =
+        prefs(c).getLong("refreshAckSeq", 0L)
+
+    fun acknowledgeLauncherRefresh(c: Context, seq: Long) {
+        if (seq <= 0L) return
+        val p = prefs(c)
+        if (p.getLong("refreshAckSeq", 0L) >= seq) return
+        // Do not bump "revision" so acknowledging a local UI banner never fires stale
+        // preference-change refreshes or clears unrelated status notices.
+        check(p.edit().putLong("refreshAckSeq", seq).commit())
+    }
+
     fun prefs(c: Context): SharedPreferences =
         c.getSharedPreferences("icon_install", Context.MODE_PRIVATE)
 
@@ -119,7 +140,7 @@ internal object IconUpdates {
     }
 
     fun waitMs(c: Context): Long {
-        if (!canRequestSilent) return 0
+        if (!canRequestSilent || usesFullInstall()) return 0
         val p = prefs(c)
         val uptime = SystemClock.uptimeMillis()
         val last = if (
@@ -154,6 +175,7 @@ internal object IconUpdates {
         .remove("when").remove("whenMono").remove("whenBoot").remove("whenProcess").remove("whenBootEpoch")
         .remove("idleAbandonTried").remove("missingSince").remove("missingBoot")
         .remove("missingProcess").remove("missingBootEpoch").remove("pendingRestore")
+        .remove("pendingRefreshSeq")
 
     private fun stop(
         c: Context,
@@ -489,7 +511,16 @@ internal object IconUpdates {
         params.setAppPackageName(c.packageName)
         if (totalSize > 0L) params.setSize(totalSize)
         if (Build.VERSION.SDK_INT >= 31) {
-            params.setRequireUserAction(PackageInstaller.SessionParams.USER_ACTION_NOT_REQUIRED)
+            // Full-install devices (Xiaomi / HyperOS) reject silent third-party self-updates with
+            // STATUS_FAILURE_ABORTED before the 30 s SilentUpdatePolicy throttle kicks in on the
+            // second tap; request user confirmation explicitly on the first tap.
+            params.setRequireUserAction(
+                if (requiresExplicitUserAction(plan)) {
+                    PackageInstaller.SessionParams.USER_ACTION_REQUIRED
+                } else {
+                    PackageInstaller.SessionParams.USER_ACTION_NOT_REQUIRED
+                },
+            )
         }
         if (!plan.fullInstall && Build.VERSION.SDK_INT >= 34 && plan.addingOnly) {
             params.setDontKillApp(true)
@@ -586,12 +617,15 @@ internal object IconUpdates {
     private fun success(c: Context, applied: String) {
         val p = prefs(c)
         val silent = canRequestSilent && !p.getBoolean("asked", false)
+        val nextRefreshSeq = p.getLong("appliedSeqCounter", 0L) + 1L
         val edit = clear(c)
             .putString("system", applied)
             .putString("preferredSystem", applied)
             .remove("pendingRestore")
             .remove("restoreDismissedVersion")
             .putString("status", (if (silent) Outcome.SILENT else Outcome.APPLIED).name)
+            .putLong("appliedSeqCounter", nextRefreshSeq)
+            .putLong("pendingRefreshSeq", nextRefreshSeq)
         if (silent) {
             edit.putLong("silentAt", SystemClock.uptimeMillis())
                 .putInt("boot", boot(c))
@@ -682,9 +716,16 @@ internal object IconUpdates {
                 if (now.byKey[target]?.profile == now.profile) success(c, target)
                 else stop(c, Outcome.INCOMPLETE, retry = target, keepPendingRestore = if (isRestore) target else null)
             }
-            PackageInstaller.STATUS_FAILURE_ABORTED ->
+            PackageInstaller.STATUS_FAILURE_ABORTED -> {
+                val msg = intent.getStringExtra(PackageInstaller.EXTRA_STATUS_MESSAGE)
+                val legacy = intent.getIntExtra("android.content.pm.extra.LEGACY_STATUS", 0)
+                Log.w(TAG, "Install session $id aborted (legacy=$legacy, asked=${p.getBoolean("asked", false)}): $msg")
                 stop(c, Outcome.CANCELLED, retry = target, keepPendingRestore = if (isRestore) target else null)
-            else ->
+            }
+            else -> {
+                val msg = intent.getStringExtra(PackageInstaller.EXTRA_STATUS_MESSAGE)
+                val legacy = intent.getIntExtra("android.content.pm.extra.LEGACY_STATUS", 0)
+                Log.w(TAG, "Install session $id failed (status=$status, legacy=$legacy): $msg")
                 stop(
                     c,
                     Outcome.INSTALLER_ERROR,
@@ -692,6 +733,7 @@ internal object IconUpdates {
                     installerCode = status,
                     keepPendingRestore = if (isRestore) target else null,
                 )
+            }
         }
     }
 }
@@ -700,6 +742,8 @@ internal fun requiresFullInstallSession(manufacturer: String, brand: String): Bo
     val brands = setOf("xiaomi", "redmi", "poco")
     return manufacturer.trim().lowercase() in brands || brand.trim().lowercase() in brands
 }
+
+internal fun requiresExplicitUserAction(plan: SplitPlan): Boolean = plan.fullInstall
 
 class IconInstallReceiver : BroadcastReceiver() {
     override fun onReceive(context: Context, intent: Intent) {

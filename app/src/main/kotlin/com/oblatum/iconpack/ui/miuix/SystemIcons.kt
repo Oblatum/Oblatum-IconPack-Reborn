@@ -1,14 +1,13 @@
 package com.oblatum.iconpack.ui.miuix
 
 import android.widget.ImageView
-import androidx.compose.animation.core.Spring
-import androidx.compose.animation.core.animateDpAsState
 import androidx.compose.animation.core.animateFloatAsState
 import androidx.compose.animation.core.spring
 import androidx.compose.animation.core.tween
 import androidx.compose.foundation.BorderStroke
 import androidx.compose.foundation.background
 import androidx.compose.foundation.border
+import androidx.compose.foundation.clickable
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.Column
@@ -22,7 +21,6 @@ import androidx.compose.foundation.layout.fillMaxHeight
 import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.height
-import androidx.compose.foundation.layout.offset
 import androidx.compose.foundation.layout.only
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.safeDrawing
@@ -36,12 +34,12 @@ import androidx.compose.foundation.shape.CircleShape
 import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.foundation.verticalScroll
 import androidx.compose.runtime.Composable
+import androidx.compose.runtime.LaunchedEffect
 import androidx.compose.runtime.derivedStateOf
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.remember
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
-import androidx.compose.ui.draw.alpha
 import androidx.compose.ui.draw.clip
 import androidx.compose.ui.draw.drawWithCache
 import androidx.compose.ui.graphics.Brush
@@ -66,12 +64,22 @@ import top.yukonga.miuix.kmp.basic.MiuixScrollBehavior
 import top.yukonga.miuix.kmp.basic.Text
 import top.yukonga.miuix.kmp.basic.TextButton
 import top.yukonga.miuix.kmp.icon.MiuixIcons
+import top.yukonga.miuix.kmp.icon.symbol.Close1
 import top.yukonga.miuix.kmp.icon.symbol.Ok
 import top.yukonga.miuix.kmp.preference.ArrowPreference
 import top.yukonga.miuix.kmp.symbol.Symbol
 import top.yukonga.miuix.kmp.theme.MiuixTheme
 import top.yukonga.miuix.kmp.utils.overScrollVertical
 import top.yukonga.miuix.kmp.utils.scrollEndHaptic
+
+internal data class LauncherRefreshUi(
+    val title: String,
+    val message: String,
+    val openAction: String,
+    val entrySummary: String,
+    val canOpenDirectly: Boolean,
+    val showRelayCard: Boolean,
+)
 
 internal data class SystemIconsState(
     val systems: List<IconSystem>,
@@ -84,6 +92,7 @@ internal data class SystemIconsState(
     val canApply: Boolean,
     val busy: Boolean,
     val autoRestore: Boolean,
+    val launcherRefresh: LauncherRefreshUi? = null,
 )
 
 @Composable
@@ -92,6 +101,8 @@ internal fun SystemIconsScreen(
     onBack: () -> Unit,
     onChoose: (IconSystem) -> Unit,
     onRestore: (Boolean) -> Unit,
+    onOpenLauncherRefresh: (fromRelayCard: Boolean) -> Unit,
+    onDismissLauncherRefresh: () -> Unit,
     onDetails: () -> Unit,
     onApply: () -> Unit,
     dialogs: @Composable () -> Unit,
@@ -104,6 +115,10 @@ internal fun SystemIconsScreen(
         LocalWindowInfo.current.containerSize.height.toDp() < 480.dp || fontScale > 1.4f
     }
     val colors = MiuixTheme.colorScheme
+    val showRelay = state.launcherRefresh?.showRelayCard == true
+    LaunchedEffect(compact, showRelay) {
+        if (compact && showRelay) scrollState.animateScrollTo(0)
+    }
     val applyBar: @Composable () -> Unit = {
         val isPaperBar = LocalAppStyle.current == AppStyle.OBLATUM_PAPER
         val darkBar = LocalOblatumDark.current
@@ -147,32 +162,42 @@ internal fun SystemIconsScreen(
                     ),
                 verticalArrangement = Arrangement.spacedBy(8.dp),
             ) {
-                if (!compact && state.status.isNotBlank()) {
-                    Text(
-                        text = state.status,
-                        modifier = Modifier.fillMaxWidth(),
-                        color = colors.onSurfaceVariantSummary,
-                        style = MiuixTheme.textStyles.footnote1,
-                        textAlign = TextAlign.Center,
-                    )
-                }
-                if (isPaperBar) {
-                    OblatumPrimaryButton(
-                        text = state.action,
-                        onClick = onApply,
-                        enabled = state.canApply,
-                        modifier = Modifier.fillMaxWidth(),
-                        minHeight = 50.dp,
+                val refreshUi = state.launcherRefresh
+                if (!compact && refreshUi != null && refreshUi.showRelayCard) {
+                    LauncherRefreshRelayCard(
+                        refresh = refreshUi,
+                        isPaper = isPaperBar,
+                        onOpenSettings = { onOpenLauncherRefresh(true) },
+                        onDismiss = onDismissLauncherRefresh,
                     )
                 } else {
-                    TextButton(
-                        text = state.action,
-                        onClick = onApply,
-                        enabled = state.canApply,
-                        modifier = Modifier.fillMaxWidth(),
-                        colors = ButtonDefaults.textButtonColorsPrimary(),
-                        minHeight = 50.dp,
-                    )
+                    if (!compact && state.status.isNotBlank()) {
+                        Text(
+                            text = state.status,
+                            modifier = Modifier.fillMaxWidth(),
+                            color = colors.onSurfaceVariantSummary,
+                            style = MiuixTheme.textStyles.footnote1,
+                            textAlign = TextAlign.Center,
+                        )
+                    }
+                    if (isPaperBar) {
+                        OblatumPrimaryButton(
+                            text = state.action,
+                            onClick = onApply,
+                            enabled = state.canApply,
+                            modifier = Modifier.fillMaxWidth(),
+                            minHeight = 50.dp,
+                        )
+                    } else {
+                        TextButton(
+                            text = state.action,
+                            onClick = onApply,
+                            enabled = state.canApply,
+                            modifier = Modifier.fillMaxWidth(),
+                            colors = ButtonDefaults.textButtonColorsPrimary(),
+                            minHeight = 50.dp,
+                        )
+                    }
                 }
             }
         }
@@ -197,6 +222,16 @@ internal fun SystemIconsScreen(
                     ),
                 verticalArrangement = Arrangement.spacedBy(HyperOsTokens.CardSpacing),
             ) {
+                val refreshUi = state.launcherRefresh
+                if (compact && refreshUi != null && refreshUi.showRelayCard) {
+                    LauncherRefreshRelayCard(
+                        refresh = refreshUi,
+                        isPaper = LocalAppStyle.current == AppStyle.OBLATUM_PAPER,
+                        onOpenSettings = { onOpenLauncherRefresh(true) },
+                        onDismiss = onDismissLauncherRefresh,
+                    )
+                }
+
                 Column(
                     modifier = Modifier
                         .fillMaxWidth()
@@ -218,7 +253,7 @@ internal fun SystemIconsScreen(
                     }
                 }
 
-                if (compact && state.status.isNotBlank()) {
+                if (compact && state.status.isNotBlank() && state.launcherRefresh?.showRelayCard != true) {
                     Text(
                         text = state.status,
                         style = MiuixTheme.textStyles.footnote1,
@@ -245,6 +280,14 @@ internal fun SystemIconsScreen(
                         summary = stringResource(R.string.icon_restore_hint),
                         enabled = !state.busy,
                     )
+                    state.launcherRefresh?.let { refreshUi ->
+                        ArrowPreference(
+                            title = stringResource(R.string.icon_refresh_entry_title),
+                            summary = refreshUi.entrySummary,
+                            enabled = !state.busy,
+                            onClick = { onOpenLauncherRefresh(false) },
+                        )
+                    }
                     ArrowPreference(
                         title = stringResource(R.string.icon_diagnostics),
                         onClick = onDetails,
@@ -259,10 +302,105 @@ internal fun SystemIconsScreen(
         compact = compact,
         isContentScrolled = isScrolled,
         navigationIcon = { MiuixBackButton(onBack) },
-        bottomBar = applyBar,
+        bottomBar = if (compact && showRelay) ({}) else applyBar,
         dialogs = dialogs,
     ) { padding ->
         screenBody(padding)
+    }
+}
+
+@Composable
+private fun LauncherRefreshRelayCard(
+    refresh: LauncherRefreshUi,
+    isPaper: Boolean,
+    onOpenSettings: () -> Unit,
+    onDismiss: () -> Unit,
+) {
+    val colors = MiuixTheme.colorScheme
+    OblatumSurfaceCard(
+        modifier = Modifier.fillMaxWidth(),
+        cornerRadius = HyperOsTokens.CardCornerRadius,
+        raised = true,
+    ) {
+        Column(
+            modifier = Modifier
+                .fillMaxWidth()
+                .padding(start = 16.dp, top = 6.dp, end = 4.dp, bottom = 14.dp),
+            verticalArrangement = Arrangement.spacedBy(6.dp),
+        ) {
+            Row(
+                modifier = Modifier.fillMaxWidth(),
+                verticalAlignment = Alignment.CenterVertically,
+                horizontalArrangement = Arrangement.spacedBy(8.dp),
+            ) {
+                Box(
+                    modifier = Modifier
+                        .size(20.dp)
+                        .clip(CircleShape)
+                        .background(colors.primary.copy(alpha = 0.14f)),
+                    contentAlignment = Alignment.Center,
+                ) {
+                    Symbol(
+                        symbol = MiuixIcons.Symbol.Ok,
+                        contentDescription = null,
+                        modifier = Modifier.size(12.dp),
+                        tint = colors.primary,
+                    )
+                }
+                Text(
+                    text = refresh.title,
+                    style = MiuixTheme.textStyles.headline2,
+                    fontWeight = FontWeight.SemiBold,
+                    color = colors.onSurface,
+                    maxLines = 2,
+                    overflow = TextOverflow.Ellipsis,
+                    modifier = Modifier.weight(1f),
+                )
+                Box(
+                    modifier = Modifier
+                        .size(48.dp)
+                        .clip(CircleShape)
+                        .clickable(role = Role.Button, onClick = onDismiss),
+                    contentAlignment = Alignment.Center,
+                ) {
+                    Symbol(
+                        symbol = MiuixIcons.Symbol.Close1,
+                        contentDescription = stringResource(R.string.icon_refresh_dismiss),
+                        modifier = Modifier.size(16.dp),
+                        tint = colors.onSurfaceVariantSummary,
+                    )
+                }
+            }
+            Text(
+                text = refresh.message,
+                style = MiuixTheme.textStyles.footnote1,
+                color = colors.onSurfaceVariantSummary,
+                modifier = Modifier
+                    .fillMaxWidth()
+                    .padding(end = 12.dp),
+            )
+            if (refresh.canOpenDirectly) {
+                val btnModifier = Modifier
+                    .fillMaxWidth()
+                    .padding(top = 4.dp, end = 12.dp)
+                if (isPaper) {
+                    OblatumPrimaryButton(
+                        text = refresh.openAction,
+                        onClick = onOpenSettings,
+                        modifier = btnModifier,
+                        minHeight = 48.dp,
+                    )
+                } else {
+                    TextButton(
+                        text = refresh.openAction,
+                        onClick = onOpenSettings,
+                        modifier = btnModifier,
+                        colors = ButtonDefaults.textButtonColorsPrimary(),
+                        minHeight = 48.dp,
+                    )
+                }
+            }
+        }
     }
 }
 

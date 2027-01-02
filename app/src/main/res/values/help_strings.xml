@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Section titles -->
+    <string name="oblatum_faq_section_install">Getting started</string>
+    <string name="oblatum_faq_section_system">System icons &amp; refresh</string>
+    <string name="oblatum_faq_section_display">Display &amp; requests</string>
+    <string name="oblatum_faq_section_privacy">Appearance &amp; privacy</string>
+
+    <!-- Action pill labels -->
+    <string name="oblatum_faq_action_open_apply">Open Apply</string>
+    <string name="oblatum_faq_action_open_system_styles">Open System icons</string>
+    <string name="oblatum_faq_action_open_request">Open Request</string>
+    <string name="oblatum_faq_action_open_privacy">View privacy policy</string>
+    <string name="oblatum_faq_action_open_settings">Open Settings</string>
+
+    <!-- 1. Apply pack across OEMs & launchers -->
+    <string name="oblatum_faq_apply_pack_q">How do I apply Oblatum on different phone brands?</string>
+    <string name="oblatum_faq_apply_pack_a">Direct support depends on whether your launcher accepts third-party icon packs:\n• OPPO / OnePlus / realme (ColorOS / OxygenOS): Supported natively. Tap the Apply tab below, or pinch the home screen → Icons → choose Oblatum.\n• vivo / iQOO (OriginOS): Supported natively. Pinch the home screen → Deformer → Icon style (or Settings → Home screen → Icon style) → choose Oblatum.\n• Xiaomi / Redmi (HyperOS / MIUI): Stock launcher does not natively load third-party icon packs yet. Use a supported third-party launcher, or check the Apply tab for system icon tools such as HyperChanger or Global Icon Pack; official Theme Store support is planned.\n• Samsung (One UI): Apply via Theme Park in Samsung Good Lock, or use a third-party launcher.\n• Huawei / Honor / Pixel &amp; others: Stock launchers do not load icon packs directly. Install Nova, Lawnchair, Niagara, Smart Launcher, or another supported launcher, then apply from the Apply tab or launcher settings.</string>
+    <string name="oblatum_faq_apply_pack_kw">how to use apply enable launcher setup oppo oneplus realme coloros oxygenos vivo iqoo originos xiaomi redmi hyperos miui hyperchanger global icon pack gip samsung one ui good lock theme park huawei honor harmonyos pixel nova lawnchair niagara smart</string>
+
+    <!-- 2. Keep installed / no uninstall or freeze -->
+    <string name="oblatum_faq_keep_installed_q">Can I uninstall or freeze Oblatum after applying icons?</string>
+    <string name="oblatum_faq_keep_installed_a">Do not uninstall or freeze Oblatum. Most launchers read icon assets directly from the installed icon pack at runtime; uninstalling, disabling, or freezing it causes icons to revert to default after a reboot or launcher refresh.\nYou can safely swipe Oblatum away from recents — it does not stay resident in the background or drain battery. If icons reset without uninstalling, it is usually caused by a system update or theme reset; simply reapply Oblatum.</string>
+    <string name="oblatum_faq_keep_installed_kw">uninstall remove delete freeze disable revert reset default reboot disappeared background battery recents</string>
+
+    <!-- 3. Single icon replacement & alternates -->
+    <string name="oblatum_faq_single_icon_edit_q">How do I change a single app icon or pick an alternate style?</string>
+    <string name="oblatum_faq_single_icon_edit_a">If your launcher supports per-icon editing (such as Nova, Lawnchair, Niagara, or Smart Launcher): long-press the icon on your home screen → Edit → tap the icon preview → select Oblatum to search and pick any icon or alternate variant.\nSome stock launchers do not allow replacing individual icons. In that case, you can switch built-in app styles in System icons or submit unadapted apps in the Request tab.</string>
+    <string name="oblatum_faq_single_icon_edit_kw">single icon individual replace manual edit alternate variant long press pick custom</string>
+
+    <!-- 4. System icons scope, temporary close & auto-restore -->
+    <string name="oblatum_faq_system_icons_scope_q">Which apps does “System icons” change? Will updates reset my choice?</string>
+    <string name="oblatum_faq_system_icons_scope_a">Open System icons from Home or the Icons tab to switch built-in system apps (Phone, Messages, Camera, Gallery, Clock, Calendar, Settings, etc.) across multiple brand styles including Default, Xiaomi, OPPO, OnePlus, Smartisan, Samsung, vivo, and iOS.\n• Standalone apps unaffected: Cross-brand apps downloaded from app stores keep their own dedicated icons.\n• Applying behavior: Android may briefly close Oblatum while updating bundled resources, and rapid consecutive switches may queue for around 30 seconds — both are normal.\n• Restore after updates: Updating Oblatum resets bundled style overlays. Keep “Restore after updates” enabled so Oblatum prompts a one-tap restore after each update.</string>
+    <string name="oblatum_faq_system_icons_scope_kw">system icons brand style split miui coloros originos ios smartisan samsung oneplus close crash queue wait 30s update reset restore</string>
+
+    <!-- 5. OEM launcher cache refresh -->
+    <string name="oblatum_faq_oem_refresh_q">Home screen icons did not update after switching system icons or updating — what should I do?</string>
+    <string name="oblatum_faq_oem_refresh_a">Most stock launchers keep cached icon bitmaps until you reapply the icon pack (you can also tap “Refresh launcher icons” inside System icons):\n• Xiaomi / Redmi (HyperOS / MIUI): Open HyperChanger, Global Icon Pack, or your current icon pack tool and reapply Oblatum.\n• OPPO / OnePlus / realme (ColorOS): Pinch the home screen → Icons, switch to another style and tap Apply, then select Oblatum again and apply.\n• vivo / iQOO (OriginOS): Pinch the home screen → Deformer → Icon style (or Settings → Home screen → Icon style), switch to Default and apply, then select Oblatum again.\n• Third-party launchers: Re-select Oblatum in launcher settings or clear the launcher icon cache.</string>
+    <string name="oblatum_faq_oem_refresh_kw">no change not updated unchanged stale cache refresh reapply xiaomi redmi hyperos miui hyperchanger global icon pack gip oppo oneplus realme coloros vivo iqoo originos launcher</string>
+
+    <!-- 6. Icon exists in library but didn't auto-apply -->
+    <string name="oblatum_faq_icon_not_applied_q">An icon appears in the Icons tab, so why was it not applied automatically?</string>
+    <string name="oblatum_faq_icon_not_applied_a">Three common reasons:\n1. Different package or launcher entry: Regional/channel builds, dual/cloned apps, or redesigned app launch activities may differ from the mapped component.\n2. System or alternate icon: Built-in system apps switch through System icons, while alternate styles require manual single-icon replacement.\n3. Stale launcher cache: Reapply Oblatum using the refresh steps above.\nIf your launcher supports per-icon editing, you can assign the icon manually; otherwise select the app in the Request tab so its exact launcher activity can be mapped.</string>
+    <string name="oblatum_faq_icon_not_applied_kw">exists in pack not applied not themed missing component package name clone dual app regional variant activity mismatch</string>
+
+    <!-- 7. Unadapted masking, cropping & sharpness -->
+    <string name="oblatum_faq_mask_crop_blur_q">Unadapted icons look inconsistent, or icons look cropped or blurry — how can I fix this?</string>
+    <string name="oblatum_faq_mask_crop_blur_a">• Unadapted icons: Oblatum includes a paper-card mask to unify unadapted icons on launchers that support icon masking. Stock launchers that ignore third-party masks leave unadapted icons unchanged — submit them in the Request tab.\n• Irregular outlines cropped into circles or squares: Oblatum uses handcrafted irregular cut-paper shapes. Disable “Normalize icon size / Uniform icon shape” in launcher settings, or set the icon shape to “Follow icon pack / Original”.\n• Blurry or small appearance: All icons are exported at high resolution. Blurriness is usually caused by stale launcher cache or scaling; reapply Oblatum or adjust launcher icon size.</string>
+    <string name="oblatum_faq_mask_crop_blur_kw">blurry fuzzy sharp crop clipped cut shape circle square mask unadapted normalize icon size ugly jagged</string>
+
+    <!-- 8. Dynamic calendar & clock (incl. vivo OriginOS static clock) -->
+    <string name="oblatum_faq_dynamic_icons_q">Why do the dynamic calendar or clock icons not update with time?</string>
+    <string name="oblatum_faq_dynamic_icons_a">Oblatum includes a 31-day dynamic calendar and dynamic clock across Default and multiple system styles, but live updates require launcher protocol support (most third-party launchers such as Nova and Lawnchair support them, while some stock launchers only render static icons).\n• vivo / iQOO (OriginOS) note: Because OriginOS ignores third-party dynamic clock tags and clips layered clock hands, Oblatum intentionally uses a crisp static clock icon for vivo to keep the shape intact.</string>
+    <string name="oblatum_faq_dynamic_icons_kw">dynamic calendar date wrong clock hands not moving static clock vivo iqoo originos bbk</string>
+
+    <!-- 9. Requesting unadapted icons, free & cooldown -->
+    <string name="oblatum_faq_request_icons_q">How do I request missing icons? Is it free, and how often can I submit?</string>
+    <string name="oblatum_faq_request_icons_a">Open the Request tab to view unadapted apps on your device along with your Device coverage. Select the apps you want and tap Send — requests are submitted via the request API or your email app (%1$s).\n• Rules: There is no limit on how many apps you pick per request, with a 7-day cooldown between submissions so requests can be triaged cleanly.\n• Free &amp; community database: Oblatum is completely free, and requested icons are drawn in batches based on demand. You can also help expand package mappings via App Tracker at the bottom of the Request tab.</string>
+    <string name="oblatum_faq_request_icons_kw">request missing unadapted free paid price cost cooldown 7 days limit submit email app tracker</string>
+
+    <!-- 10. REQUEST_INSTALL_PACKAGES explanation -->
+    <string name="oblatum_faq_install_permission_q">Why does “System icons” ask for “Install unknown apps” permission? Is it safe?</string>
+    <string name="oblatum_faq_install_permission_a">Yes, it is safe, and Oblatum never requests it by default. Only when you choose to apply a bundled style in System icons will the page show a notice first and guide you to Android Settings.\n• This permission is used solely to install signed system-icon resource splits already bundled inside Oblatum itself. It never downloads or installs any other app.\n• If you do not switch system icons, you can decline it; if granted, you can revoke it anytime in Settings without affecting any other feature.</string>
+    <string name="oblatum_faq_install_permission_kw">install unknown apps permission request_install_packages safe virus malware security warning revoke allow</string>
+
+    <!-- 11. Privacy & permissions overview -->
+    <string name="oblatum_faq_privacy_permissions_q">What permissions does Oblatum use? Why is storage permission not requested, and is my app list uploaded?</string>
+    <string name="oblatum_faq_privacy_permissions_a">• No storage or sensitive permissions: External storage read/write has been removed, and Oblatum never requests gallery, contacts, location, camera, SMS, microphone, or phone permissions.\n• Installed app list stays local: Only after you agree to the Privacy Policy does Oblatum read installed apps and launcher info locally for Device coverage, Apply, and Request. Nothing is uploaded automatically; only the package names, activities, and icons of apps you explicitly submit in Request are sent.\n• Network &amp; wallpaper features: Network access is used on demand when you submit requests, browse the Wallpapers tab, view online original-icon previews for uninstalled apps, or open links you tap. Wallpaper and standard system task capabilities are used only when you set a wallpaper or schedule updates — never for background tracking or ads.</string>
+    <string name="oblatum_faq_privacy_permissions_kw">privacy policy permissions storage read write files photos gallery network internet data upload tracking app list wallpaper</string>
+
+    <!-- 12. Interface styles & Android 13+ preview wallpaper -->
+    <string name="oblatum_faq_appearance_preview_wallpaper_q">How do I switch interface styles or change the Home preview wallpaper?</string>
+    <string name="oblatum_faq_appearance_preview_wallpaper_a">• Interface style: Open the top-right menu on Home → Settings → Interface style to switch freely between Oblatum Paper (default), HyperOS, and Material. Oblatum Paper also lets you customize the floating rice-paper texture and pure black OLED dark canvas.\n• Preview wallpaper: Android 13+ blocks third-party apps from reading the home screen wallpaper directly, so Home falls back to Oblatum’s default preview wallpaper. Go to Settings → Preview wallpaper to pick a single photo via Android’s Photo Picker (zero storage permission, stored privately), or reset to follow desktop anytime.</string>
+    <string name="oblatum_faq_appearance_preview_wallpaper_kw">interface style theme skin oblatum paper hyperos material rice paper vellum dark mode oled black preview wallpaper background android 13 photo picker</string>
+</resources>

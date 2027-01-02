@@ -81,46 +81,55 @@ internal fun OblatumDialog(
     show: Boolean,
     title: String,
     message: String,
-    secondary: String,
-    onSecondary: () -> Unit,
+    secondary: String? = null,
+    onSecondary: (() -> Unit)? = null,
     primary: String,
     onPrimary: () -> Unit,
     onDismiss: () -> Unit,
 ) {
-    // Keep last visible text cached during exit animation so closing never flashes blank.
+    // Keep last visible text and secondary-action layout cached during exit animation so closing
+    // never flashes blank or jumps between dual-button and single-button layouts.
+    val hasSecondaryNow = !secondary.isNullOrBlank() && onSecondary != null
     var lastTitle by remember { mutableStateOf(title) }
     var lastMessage by remember { mutableStateOf(message) }
-    var lastSecondary by remember { mutableStateOf(secondary) }
+    var lastSecondary by remember { mutableStateOf(if (hasSecondaryNow) secondary else null) }
     var lastPrimary by remember { mutableStateOf(primary) }
-    LaunchedEffect(show, title, message, secondary, primary) {
+    LaunchedEffect(show, title, message, secondary, primary, hasSecondaryNow) {
         if (show) {
             lastTitle = title
             lastMessage = message
-            lastSecondary = secondary
+            lastSecondary = if (hasSecondaryNow) secondary else null
             lastPrimary = primary
         }
     }
     val shownTitle = if (show) title else lastTitle
     val shownMessage = if (show) message else lastMessage
-    val shownSecondary = if (show) secondary else lastSecondary
+    val shownSecondary = if (show) (if (hasSecondaryNow) secondary else null) else lastSecondary
     val shownPrimary = if (show) primary else lastPrimary
 
-    OblatumOverlayDialog(show = show, title = shownTitle, onDismissRequest = onDismiss) {
-        DialogBody(shownMessage, shownSecondary, onSecondary, shownPrimary, onPrimary)
+    OblatumOverlayDialog(show = show, title = shownTitle, onDismissRequest = { if (show) onDismiss() }) {
+        DialogBody(
+            message = shownMessage,
+            secondary = shownSecondary,
+            onSecondary = if (shownSecondary != null) ({ if (show) onSecondary?.invoke() }) else null,
+            primary = shownPrimary,
+            onPrimary = { if (show) onPrimary() },
+        )
     }
 }
 
 @Composable
 private fun DialogBody(
     message: String,
-    secondary: String,
-    onSecondary: () -> Unit,
+    secondary: String?,
+    onSecondary: (() -> Unit)?,
     primary: String,
     onPrimary: () -> Unit,
 ) {
     val isPaper = LocalAppStyle.current == AppStyle.OBLATUM_PAPER
     val height = with(LocalDensity.current) { LocalWindowInfo.current.containerSize.height.toDp() }
     val gap = Arrangement.spacedBy(12.dp)
+    val colors = ButtonDefaults.textButtonColorsPrimary()
     Column(verticalArrangement = Arrangement.spacedBy(20.dp)) {
         Text(
             text = message,
@@ -129,48 +138,55 @@ private fun DialogBody(
             modifier = Modifier.fillMaxWidth().weight(1f, fill = false)
                 .heightIn(max = height * 0.52f).verticalScroll(rememberScrollState()),
         )
-        BoxWithConstraints(Modifier.fillMaxWidth()) {
-            val measurer = rememberTextMeasurer()
-            val style = MiuixTheme.textStyles.button
-            val widest = maxOf(
-                measurer.measure(primary, style).size.width,
-                measurer.measure(secondary, style).size.width,
-            )
-            val colors = ButtonDefaults.textButtonColorsPrimary()
-            val stacked = with(LocalDensity.current) { widest.toDp() * 2 + 80.dp } > maxWidth
+        if (secondary.isNullOrBlank() || onSecondary == null) {
             if (isPaper) {
-                if (stacked) {
+                OblatumPrimaryButton(primary, onPrimary, Modifier.fillMaxWidth(), minHeight = 46.dp)
+            } else {
+                TextButton(primary, onPrimary, Modifier.fillMaxWidth(), colors = colors)
+            }
+        } else {
+            BoxWithConstraints(Modifier.fillMaxWidth()) {
+                val measurer = rememberTextMeasurer()
+                val style = MiuixTheme.textStyles.button
+                val widest = maxOf(
+                    measurer.measure(primary, style).size.width,
+                    measurer.measure(secondary, style).size.width,
+                )
+                val stacked = with(LocalDensity.current) { widest.toDp() * 2 + 80.dp } > maxWidth
+                if (isPaper) {
+                    if (stacked) {
+                        Column(verticalArrangement = gap) {
+                            OblatumPrimaryButton(primary, onPrimary, Modifier.fillMaxWidth(), minHeight = 46.dp)
+                            OblatumSurfacePill(
+                                text = secondary,
+                                onClick = onSecondary,
+                                modifier = Modifier.fillMaxWidth(),
+                                minHeight = 46.dp,
+                                textStyle = style,
+                            )
+                        }
+                    } else {
+                        Row(horizontalArrangement = gap) {
+                            OblatumSurfacePill(
+                                text = secondary,
+                                onClick = onSecondary,
+                                modifier = Modifier.weight(1f),
+                                minHeight = 46.dp,
+                                textStyle = style,
+                            )
+                            OblatumPrimaryButton(primary, onPrimary, Modifier.weight(1f), minHeight = 46.dp)
+                        }
+                    }
+                } else if (stacked) {
                     Column(verticalArrangement = gap) {
-                        OblatumPrimaryButton(primary, onPrimary, Modifier.fillMaxWidth(), minHeight = 46.dp)
-                        OblatumSurfacePill(
-                            text = secondary,
-                            onClick = onSecondary,
-                            modifier = Modifier.fillMaxWidth(),
-                            minHeight = 46.dp,
-                            textStyle = style,
-                        )
+                        TextButton(primary, onPrimary, Modifier.fillMaxWidth(), colors = colors)
+                        TextButton(secondary, onSecondary, Modifier.fillMaxWidth())
                     }
                 } else {
                     Row(horizontalArrangement = gap) {
-                        OblatumSurfacePill(
-                            text = secondary,
-                            onClick = onSecondary,
-                            modifier = Modifier.weight(1f),
-                            minHeight = 46.dp,
-                            textStyle = style,
-                        )
-                        OblatumPrimaryButton(primary, onPrimary, Modifier.weight(1f), minHeight = 46.dp)
+                        TextButton(secondary, onSecondary, Modifier.weight(1f))
+                        TextButton(primary, onPrimary, Modifier.weight(1f), colors = colors)
                     }
-                }
-            } else if (stacked) {
-                Column(verticalArrangement = gap) {
-                    TextButton(primary, onPrimary, Modifier.fillMaxWidth(), colors = colors)
-                    TextButton(secondary, onSecondary, Modifier.fillMaxWidth())
-                }
-            } else {
-                Row(horizontalArrangement = gap) {
-                    TextButton(secondary, onSecondary, Modifier.weight(1f))
-                    TextButton(primary, onPrimary, Modifier.weight(1f), colors = colors)
                 }
             }
         }

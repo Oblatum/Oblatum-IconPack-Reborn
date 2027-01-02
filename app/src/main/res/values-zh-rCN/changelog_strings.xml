@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- v4.0.0-beta2 -->
+    <string name="cl_400b2_summary">新增 591 枚 · 锤子/vivo/iOS</string>
+
+    <string name="cl_400b2_sec_showcase">精选新图标 · 全库 2,388</string>
+    <string name="cl_400b2_cap_showcase">含 662 项新适配，底部可浏览本版全部 667 枚图标</string>
+
+    <string name="cl_400b2_sec_systems">新增锤子 / vivo / iOS 套件</string>
+    <string name="cl_400b2_cap_systems">系统图标页一键切换 · 支持动态日历与时钟</string>
+
+    <string name="cl_400b2_sec_redesign">旧图重构与破框翻新</string>
+    <string name="cl_400b2_cap_redesign">1:1 实拍对比：方底破框、去框剪影、白底反色与结构重构</string>
+
+    <string name="cl_400b2_sec_craft">纸面工艺与轮廓精修</string>
+    <string name="cl_400b2_cap_craft">1 修顺尖角 · 2 留白校准 · 3 柔箱光影与细腻磨砂</string>
+
+    <string name="cl_400b2_sec_experience">体验升级</string>
+    <string name="cl_400b2_exp_refresh_title">桌面刷新</string>
+    <string name="cl_400b2_exp_refresh_text">新增小米/OPPO/vivo 提示，修复小米首次切换误报</string>
+    <string name="cl_400b2_exp_help_title">全新帮助页</string>
+    <string name="cl_400b2_exp_help_text">12 项常见问题，支持口语搜索与一键直达</string>
+    <string name="cl_400b2_exp_community_title">交流与赞赏</string>
+    <string name="cl_400b2_exp_community_text">首页新增交流群入口与微信/支付宝赞赏</string>
+
+    <string name="cl_400b2_sec_polish">细节与修复</string>
+    <string name="cl_400b2_polish_1">优化图标详情弹窗动画与返回手势体验</string>
+    <string name="cl_400b2_polish_2">改进底部导航栏切换手感与顶栏模糊流畅度</string>
+    <string name="cl_400b2_polish_3">针对 vivo OriginOS 适配防裁切系统时钟</string>
+    <string name="cl_400b2_polish_4">修复切换系统图标后偶发状态回显延迟</string>
+
+    <!-- v4.0.0-beta1 -->
+    <string name="cl_400b1_summary">全新纸质质感、1,797 枚图标与三套界面</string>
+    <string name="cl_400b1_lead">从图标材质到应用界面全面重制，带来全新的 Oblatum 4.0 模切纸视觉语言。</string>
+
+    <string name="cl_400b1_sec_icons">纸质风格与图标库</string>
+    <string name="cl_400b1_icons_paper_title">模切纸质感</string>
+    <string name="cl_400b1_icons_paper_text">统一圆角规范与纸面层次，部分纯色底板加入细腻磨砂；总数增至 1,797 枚，含 936 枚新增与翻新。</string>
+    <string name="cl_400b1_icons_mask_title">重做图标遮罩</string>
+    <string name="cl_400b1_icons_mask_text">为未适配图标补上纸底与纸纹质感，摆在桌面上更协调统一。</string>
+
+    <string name="cl_400b1_sec_systems">系统图标与动态支持</string>
+    <string name="cl_400b1_systems_text">支持切换小米、OPPO、三星等系统图标风格，新增动态时钟并升级 31 天动态日历。</string>
+
+    <string name="cl_400b1_sec_app">界面与浏览体验</string>
+    <string name="cl_400b1_app_themes_title">三套应用界面</string>
+    <string name="cl_400b1_app_themes_text">全新默认「糯米纸」风格，也可在设置里切换 HyperOS 或 Material 3。</string>
+    <string name="cl_400b1_app_preview_title">大图预览与搜索</string>
+    <string name="cl_400b1_app_preview_text">大图预览支持倾斜与双指缩放，新增本机适配进度，支持中文直接搜图标。</string>
+
+    <!-- v3.0.25.8.2 -->
+    <string name="cl_3025_summary">适配与更新 6 款常用应用图标</string>
+    <string name="cl_3025_item_1">适配和更新虫虫助手、4399游戏盒、Kazumi、SuperImage、X Icon Changer 与 F-Droid。</string>
+</resources>

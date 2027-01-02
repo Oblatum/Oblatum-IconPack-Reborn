@@ -6,6 +6,7 @@
     <item drawable="a_1password" name="1Password" />
     <item drawable="a_360_browser" name="360 Browser" />
     <item drawable="a_360_dashcam" name="360 Dashcam" />
+    <item drawable="a_360_smart_life" name="360 Smart Life" />
     <item drawable="a_360_wenku" name="360 Wenku" />
     <item drawable="a_3dm_game" name="3DM Game" />
     <item drawable="a_4399__you__xi__he" name="4399 You Xi He" />
@@ -171,6 +172,7 @@
     <item drawable="bilimiao" name="Bilimiao" />
     <item drawable="bilipai" name="BiliPai" />
     <item drawable="binfen_jelly" name="Binfen Jelly" />
+    <item drawable="binfen_phonetics" name="English Phonetics" />
     <item drawable="bing_dict" name="Bing Dict" />
     <item drawable="bitwarden" name="Bitwarden" />
     <item drawable="biubiu_jiasuqi" name="Biubiu Jiasuqi" />
@@ -268,6 +270,7 @@
     <item drawable="changzhou_subway" name="Changzhou Subway" />
     <item drawable="chaoniyuan_iconpack" name="Chaoniyuan Iconpack" />
     <item drawable="chaowujie_pack" name="Super Boundless" />
+    <item drawable="charles_schwab" name="Schwab" />
     <item drawable="chatbox" name="Chatbox" />
     <item drawable="chatgpt" name="ChatGPT" />
     <item drawable="chatterfly_ime" name="Chatterfly" />
@@ -361,11 +364,14 @@
     <item drawable="curtayn_duo" name="Curtayn Duo" />
     <item drawable="cute_lifebuoy_pack" name="Cute Lifebuoy Pack" />
     <item drawable="cuto_wallpaper" name="Cuto" />
+    <item drawable="cyime" name="CyIME" />
     <item drawable="cytus_ii" name="Cytus II" />
     <item drawable="cz_file_manager" name="Cz File Manager" />
     <item drawable="cz_texteditor" name="CZ TextEditor" />
     <item drawable="d115" name="115 Cloud" />
+    <item drawable="d115_lite" name="115 Lite" />
     <item drawable="daan_laile" name="Daan Laile" />
+    <item drawable="dacheng_fund" name="Dacheng Fund" />
     <item drawable="daishu_read_lite" name="Daishu Read" />
     <item drawable="damai" name="Damai" />
     <item drawable="damon_ps2" name="DamonPS2 Pro" />
@@ -431,6 +437,7 @@
     <item drawable="dongbao_ygzj" name="Dongbao Employee Home" />
     <item drawable="dongchedi" name="Dongchedi" />
     <item drawable="dongfeng_nissan" name="Dongfeng Nissan" />
+    <item drawable="dongfu_select" name="Dongfu Select" />
     <item drawable="donghuabizhi" name="Donghuabizhi" />
     <item drawable="dongka_kongjian" name="Dongka Kongjian" />
     <item drawable="dongman_gongheguo" name="Anime Republic" />
@@ -560,6 +567,7 @@
     <item drawable="filterbox_notif" name="FilterBox" />
     <item drawable="firefox" name="Firefox" />
     <item drawable="firefox_focus" name="Firefox Focus" />
+    <item drawable="first_kunshan" name="First Kunshan" />
     <item drawable="fit" name="Google Fit" />
     <item drawable="fk_coloros" name="FKColorOS" />
     <item drawable="flamingo_music" name="Flamingo Music" />
@@ -574,6 +582,7 @@
     <item drawable="fluffy_free_pack" name="Fluffy Free" />
     <item drawable="fluffy_panda_pack" name="Fluffy Panda Pack" />
     <item drawable="fluid_n_g" name="Fluid Navigation Gestures" />
+    <item drawable="fluxtie" name="FluxTie" />
     <item drawable="flyme_jihe" name="Flyme Geometry" />
     <item drawable="flyme_qingying" name="Flyme Qingying" />
     <item drawable="flyme_temperedglass" name="Flyme Temperedglass" />
@@ -618,9 +627,12 @@
     <item drawable="ge__chuang__gong__zuo__tai" name="Ge Chuang Gong Zuo Tai" />
     <item drawable="geek360" name="Geek360" />
     <item drawable="geektime" name="GeekTime" />
+    <item drawable="geely_auto" name="Geely Auto" />
     <item drawable="gei__wei__lai__xie__feng__xin" name="Gei Wei Lai Xie Feng Xin" />
     <item drawable="generali_china" name="Generali China" />
+    <item drawable="geogebra" name="GeoGebra" />
     <item drawable="geometric_weather" name="Geometric Weather" />
+    <item drawable="geph" name="Geph" />
     <item drawable="get" name="Get" />
     <item drawable="ghostlock" name="GhostLock" />
     <item drawable="gif_helper" name="GIF Helper" />
@@ -731,6 +743,7 @@
     <item drawable="hdplive" name="Hdplive" />
     <item drawable="hdqwalls_4k" name="HDQWALLS HD 4k Wallpapers And Backgrounds [BETA]" />
     <item drawable="hearthstone" name="Hearthstone" />
+    <item drawable="hefei_parking" name="Hefei Parking" />
     <item drawable="heiyu" name="Brevent" />
     <item drawable="hello_voice" name="Hello Voice" />
     <item drawable="hellobike" name="Hellobike" />
@@ -741,10 +754,12 @@
     <item drawable="hentaipark" name="HentaiPark" />
     <item drawable="heping_yingdi" name="Peacekeeper Camp" />
     <item drawable="hermit" name="Hermit" />
+    <item drawable="hexie_e" name="Hexie E" />
     <item drawable="hexin" name="Hexin" />
     <item drawable="hey_night_iconpack" name="Hey Night Iconpack" />
     <item drawable="heytap_headset" name="HeyMelody" />
     <item drawable="hghub" name="HGhub" />
+    <item drawable="hi_longxin" name="Hi Longxin" />
     <item drawable="hiby_music" name="Hiby Music" />
     <item drawable="hide_my_applist" name="Hide My Applist" />
     <item drawable="hifox" name="HiFox" />
@@ -830,6 +845,7 @@
     <item drawable="i_reader" name="I Reader" />
     <item drawable="i_shenzhen" name="iShenzhen" />
     <item drawable="iamachair" name="IamAChair" />
+    <item drawable="ibkr_mobile" name="IBKR Mobile" />
     <item drawable="icbc" name="Icbc" />
     <item drawable="icbc_elife" name="ICBC e-Life" />
     <item drawable="icbc_im" name="Icbc Im" />
@@ -872,7 +888,31 @@
     <item drawable="ios27_anthony" name="iOS 27 Icon Pack" />
     <item drawable="ios27_dark" name="iOS 27 Dark" />
     <item drawable="ios27_glass_v2" name="iOS 27 Glass v2" />
+    <item drawable="ios_app_store" name="iOS App Store" />
+    <item drawable="ios_browser" name="iOS Safari" />
     <item drawable="ios_c16" name="iOS C16" />
+    <item drawable="ios_calculator" name="iOS Calculator" />
+    <item drawable="ios_calendar" name="iOS Calendar" />
+    <item drawable="ios_camera" name="iOS Camera" />
+    <item drawable="ios_clock" name="iOS Clock" />
+    <item drawable="ios_compass" name="iOS Compass" />
+    <item drawable="ios_contacts" name="iOS Contacts" />
+    <item drawable="ios_email" name="iOS Mail" />
+    <item drawable="ios_files" name="iOS Files" />
+    <item drawable="ios_gallery" name="iOS Photos" />
+    <item drawable="ios_game_space" name="iOS Games" />
+    <item drawable="ios_message" name="iOS Messages" />
+    <item drawable="ios_music" name="iOS Music" />
+    <item drawable="ios_notes" name="iOS Notes" />
+    <item drawable="ios_phone" name="iOS Phone" />
+    <item drawable="ios_remote" name="iOS Remote" />
+    <item drawable="ios_scanner" name="iOS Code Scanner" />
+    <item drawable="ios_settings" name="iOS Settings" />
+    <item drawable="ios_sound_recorder" name="iOS Voice Memos" />
+    <item drawable="ios_translate" name="iOS Translate" />
+    <item drawable="ios_video" name="iOS Apple TV" />
+    <item drawable="ios_wallet" name="iOS Wallet" />
+    <item drawable="ios_weather" name="iOS Weather" />
     <item drawable="iptv_player" name="IPTV" />
     <item drawable="iqiyi" name="Iqiyi" />
     <item drawable="irenshi" name="iHR" />
@@ -972,6 +1012,7 @@
     <item drawable="kugou_lite" name="Kugou Lite" />
     <item drawable="kugou_live" name="Kugou Live" />
     <item drawable="kugou_music" name="Kugou Music" />
+    <item drawable="kunshan_rcb" name="Kunshan RCB" />
     <item drawable="kuro_bbs" name="Kuro BBS" />
     <item drawable="kuwo_music" name="Kuwo Music" />
     <item drawable="kysc_fatcat" name="Kaiyuan Securities" />
@@ -1010,6 +1051,7 @@
     <item drawable="li_auto" name="Li Auto" />
     <item drawable="lianjia" name="Lianjia" />
     <item drawable="libchecker" name="LibChecker" />
+    <item drawable="libcyber" name="LibCyber" />
     <item drawable="liepin" name="Liepin" />
     <item drawable="light_beauty" name="Light Beauty" />
     <item drawable="light_start" name="Light Start" />
@@ -1079,6 +1121,7 @@
     <item drawable="maple_detect" name="Maple Detect" />
     <item drawable="marco_movie" name="Marco Movie" />
     <item drawable="math_formulas" name="Math Formulas" />
+    <item drawable="maxhub_cast" name="MAXHUB Cast" />
     <item drawable="mca_minzhengtong" name="Minzhengtong" />
     <item drawable="mcdonalds" name="Mcdonalds" />
     <item drawable="md3_icon_forge" name="MD3IconForge" />
@@ -1102,6 +1145,7 @@
     <item drawable="memory_zone" name="Memory Zone" />
     <item drawable="message" name="Messages" />
     <item drawable="metro" name="Metro" />
+    <item drawable="metro_cn" name="METRO China" />
     <item drawable="mhxy_zxqy" name="Mhxy Zxqy" />
     <item drawable="mhxzx_game" name="Jade Dynasty" />
     <item drawable="mi_control_center" name="Mi Control Center" />
@@ -1203,6 +1247,7 @@
     <item drawable="monument" name="Monument Valley" />
     <item drawable="monument2" name="Monument Valley 2" />
     <item drawable="mooda" name="MOODA" />
+    <item drawable="moomoo" name="Moomoo" />
     <item drawable="moonlight" name="Moonlight" />
     <item drawable="moonreader" name="Moon+ Reader" />
     <item drawable="morphe" name="Morphe" />
@@ -1274,6 +1319,7 @@
     <item drawable="next_light_pack" name="NEXT Light Icon Pack" />
     <item drawable="next_player" name="Next Player" />
     <item drawable="nfc_tool" name="NFCTool" />
+    <item drawable="nfcloud" name="NFCLOUD" />
     <item drawable="nga" name="Nga" />
     <item drawable="nga_git" name="NGA Open Source" />
     <item drawable="niagara_launcher" name="Niagara Launcher" />
@@ -1475,6 +1521,7 @@
     <item drawable="piliplus" name="PiliPlus" />
     <item drawable="ping_vpn" name="Ping VPN" />
     <item drawable="pingan_carowner" name="Ping An Car Owner" />
+    <item drawable="pingan_haofuli" name="Haofuli" />
     <item drawable="pingan_securities" name="Ping An Securities" />
     <item drawable="pingchuan_beautify" name="Pingchuan Beautify" />
     <item drawable="pinterest" name="Pinterest" />
@@ -1483,6 +1530,7 @@
     <item drawable="pixel_art_editor" name="Pixel Art Editor" />
     <item drawable="pixel_watch" name="Google Pixel Watch" />
     <item drawable="pixelboard" name="PixelBoard" />
+    <item drawable="pixelplay" name="PixelPlay" />
     <item drawable="pixez" name="PixEz" />
     <item drawable="pixiv" name="pixiv" />
     <item drawable="pixivhelperlite" name="PixivHelperLite" />
@@ -1584,11 +1632,13 @@
     <item drawable="qunar" name="Qunar" />
     <item drawable="qzone" name="Qzone" />
     <item drawable="r_installer" name="R-Installer" />
+    <item drawable="rabby_wallet" name="Rabby Wallet" />
     <item drawable="radio" name="FM Radio" />
     <item drawable="radiohub" name="RadioHub" />
     <item drawable="radioinfo" name="RadioInfo" />
     <item drawable="rar" name="RAR" />
     <item drawable="rc_tool" name="RC TOOL" />
+    <item drawable="readingo" name="Readingo" />
     <item drawable="readpad_whiteboard" name="Whiteboard" />
     <item drawable="readvibe" name="ReadVibe" />
     <item drawable="ready_iconpack" name="Ready Icon Pack" />
@@ -1694,6 +1744,7 @@
     <item drawable="secretinput" name="SecretInput" />
     <item drawable="secure_vpn" name="Secure VPN" />
     <item drawable="seekbooks" name="Seekbooks" />
+    <item drawable="seeyon_m3" name="Seeyon M3" />
     <item drawable="sense2_iconpack" name="Sense2 Iconpack" />
     <item drawable="sense_icon_pack" name="Sense Icon Pack" />
     <item drawable="sesame_ag" name="Sesame AG" />
@@ -1711,6 +1762,7 @@
     <item drawable="shansong_rider" name="FlashEx Rider" />
     <item drawable="share" name="Share" />
     <item drawable="sharepoint" name="Microsoft SharePoint" />
+    <item drawable="shark_kty" name="Shark" />
     <item drawable="shark_theater" name="Shark Theater" />
     <item drawable="shazam" name="Shazam" />
     <item drawable="sheepskip" name="SheepSkip" />
@@ -1860,6 +1912,8 @@
     <item drawable="swipegate" name="SwipeGate" />
     <item drawable="syncthing_fork" name="Syncthing Fork" />
     <item drawable="syncthing_fork_debug" name="Syncthing Fork Debug" />
+    <item drawable="synology_ds_file" name="DS File" />
+    <item drawable="synology_photos" name="Synology Photos" />
     <item drawable="sz_citizencard" name="Sz Citizencard" />
     <item drawable="szfreego" name="Szfreego" />
     <item drawable="szzc" name="Szzc" />
@@ -2076,6 +2130,7 @@
     <item drawable="voice_tmall" name="Voice Tmall" />
     <item drawable="vpn_hotspot" name="Vpn Hotspot" />
     <item drawable="vue" name="VUEVlog" />
+    <item drawable="vw_anhui" name="VW Anhui" />
     <item drawable="w3cschool" name="W3cschool" />
     <item drawable="wake_on_lan" name="Wake On Lan" />
     <item drawable="wakeup" name="WakeUp" />
@@ -2117,11 +2172,13 @@
     <item drawable="weiyi" name="Weiyi" />
     <item drawable="welink" name="WeLink" />
     <item drawable="wemeeting" name="WeMeeting" />
+    <item drawable="wenxi_assistant" name="Wenxi Assistant" />
     <item drawable="wenxin_ai" name="ERNIE Bot" />
     <item drawable="wetype" name="Wetype" />
     <item drawable="wetype_hook" name="Wetype Hook" />
     <item drawable="whatsapp" name="WhatsApp" />
     <item drawable="white_ehviewer" name="EhViewer White" />
+    <item drawable="widget_box" name="Widget Box" />
     <item drawable="wifi_helper_jq" name="WiFi Helper" />
     <item drawable="wifilocating" name="WiFi Master Key" />
     <item drawable="wikihow" name="wikiHow" />

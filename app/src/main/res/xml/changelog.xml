@@ -2,24 +2,52 @@
 <resources>
     <!--
         结构化更新日志与「最新更新」单一数据源。
-        - <version title="..." date="..." summary="..." /> 定义版本元信息
-        - <item text="..." /> 版本文字要点（兼容 Blueprint / Frames 标准解析）
+        - <version title="..." date="..." summary="@string/..." lead="@string/..." /> 定义版本元信息与导语
+        - <section title="@string/..." tone="muted" /> 功能/内容分组标题（可加 tone="muted" 弱化次要修复）
+        - <item title="@string/..." text="@string/..." /> 版本文字要点（支持可选粗体前缀 title）
         - <image src="changelog/xxx.webp" darkSrc="changelog/xxx_dark.webp" caption="可选图注" aspect="16:9" />
-          插入图示（可与 <item> 任意穿插排序；推荐置于 app/src/main/assets/changelog/，也兼容 drawable-nodpi/*.webp；支持三风格自适应与点击大图查看）
+          插入图示（可与 <section>/<item> 任意穿插排序；推荐置于 app/src/main/assets/changelog/；支持三风格自适应与点击大图查看）
         - <icon drawable="..." change="added|updated" /> 关联本版本新增或翻新的图标
         修改此文件后运行 python3 utils/sync_changelog_drawable.py 即可自动同步 drawable.xml 中的最新更新分类。
     -->
-    <version title="v4.0.0-beta2" date="2026-12-31" summary="新增 534 枚、翻新 11 枚图标，新增锤子与 vivo 系统套件、全库质感打磨及糯米纸交互动效升级">
+    <version title="v4.0.0-beta2" date="2027-01-02" summary="@string/cl_400b2_summary">
         <!-- oblatum autoPack location start -->
-        <item text="更多图标：总数增至 2,331 枚，本版新增 534 枚、翻新 11 枚图标（云闪付、京粉、慢慢买、PingVPN、Panda、多邻国及微博系列），新增 623 个应用适配" />
-        <item text="锤子（Smartisan OS）系统图标套件：新增 27 枚锤子系统与专属应用图标，支持系统图标一键切换、动态时钟与 31 天动态日历" />
-        <image src="changelog/v4_beta2_smartisan_light.webp" darkSrc="changelog/v4_beta2_smartisan_dark.webp" caption="锤子 / Smartisan OS 系统图标套件（27 枚，支持动态时钟与日历）" aspect="16:9" />
-        <item text="vivo 系统图标套件：新增 34 枚 OriginOS 风格图标，支持系统图标一键切换、动态时钟与 31 天动态日历" />
-        <image src="changelog/v4_beta2_vivo_light.webp" darkSrc="changelog/v4_beta2_vivo_dark.webp" caption="vivo / OriginOS 系统图标套件（34 枚，支持动态时钟与日历）" aspect="16:9" />
-        <item text="质感与留白打磨：全库既有图标重渲柔箱棉卡纸与薄雾糯米纸光学质感，校准 142 枚图标留白与视觉重心，并为 55 枚极简底板升级细腻磨砂与接缝喷砂" />
-        <item text="交互与动效升级：图标库新增点击共享飞跃弹窗与分类切换纸片过渡动画，底部导航与详情切换栏升级为轻触实心棉卡、长按拖拽透显宣纸胶囊，并优化顶部渐进模糊滑动帧率" />
-        <item text="社区与支持：首页新增「官方组织」交流入口与「支持糯米纸」赞赏卡片，三套界面风格全适配" />
-        <image src="changelog/v4_beta2_donate_light.webp" darkSrc="changelog/v4_beta2_donate_dark.webp" caption="喜欢糯米纸的话，欢迎微信或支付宝赞赏支持" aspect="16:9" />
+        <section title="@string/cl_400b2_sec_showcase" />
+        <image src="changelog/v4_beta2_showcase_light.webp" darkSrc="changelog/v4_beta2_showcase_dark.webp" caption="@string/cl_400b2_cap_showcase" aspect="16:10" />
+
+        <section title="@string/cl_400b2_sec_systems" />
+        <image src="changelog/v4_beta2_systems_light.webp" darkSrc="changelog/v4_beta2_systems_dark.webp" caption="@string/cl_400b2_cap_systems" aspect="4:3" />
+
+        <section title="@string/cl_400b2_sec_redesign" />
+        <image src="changelog/v4_beta2_redesign_light.webp" darkSrc="changelog/v4_beta2_redesign_dark.webp" caption="@string/cl_400b2_cap_redesign" aspect="4:3" />
+
+        <section title="@string/cl_400b2_sec_craft" />
+        <image src="changelog/v4_beta2_craft_light.webp" darkSrc="changelog/v4_beta2_craft_dark.webp" caption="@string/cl_400b2_cap_craft" aspect="4:3" />
+
+        <section title="@string/cl_400b2_sec_experience" />
+        <item title="@string/cl_400b2_exp_refresh_title" text="@string/cl_400b2_exp_refresh_text" />
+        <item title="@string/cl_400b2_exp_help_title" text="@string/cl_400b2_exp_help_text" />
+        <item title="@string/cl_400b2_exp_community_title" text="@string/cl_400b2_exp_community_text" />
+
+        <section title="@string/cl_400b2_sec_polish" tone="muted" />
+        <item text="@string/cl_400b2_polish_1" />
+        <item text="@string/cl_400b2_polish_2" />
+        <item text="@string/cl_400b2_polish_3" />
+        <item text="@string/cl_400b2_polish_4" />
+        <icon drawable="carrot_fantasy_4" change="added" />
+        <icon drawable="qqmusic_lite" change="added" />
+        <icon drawable="synology_photos" change="added" />
+        <icon drawable="google_notebooklm" change="added" />
+        <icon drawable="rabby_wallet" change="added" />
+        <icon drawable="xiaomi_ev" change="added" />
+        <icon drawable="china_weather_cma" change="added" />
+        <icon drawable="canghai_tv" change="added" />
+        <icon drawable="pdfgear" change="added" />
+        <icon drawable="dolphin_emu" change="added" />
+        <icon drawable="doka_camera" change="added" />
+        <icon drawable="lumix_lab" change="added" />
+        <icon drawable="aida64" change="added" />
+        <icon drawable="colorblendr" change="added" />
         <icon drawable="smartisan_phone" change="added" />
         <icon drawable="smartisan_message" change="added" />
         <icon drawable="smartisan_camera" change="added" />
@@ -81,6 +109,30 @@
         <icon drawable="vivo_translate" change="added" />
         <icon drawable="vivo_video" change="added" />
         <icon drawable="vivo_walkietalkie" change="added" />
+        <icon drawable="ios_phone" change="added" />
+        <icon drawable="ios_message" change="added" />
+        <icon drawable="ios_camera" change="added" />
+        <icon drawable="ios_gallery" change="added" />
+        <icon drawable="ios_calendar" change="added" />
+        <icon drawable="ios_clock" change="added" />
+        <icon drawable="ios_weather" change="added" />
+        <icon drawable="ios_calculator" change="added" />
+        <icon drawable="ios_settings" change="added" />
+        <icon drawable="ios_app_store" change="added" />
+        <icon drawable="ios_browser" change="added" />
+        <icon drawable="ios_music" change="added" />
+        <icon drawable="ios_files" change="added" />
+        <icon drawable="ios_notes" change="added" />
+        <icon drawable="ios_wallet" change="added" />
+        <icon drawable="ios_contacts" change="added" />
+        <icon drawable="ios_email" change="added" />
+        <icon drawable="ios_compass" change="added" />
+        <icon drawable="ios_sound_recorder" change="added" />
+        <icon drawable="ios_game_space" change="added" />
+        <icon drawable="ios_remote" change="added" />
+        <icon drawable="ios_scanner" change="added" />
+        <icon drawable="ios_translate" change="added" />
+        <icon drawable="ios_video" change="added" />
         <icon drawable="a_189_mail" change="added" />
         <icon drawable="a_360_browser" change="added" />
         <icon drawable="a_360_dashcam" change="added" />
@@ -126,9 +178,7 @@
         <icon drawable="cad_king" change="added" />
         <icon drawable="cad_quickview" change="added" />
         <icon drawable="cailianpress" change="added" />
-        <icon drawable="canghai_tv" change="added" />
         <icon drawable="canta" change="added" />
-        <icon drawable="carrot_fantasy_4" change="added" />
         <icon drawable="cbhb_bank" change="added" />
         <icon drawable="ccb_life" change="added" />
         <icon drawable="cellular_pro" change="added" />
@@ -137,14 +187,12 @@
         <icon drawable="changxiang_video" change="added" />
         <icon drawable="chery_qq" change="added" />
         <icon drawable="china_sports_lottery" change="added" />
-        <icon drawable="china_weather_cma" change="added" />
         <icon drawable="chuangong_zhijia" change="added" />
         <icon drawable="citic_bank" change="added" />
         <icon drawable="citic_securities" change="added" />
         <icon drawable="cloud_pet" change="added" />
         <icon drawable="cmcc_kanjiabao" change="added" />
         <icon drawable="cmcc_smartschool" change="added" />
-        <icon drawable="colorblendr" change="added" />
         <icon drawable="coloros_font_injector" change="added" />
         <icon drawable="cqrcb_bank" change="added" />
         <icon drawable="craftecho_icons" change="added" />
@@ -168,8 +216,6 @@
         <icon drawable="didi_enterprise" change="added" />
         <icon drawable="dji_fly" change="added" />
         <icon drawable="dlmf_word" change="added" />
-        <icon drawable="doka_camera" change="added" />
-        <icon drawable="dolphin_emu" change="added" />
         <icon drawable="dongman_gongheguo" change="added" />
         <icon drawable="doubao_aixue" change="added" />
         <icon drawable="dujia_ai" change="added" />
@@ -204,7 +250,6 @@
         <icon drawable="global_speedtest" change="added" />
         <icon drawable="go_installer" change="added" />
         <icon drawable="gongkao_leida" change="added" />
-        <icon drawable="google_notebooklm" change="added" />
         <icon drawable="gov_service_cn" change="added" />
         <icon drawable="grok_bot" change="added" />
         <icon drawable="guazi" change="added" />
@@ -307,7 +352,6 @@
         <icon drawable="lsposed" change="added" />
         <icon drawable="luanqibazao" change="added" />
         <icon drawable="luckytool" change="added" />
-        <icon drawable="lumix_lab" change="added" />
         <icon drawable="lumix_sync" change="added" />
         <icon drawable="luoyin_music" change="added" />
         <icon drawable="lvcha_vpn" change="added" />
@@ -367,7 +411,6 @@
         <icon drawable="paijitang" change="added" />
         <icon drawable="panda_theme_tool" change="added" />
         <icon drawable="pdf_converter" change="added" />
-        <icon drawable="pdfgear" change="added" />
         <icon drawable="perfectone_beta_pack" change="added" />
         <icon drawable="phone_probe" change="added" />
         <icon drawable="picturethis" change="added" />
@@ -384,7 +427,6 @@
         <icon drawable="qingxing_video" change="added" />
         <icon drawable="qinlin_edoor" change="added" />
         <icon drawable="qiumishuo" change="added" />
-        <icon drawable="qqmusic_lite" change="added" />
         <icon drawable="quetta_browser" change="added" />
         <icon drawable="radiohub" change="added" />
         <icon drawable="rc_tool" change="added" />
@@ -479,7 +521,6 @@
         <icon drawable="xiaodoumiao" change="added" />
         <icon drawable="xiaodu" change="added" />
         <icon drawable="xiaohu_music" change="added" />
-        <icon drawable="xiaomi_ev" change="added" />
         <icon drawable="xiaomi_remote_ctrl" change="added" />
         <icon drawable="xiaopao_sport" change="added" />
         <icon drawable="xiaoxiong_fuel" change="added" />
@@ -522,7 +563,6 @@
         <icon drawable="zhongtai_qft" change="added" />
         <icon drawable="ziroom" change="added" />
         <icon drawable="zwcad_viewer" change="added" />
-        <icon drawable="aida64" change="added" />
         <icon drawable="battery_recorder" change="added" />
         <icon drawable="caiyun_weather" change="added" />
         <icon drawable="casio_watches" change="added" />
@@ -554,6 +594,37 @@
         <icon drawable="xunlei_browser" change="added" />
         <icon drawable="yike_album" change="added" />
         <icon drawable="yupao_zhipin" change="added" />
+        <icon drawable="a_360_smart_life" change="added" />
+        <icon drawable="binfen_phonetics" change="added" />
+        <icon drawable="charles_schwab" change="added" />
+        <icon drawable="cyime" change="added" />
+        <icon drawable="d115_lite" change="added" />
+        <icon drawable="dacheng_fund" change="added" />
+        <icon drawable="dongfu_select" change="added" />
+        <icon drawable="first_kunshan" change="added" />
+        <icon drawable="fluxtie" change="added" />
+        <icon drawable="geely_auto" change="added" />
+        <icon drawable="geogebra" change="added" />
+        <icon drawable="geph" change="added" />
+        <icon drawable="hefei_parking" change="added" />
+        <icon drawable="hexie_e" change="added" />
+        <icon drawable="hi_longxin" change="added" />
+        <icon drawable="ibkr_mobile" change="added" />
+        <icon drawable="kunshan_rcb" change="added" />
+        <icon drawable="libcyber" change="added" />
+        <icon drawable="maxhub_cast" change="added" />
+        <icon drawable="metro_cn" change="added" />
+        <icon drawable="moomoo" change="added" />
+        <icon drawable="nfcloud" change="added" />
+        <icon drawable="pingan_haofuli" change="added" />
+        <icon drawable="pixelplay" change="added" />
+        <icon drawable="readingo" change="added" />
+        <icon drawable="seeyon_m3" change="added" />
+        <icon drawable="shark_kty" change="added" />
+        <icon drawable="synology_ds_file" change="added" />
+        <icon drawable="vw_anhui" change="added" />
+        <icon drawable="wenxi_assistant" change="added" />
+        <icon drawable="widget_box" change="added" />
         <icon drawable="duolingo" change="updated" />
         <icon drawable="emore" change="updated" />
         <icon drawable="jing__fen" change="updated" />
@@ -565,21 +636,89 @@
         <icon drawable="weibo_int" change="updated" />
         <icon drawable="weibo_see" change="updated" />
         <icon drawable="weico" change="updated" />
+        <icon drawable="action_launcher" change="updated" />
+        <icon drawable="aijiasu" change="updated" />
+        <icon drawable="airdroid" change="updated" />
+        <icon drawable="baidu_translate" change="updated" />
+        <icon drawable="bankcomm" change="updated" />
+        <icon drawable="breeno_next" change="updated" />
+        <icon drawable="chsi_xuexin" change="updated" />
+        <icon drawable="cmcc_mcloud" change="updated" />
+        <icon drawable="cn_gov_tax" change="updated" />
+        <icon drawable="commbank" change="updated" />
+        <icon drawable="evernote" change="updated" />
+        <icon drawable="ezviz_videogo" change="updated" />
+        <icon drawable="feishu" change="updated" />
+        <icon drawable="fit" change="updated" />
+        <icon drawable="fooview" change="updated" />
+        <icon drawable="foxit_pdf" change="updated" />
+        <icon drawable="gaode_maps" change="updated" />
+        <icon drawable="grok" change="updated" />
+        <icon drawable="hangouts" change="updated" />
+        <icon drawable="hyperintervals" change="updated" />
+        <icon drawable="hyperisland" change="updated" />
+        <icon drawable="installerx_revived" change="updated" />
+        <icon drawable="it_home" change="updated" />
+        <icon drawable="jianying" change="updated" />
+        <icon drawable="jiaxing_bank" change="updated" />
+        <icon drawable="jisu_browser" change="updated" />
+        <icon drawable="jmail" change="updated" />
+        <icon drawable="linewebtoon" change="updated" />
+        <icon drawable="mada_travel" change="updated" />
+        <icon drawable="maimai" change="updated" />
+        <icon drawable="microsoft_launcher" change="updated" />
+        <icon drawable="miui_browser" change="updated" />
+        <icon drawable="miui_calculator" change="updated" />
+        <icon drawable="miui_music" change="updated" />
+        <icon drawable="miui_note" change="updated" />
+        <icon drawable="miui_video" change="updated" />
+        <icon drawable="miui_weather" change="updated" />
+        <icon drawable="netease_uuremote" change="updated" />
+        <icon drawable="no_mans_sky" change="updated" />
+        <icon drawable="octohide_vpn" change="updated" />
+        <icon drawable="oppo_ai_scanner" change="updated" />
+        <icon drawable="oppo_calculator" change="updated" />
+        <icon drawable="oppo_contacts" change="updated" />
+        <icon drawable="oppo_download" change="updated" />
+        <icon drawable="oppo_game_space" change="updated" />
+        <icon drawable="oppo_notes" change="updated" />
+        <icon drawable="oppo_relax" change="updated" />
+        <icon drawable="qian__cheng__wu__you__51job" change="updated" />
+        <icon drawable="revera" change="updated" />
+        <icon drawable="salt_player" change="updated" />
+        <icon drawable="shadowrocket_v2cross" change="updated" />
+        <icon drawable="sony_support" change="updated" />
+        <icon drawable="swiftkey" change="updated" />
+        <icon drawable="tencent_stock" change="updated" />
+        <icon drawable="tencent_wemeet" change="updated" />
+        <icon drawable="ticktick_task" change="updated" />
+        <icon drawable="tim" change="updated" />
+        <icon drawable="tmgp_cf" change="updated" />
+        <icon drawable="tuchong" change="updated" />
+        <icon drawable="twitch" change="updated" />
+        <icon drawable="wechat_mp" change="updated" />
+        <icon drawable="wikihow" change="updated" />
+        <icon drawable="xiaoenai" change="updated" />
+        <icon drawable="yingyongbao" change="updated" />
+        <icon drawable="yiyunsou" change="updated" />
         <!-- oblatum autoPack location end -->
     </version>
 
-    <version title="v4.0.0-beta1" date="2026-12-28" summary="全新纸质风格、1,797 枚图标与三套界面风格">
-        <item text="全新纸质质感：全部图标统一圆角和纸面层次，部分纯色底板加入细腻磨砂" />
-        <item text="更多图标：总数增至 1,797 枚，本次新增和翻新 936 枚" />
-        <image src="changelog/v4_hero_light.webp" darkSrc="changelog/v4_hero_dark.webp" caption="全新纸质与糯米纸分层效果（共 1,797 枚图标）" aspect="16:9" />
-        <item text="未适配图标更协调：重做图标遮罩，加上纸底和纸纹，摆在桌面上更统一" />
-        <image src="changelog/v4_mask_light.webp" darkSrc="changelog/v4_mask_dark.webp" caption="未适配图标的新遮罩效果" aspect="16:9" />
-        <item text="系统图标切换：支持切换小米、OPPO、三星等品牌风格，新增动态时钟，升级动态日历" />
-        <image src="changelog/v4_systems_light.webp" darkSrc="changelog/v4_systems_dark.webp" caption="支持切换小米、OPPO、三星、一加、锤子等系统图标" aspect="16:9" />
-        <item text="三套应用界面：全新默认「糯米纸」风格，也可以在设置里切换 HyperOS 或 Material 3" />
-        <image src="changelog/v4_styles_light.webp" darkSrc="changelog/v4_styles_dark.webp" caption="内置三套界面：默认糯米纸风格，可切换 HyperOS 和 Material 3" aspect="16:9" />
-        <item text="更好用的浏览与搜索：大图预览支持倾斜和双指缩放，新增本机适配进度，支持中文搜图标" />
-        <image src="changelog/v4_preview_light.webp" darkSrc="changelog/v4_preview_dark.webp" caption="大图预览：支持倾斜微动、双指缩放和切换预览背景" aspect="16:9" />
+    <version title="v4.0.0-beta1" date="2026-12-28" summary="@string/cl_400b1_summary" lead="@string/cl_400b1_lead">
+        <section title="@string/cl_400b1_sec_icons" />
+        <item title="@string/cl_400b1_icons_paper_title" text="@string/cl_400b1_icons_paper_text" />
+        <image src="changelog/v4_hero_light.webp" darkSrc="changelog/v4_hero_dark.webp" aspect="16:9" />
+        <item title="@string/cl_400b1_icons_mask_title" text="@string/cl_400b1_icons_mask_text" />
+        <image src="changelog/v4_mask_light.webp" darkSrc="changelog/v4_mask_dark.webp" aspect="16:9" />
+
+        <section title="@string/cl_400b1_sec_systems" />
+        <item text="@string/cl_400b1_systems_text" />
+        <image src="changelog/v4_systems_light.webp" darkSrc="changelog/v4_systems_dark.webp" aspect="16:9" />
+
+        <section title="@string/cl_400b1_sec_app" />
+        <item title="@string/cl_400b1_app_themes_title" text="@string/cl_400b1_app_themes_text" />
+        <item title="@string/cl_400b1_app_preview_title" text="@string/cl_400b1_app_preview_text" />
+        <image src="changelog/v4_preview_light.webp" darkSrc="changelog/v4_preview_dark.webp" aspect="16:9" />
         <icon drawable="chatgpt" change="added" />
         <icon drawable="google_gemini" change="added" />
         <icon drawable="claude" change="added" />
@@ -1518,8 +1657,8 @@
         <icon drawable="yunxuetang_xuanxing" change="added" />
     </version>
 
-    <version title="v3.0.25.8.2" date="2025-08-02" summary="适配和更新 4399游戏盒、虫虫助手、Kazumi、SuperImage 等应用">
-        <item text="适配和更新：虫虫助手、4399游戏盒、Kazumi、SuperImage、X Icon Changer、F-Droid" />
+    <version title="v3.0.25.8.2" date="2025-08-02" summary="@string/cl_3025_summary">
+        <item text="@string/cl_3025_item_1" />
         <icon drawable="a_4399__you__xi__he" change="added" />
         <icon drawable="chong__chong__zhu__shou" change="added" />
         <icon drawable="f___droid" change="added" />

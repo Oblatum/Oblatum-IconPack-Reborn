@@ -91,7 +91,7 @@ python utils/auto_appname.py --dry-run --max 5
 
 ### 同步更新日志与分类预览
 
-[sync_changelog_drawable.py](sync_changelog_drawable.py) 以 `res/xml/changelog.xml` 最新 `<version>` 中的 `<icon drawable="..." />` 为单一数据源，自动同步 `res/xml/drawable.xml` 的 `New and Update` 区块、`assets/drawable.xml` 与 `res/values/icon_pack.xml`，并检查 `appname.xml` 中英文名称覆盖率。
+[sync_changelog_drawable.py](sync_changelog_drawable.py) 以 `res/xml/changelog.xml` 最新 `<version>` 中的 `<icon drawable="..." />` 为单一数据源，自动同步 `res/xml/drawable.xml` 的 `New and Update` 区块、`assets/drawable.xml`、`assets/appfilter.xml` 与 `res/values/icon_pack.xml`（同时生成 `icons_preview` 与带包名冲突守卫的 ColorOS `icon_pack` 数组），并检查 `appname.xml` 中英文名称覆盖率。
 
 ```sh
 python3 utils/sync_changelog_drawable.py
@@ -100,13 +100,13 @@ python3 utils/sync_changelog_drawable.py --check
 
 ### 重建图标预览列表
 
-[drawable2iconpack.py](drawable2iconpack.py) 从 `app/src/main/res/xml/drawable.xml` 提取图标名，去重排序后**整文件覆盖** [res/values/icon_pack.xml](../app/src/main/res/values/icon_pack.xml)，生成 `icons_preview` 数组。
+[drawable2iconpack.py](drawable2iconpack.py) 复用 [sync_changelog_drawable.py](sync_changelog_drawable.py) 的同一套逻辑，从 `app/src/main/res/xml/drawable.xml` 提取图标名并生成包含 `icons_preview` 与 `icon_pack` 的 [res/values/icon_pack.xml](../app/src/main/res/values/icon_pack.xml)。
 
 ```sh
-python utils/drawable2iconpack.py
+python3 utils/drawable2iconpack.py
 ```
 
-脚本按行匹配特定格式的 `<item drawable="..." />`。生成后检查差异，尤其留意遗漏的条目和与本批次无关的变化。
+生成后可运行 `python3 utils/sync_changelog_drawable.py --check` 确认与 `appfilter.xml` 及变体配置保持同步。
 
 ## 构建与发布
 

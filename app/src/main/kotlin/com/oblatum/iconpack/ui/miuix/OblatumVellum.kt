@@ -2423,6 +2423,7 @@ internal fun OblatumVellumBottomSheet(
     endAction: (@Composable () -> Unit)? = null,
     sheetMaxWidth: Dp = 640.dp,
     insideMargin: DpSize = DpSize(20.dp, 0.dp),
+    vellumAlpha: Float = 0.76f,
     content: @Composable (PaddingValues) -> Unit,
 ) {
     val sheetRadius = 28.dp
@@ -2446,7 +2447,7 @@ internal fun OblatumVellumBottomSheet(
                 cornerRadius = sheetRadius,
                 isCircleOrPill = false,
                 topOnly = true,
-                alphaOverride = 0.76f,
+                alphaOverride = vellumAlpha,
                 shadowElevation = 14.dp,
             )
         },

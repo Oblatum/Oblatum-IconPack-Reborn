@@ -212,6 +212,14 @@ internal fun MiuixMainShell(
                 iconsQuery = ""
                 onSelectTab(HyperOsTab.ICONS)
             },
+            onOpenDonate = if (homeDonateConfig.isAvailable) {
+                {
+                    onDismissChangelog()
+                    showDonateSheet = true
+                }
+            } else {
+                null
+            },
             onDismiss = onDismissChangelog,
         )
 

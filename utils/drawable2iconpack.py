@@ -1,43 +1,45 @@
-import re
-import os
-
-drawable_path = os.path.join(os.getcwd(), 'app/src/main/res/xml/drawable.xml')
-iconpack_path = os.path.join(os.getcwd(), os.path.dirname('app/src/main/res/values/'), 'icon_pack.xml')
-
-if not os.path.exists(drawable_path):
-    print("没有找到 drawable.xml，请确认当前工作目录为图标包根目录，其中应该包含 gradle, app 文件夹。")
-    exit()
-
-file_template = """
-<?xml version="1.0" encoding="UTF-8"?>
-<resources xmlns:tools="http://schemas.android.com/tools" tools:ignore="MissingTranslation">
-    <string-array name="icons_preview">
-{array_item}
-    </string-array>
-</resources>
+#!/usr/bin/env python3
+"""Regenerate app/src/main/res/values/icon_pack.xml (icons_preview + ColorOS-safe icon_pack)
+from app/src/main/res/xml/drawable.xml using the single source of truth in sync_changelog_drawable.py.
 """
 
-item_template = "\t<item>{icon_name}</item>\n"
+from __future__ import annotations
 
-file_content = ""
+import sys
+from pathlib import Path
+from xml.etree import ElementTree as ET
 
-with open(drawable_path, 'r', encoding='utf-8') as f:
-    regex = r"^\s+<item\sdrawable=\"(\S+)\" \/>$"
-    matches = re.finditer(regex, f.read(), re.MULTILINE)
+UTILS_DIR = Path(__file__).resolve().parent
+if str(UTILS_DIR) not in sys.path:
+    sys.path.insert(0, str(UTILS_DIR))
 
-    array = []
+from sync_changelog_drawable import build_icon_pack_xml, parse_appfilter_targets
 
-    for matchNum, match in enumerate(matches, start=1):
-        for groupNum in range(0, len(match.groups())):
-            groupNum = groupNum + 1
-            array.append(item_template.format(icon_name=match.group(groupNum)))
 
-    array = list(dict.fromkeys(array))
-    array.sort()
+def main() -> int:
+    root = Path.cwd()
+    res = root / "app/src/main/res"
+    drawable_path = res / "xml/drawable.xml"
+    appfilter_path = res / "xml/appfilter.xml"
+    variants_path = res / "xml/blueprint_icon_variants.xml"
+    iconpack_path = res / "values/icon_pack.xml"
 
-    file_content = file_template.format(array_item=str.join("", array)).strip()
+    if not drawable_path.is_file():
+        print("没有找到 drawable.xml，请确认当前工作目录为图标包根目录，其中应该包含 gradle, app 文件夹。")
+        return 1
 
-with open(iconpack_path, "w") as f:
-    f.write(file_content)
+    drawables = sorted(
+        {
+            (el.attrib.get("drawable") or "").strip()
+            for el in ET.parse(drawable_path).getroot().findall("item")
+            if (el.attrib.get("drawable") or "").strip()
+        }
+    )
+    appfilter_targets = parse_appfilter_targets(appfilter_path, variants_path)
+    iconpack_path.write_text(build_icon_pack_xml(drawables, appfilter_targets), encoding="utf-8")
+    print(iconpack_path)
+    return 0
 
-print(iconpack_path)
+
+if __name__ == "__main__":
+    raise SystemExit(main())
